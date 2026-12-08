@@ -1,0 +1,26 @@
+{
+ "videos": [
+  {
+   "id": "TcNSybQRmlI",
+   "title": "Comet 67P: Your 10 cm Hop Would Launch You Forever",
+   "format": "short",
+   "topic": "Jumping on a comet (67P gravity 100,000x weaker, escape <1 m/s, Hartley 2 CO2 jets, Philae bounce)",
+   "hook_type": "question",
+   "hook": "You hop ten centimetres on a comet, but you never come back down. Why?",
+   "series": "Kill You First",
+   "ep": 1,
+   "seconds": 49.8,
+   "mood": "tense",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "You could die from a 10 cm hop on a comet, but why would you never come back?",
+    "Why would you never come back if you hopped 10 cm on Comet 67P?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-09",
+   "stats": {}
+  }
+ ],
+ "rules": []
+}
