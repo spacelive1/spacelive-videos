@@ -20,6 +20,27 @@
    "qa_warn": [],
    "date": "2026-12-09",
    "stats": {}
+  },
+  {
+   "id": "3zhKypKU-nU",
+   "title": "Black Hole 10x the Sun Eats Earth: What Kills You First?",
+   "format": "short",
+   "topic": "Earth falling into a black hole (10 solar masses like Gaia BH1; tidal spaghettification before the edge, millions of degrees + X-rays, seen from afar Earth freezes at the edge / frozen stars, nearest known BH ~1,560 ly)",
+   "hook_type": "question",
+   "hook": "You'd die before Earth reached a black hole ten times the Sun's mass. So what kills you first?",
+   "series": "Kill You First",
+   "ep": 2,
+   "seconds": 49.7,
+   "mood": "dread",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "You would be stretched dead before Earth hit this black hole, but how would it never land?",
+    "3 things kill you before Earth hits a black hole, and you never see the last one."
+   ],
+   "qa_warn": [],
+   "date": "2026-12-10",
+   "stats": {}
   }
  ],
  "rules": []

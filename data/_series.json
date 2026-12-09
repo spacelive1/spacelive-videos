@@ -1,12 +1,17 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 1,
+  "last": 2,
   "episodes": [
    {
     "ep": 1,
     "title": "Comet 67P: Your 10 cm Hop Would Launch You Forever",
     "date": "2026-12-09"
+   },
+   {
+    "ep": 2,
+    "title": "Black Hole 10x the Sun Eats Earth: What Kills You First?",
+    "date": "2026-12-10"
    }
   ]
  }
