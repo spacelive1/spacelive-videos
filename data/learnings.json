@@ -41,6 +41,27 @@
    "qa_warn": [],
    "date": "2026-12-10",
    "stats": {}
+  },
+  {
+   "id": "OKzM9-T7FQU",
+   "title": "Glass Rain at 7,000 km/h: What Would Kill You First?",
+   "format": "short",
+   "topic": "Planet where it rains glass sideways (HD 189733b: 63 ly, >1,000 C, 7,000 km/h winds, Webb H2S rotten eggs 2024, Hubble deep blue 2013)",
+   "hook_type": "list",
+   "hook": "Three things kill you here before the glass rain ever hits you. Which one is first?",
+   "series": "Kill You First",
+   "ep": 3,
+   "seconds": 41.0,
+   "mood": "dread",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "You would die in 1 second here, but what kills you first on the planet where it rains glass?",
+    "Your skin would never survive 7,000 km/h glass rain, but how does a planet rain glass sideways?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-11",
+   "stats": {}
   }
  ],
  "rules": []

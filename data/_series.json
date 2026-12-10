@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 2,
+  "last": 3,
   "episodes": [
    {
     "ep": 1,
@@ -12,6 +12,11 @@
     "ep": 2,
     "title": "Black Hole 10x the Sun Eats Earth: What Kills You First?",
     "date": "2026-12-10"
+   },
+   {
+    "ep": 3,
+    "title": "Glass Rain at 7,000 km/h: What Would Kill You First?",
+    "date": "2026-12-11"
    }
   ]
  }
