@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 3,
+  "last": 4,
   "episodes": [
    {
     "ep": 1,
@@ -17,6 +17,11 @@
     "ep": 3,
     "title": "Glass Rain at 7,000 km/h: What Would Kill You First?",
     "date": "2026-12-11"
+   },
+   {
+    "ep": 4,
+    "title": "Mercury Cooks You at 430°C, Then Freezes You at -180°C",
+    "date": "2026-12-12"
    }
   ]
  }

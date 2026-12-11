@@ -62,6 +62,27 @@
    "qa_warn": [],
    "date": "2026-12-11",
    "stats": {}
+  },
+  {
+   "id": "gMcvrgwtwP8",
+   "title": "Mercury Cooks You at 430°C, Then Freezes You at -180°C",
+   "format": "short",
+   "topic": "What would kill you first on Mercury (Sun 3x bigger 7x brighter, 430 C ground melts lead, 176-day solar day then -180 C night, MESSENGER crash 2015, polar ice)",
+   "hook_type": "question",
+   "hook": "You'd cook at four hundred thirty degrees on Mercury, but what kills you before the minus one-eighty night?",
+   "series": "Kill You First",
+   "ep": 4,
+   "seconds": 38.0,
+   "mood": "dread",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Your skin would never survive Mercury's 430 degrees, but what kills you before the heat?",
+    "Never stand on Mercury: you'd die at 430 degrees, but why does the night kill you too?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-12",
+   "stats": {}
   }
  ],
  "rules": []
