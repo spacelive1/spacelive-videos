@@ -24,5 +24,16 @@
     "date": "2026-12-12"
    }
   ]
+ },
+ "how big really": {
+  "name": "How Big Really",
+  "last": 1,
+  "episodes": [
+   {
+    "ep": 1,
+    "title": "Betelgeuse Is 700x the Sun: Earth Would Vanish Inside ⭐",
+    "date": "2026-12-13"
+   }
+  ]
  }
 }

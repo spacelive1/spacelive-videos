@@ -83,6 +83,27 @@
    "qa_warn": [],
    "date": "2026-12-12",
    "stats": {}
+  },
+  {
+   "id": "sFwJ6HCEHcA",
+   "title": "Betelgeuse Is 700x the Sun: Earth Would Vanish Inside ⭐",
+   "format": "short",
+   "topic": "Betelgeuse in the Sun's place (700x the Sun, swallows Mercury to Mars, 700 ly away, future supernova; VY Canis Majoris past Jupiter)",
+   "hook_type": "question",
+   "hook": "Your Earth would die inside this star, seven hundred times bigger than the Sun. But why can you see it tonight?",
+   "series": "How Big Really",
+   "ep": 1,
+   "seconds": 34.7,
+   "mood": "wonder",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Your planet would vanish before you saw it: why is this star 700x the Sun?",
+    "You would die 700 years before this star's light reached your eyes, but why?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-13",
+   "stats": {}
   }
  ],
  "rules": []
