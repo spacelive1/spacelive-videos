@@ -1,0 +1,277 @@
+{
+ "verdict": "PASS",
+ "fail": 0,
+ "warn": 29,
+ "items": [
+  {
+   "level": "OK",
+   "check": "length",
+   "msg": "9.7 min",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "pace",
+   "msg": "shot holds 30.0 s (aim for under 22 s)",
+   "where": "shot 64 at 9:09.9"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.1 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 6 at 0:23.2"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.8 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 8 at 0:40.5"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.2 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 15 at 1:35.2"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.7 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 18 at 2:02.5"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.1 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 24 at 2:53.3"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 7.5 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 26 at 3:05.1"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 5.5 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 31 at 3:54.3"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.9 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 33 at 4:12.0"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 5.3 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 37 at 4:50.2"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 5.2 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 44 at 5:59.8"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.2 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 46 at 6:19.7"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 5.0 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 47 at 6:33.2"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 6.0 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 50 at 7:03.3"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.7 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 52 at 7:22.1"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.3 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 53 at 7:27.8"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.5 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 56 at 7:59.1"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.1 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 57 at 8:07.8"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 5.2 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 59 at 8:23.0"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.1 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 60 at 8:38.4"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 18.6 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 64 at 9:09.9"
+  },
+  {
+   "level": "OK",
+   "check": "character",
+   "msg": "no character: every shot explains with animation",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet mercury framed \"push\" 3 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "variety",
+   "msg": "19 different camera shots, no framing repeated back to back",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "3.1 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 25 at 3:02.0"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "5.3 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 28 at 3:31.1"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "5.0 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 36 at 4:45.1"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "8.8 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 56 at 7:59.1"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "3.7 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 61 at 8:48.1"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "30.0 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 64 at 9:09.9"
+  },
+  {
+   "level": "WARN",
+   "check": "ending",
+   "msg": "20.8 s of picture after the last word; Shorts should end about 0.8 s after it so they loop",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sync",
+   "msg": "all 163 lines play over their own shots; 207 element(s) land on their words",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "re-hooks",
+   "msg": "longest stretch without a chapter, big or stamp beat: 37 s",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sources",
+   "msg": "18 source link(s) in sources.md",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "audit",
+   "msg": "2900 frames checked on screen: nothing covers YOU's face, no cut-off text, no collisions, every arrow on target",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "video size",
+   "msg": "1920x1080, h264, yuv420p",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "duration",
+   "msg": "579.87 s",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "black frames",
+   "msg": "none",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "frozen picture",
+   "msg": "none",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "loudness",
+   "msg": "-14.6 LUFS",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "peaks",
+   "msg": "true peak -1.2 dBTP",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "silence",
+   "msg": "no dead air",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "contact sheet",
+   "msg": "renders/qa/contact_sheet.jpg (32 frames): look at it before uploading",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sync sheet",
+   "msg": "renders/qa/sync_sheet.jpg (163 lines): check every picture shows what its line says",
+   "where": ""
+  }
+ ]
+}
