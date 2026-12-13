@@ -104,6 +104,33 @@
    "qa_warn": [],
    "date": "2026-12-13",
    "stats": {}
+  },
+  {
+   "id": "yZ2KU8Vqf1M",
+   "title": "How Long Could You Survive on All 8 Planets?",
+   "format": "long",
+   "topic": "How long you'd survive on each planet without a suit (vacuum clock ~15 s on Mercury/Mars, Venus fastest, giants = breath-hold, Uranus -224 C, Neptune 2,000 km/h, LeBlanc 1966, Galileo probe 1995, Maat Mons 2023)",
+   "hook_type": "The Clock",
+   "hook": "You'd black out in fifteen seconds on Mars, and be dead in minutes. But why do the hottest and coldest planets kill you for the exact same reason?",
+   "series": "Kill You First",
+   "ep": 5,
+   "seconds": 580.0,
+   "mood": "dread",
+   "look": null,
+   "thumb": "A",
+   "alt_hooks": [
+    "You have 15 seconds before you black out on most planets, but on Venus you wouldn't even get that, so how long would you really survive on each one?",
+    "Stop thinking heat or cold would kill you on another planet: on 7 of 8 planets it's the air, and you'd have about 15 seconds before you black out."
+   ],
+   "qa_warn": [
+    "ending",
+    "explain",
+    "motion",
+    "pace",
+    "variety"
+   ],
+   "date": "2026-12-13",
+   "stats": {}
   }
  ],
  "rules": []
