@@ -131,6 +131,27 @@
    ],
    "date": "2026-12-13",
    "stats": {}
+  },
+  {
+   "id": "-nzRyHBaVk4",
+   "title": "Uranus Hits -224°C: You'd Freeze Before Neptune Does",
+   "format": "short",
+   "topic": "SHORT FROM LONG: How Long Could You Survive on All 8 Planets? (Uranus -224 C colder than Neptune, 98 deg tilt, Neptune 2,000 km/h winds)",
+   "hook_type": "statistic",
+   "hook": "You'd die at minus two hundred and twenty-four on Uranus. But why?",
+   "series": "Kill You First",
+   "ep": 6,
+   "seconds": 38.0,
+   "mood": "wonder",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Uranus hits minus 224, and you'd die before Neptune gets that cold. Why?",
+    "You'd never survive Uranus at minus 224. But why?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-14",
+   "stats": {}
   }
  ],
  "rules": []
