@@ -42,12 +42,17 @@
  },
  "how big really": {
   "name": "How Big Really",
-  "last": 1,
+  "last": 2,
   "episodes": [
    {
     "ep": 1,
     "title": "Betelgeuse Is 700x the Sun: Earth Would Vanish Inside ⭐",
     "date": "2026-12-13"
+   },
+   {
+    "ep": 2,
+    "title": "Jupiter-Sized Earth: You'd Weigh 11 Times More",
+    "date": "2026-12-17"
    }
   ]
  }

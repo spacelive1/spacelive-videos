@@ -24,7 +24,7 @@
     "avg_pct": 59.96,
     "avg_sec": 29.0,
     "subs": 0.0,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
    }
   },
   {
@@ -51,7 +51,7 @@
     "avg_pct": 47.9,
     "avg_sec": 23.0,
     "subs": 1.0,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
    }
   },
   {
@@ -78,7 +78,7 @@
     "avg_pct": 41.73,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
    }
   },
   {
@@ -105,7 +105,7 @@
     "avg_pct": 46.21,
     "avg_sec": 18.0,
     "subs": 0.0,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
    }
   },
   {
@@ -196,6 +196,29 @@
    ],
    "qa_warn": [],
    "date": "2026-12-16",
+   "stats": {}
+  },
+  {
+   "id": "uQrpFawzspY",
+   "title": "Jupiter-Sized Earth: You'd Weigh 11 Times More",
+   "format": "short",
+   "topic": "What if Earth were the size of Jupiter (11x wider rocky Earth = 11 g, G-LOC blackout, escape ~123 km/s, real Jupiter ~2.5 g because mostly gas)",
+   "hook_type": "question",
+   "hook": "Earth, eleven times wider. Why would you die before standing up?",
+   "series": "How Big Really",
+   "ep": 2,
+   "seconds": 33.6,
+   "mood": "tense",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Why would you die before you stand on an 11x Earth?",
+    "Stop. On an Earth 11x wider, you'd die before standing."
+   ],
+   "qa_warn": [
+    "numbers"
+   ],
+   "date": "2026-12-17",
    "stats": {}
   }
  ],
