@@ -19,7 +19,13 @@
    ],
    "qa_warn": [],
    "date": "2026-12-09",
-   "stats": {}
+   "stats": {
+    "views": 111.0,
+    "avg_pct": 59.96,
+    "avg_sec": 29.0,
+    "subs": 0.0,
+    "updated": "2026-12-16"
+   }
   },
   {
    "id": "3zhKypKU-nU",
@@ -40,7 +46,13 @@
    ],
    "qa_warn": [],
    "date": "2026-12-10",
-   "stats": {}
+   "stats": {
+    "views": 444.0,
+    "avg_pct": 47.9,
+    "avg_sec": 23.0,
+    "subs": 1.0,
+    "updated": "2026-12-16"
+   }
   },
   {
    "id": "OKzM9-T7FQU",
@@ -61,7 +73,13 @@
    ],
    "qa_warn": [],
    "date": "2026-12-11",
-   "stats": {}
+   "stats": {
+    "views": 80.0,
+    "avg_pct": 41.73,
+    "avg_sec": 17.0,
+    "subs": 0.0,
+    "updated": "2026-12-16"
+   }
   },
   {
    "id": "gMcvrgwtwP8",
@@ -82,7 +100,13 @@
    ],
    "qa_warn": [],
    "date": "2026-12-12",
-   "stats": {}
+   "stats": {
+    "views": 262.0,
+    "avg_pct": 46.21,
+    "avg_sec": 18.0,
+    "subs": 0.0,
+    "updated": "2026-12-16"
+   }
   },
   {
    "id": "sFwJ6HCEHcA",
@@ -151,6 +175,27 @@
    ],
    "qa_warn": [],
    "date": "2026-12-14",
+   "stats": {}
+  },
+  {
+   "id": "bGIIbqNWhhI",
+   "title": "What Would Kill You First On 7 of 8 Planets?",
+   "format": "short",
+   "topic": "SHORT FROM LONG: How Long Could You Survive on All 8 Planets? / it's the air that kills you on 7 of 8 planets (too little on Mercury/Mars, 93x too much on Venus, no oxygen on the giants), Earth the strange one with 21% oxygen",
+   "hook_type": "question",
+   "hook": "You'd die on seven of eight planets before heat. Why?",
+   "series": "Kill You First",
+   "ep": 7,
+   "seconds": 41.4,
+   "mood": "tense",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Why do 7 planets kill you before heat or cold?",
+    "Mercury, Venus, Mars: you'd die before the heat. Why?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-16",
    "stats": {}
   }
  ],

@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 6,
+  "last": 7,
   "episodes": [
    {
     "ep": 1,
@@ -32,6 +32,11 @@
     "ep": 6,
     "title": "Uranus Hits -224°C: You'd Freeze Before Neptune Does",
     "date": "2026-12-14"
+   },
+   {
+    "ep": 7,
+    "title": "What Would Kill You First On 7 of 8 Planets?",
+    "date": "2026-12-16"
    }
   ]
  },
