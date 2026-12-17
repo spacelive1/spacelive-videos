@@ -55,5 +55,16 @@
     "date": "2026-12-17"
    }
   ]
+ },
+ "space news": {
+  "name": "Space News",
+  "last": 1,
+  "episodes": [
+   {
+    "ep": 1,
+    "title": "Biggest Supermoon Since 2018: What If It Came 10x Closer?",
+    "date": "2026-12-18"
+   }
+  ]
  }
 }

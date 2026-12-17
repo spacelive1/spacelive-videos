@@ -220,6 +220,29 @@
    ],
    "date": "2026-12-17",
    "stats": {}
+  },
+  {
+   "id": "h0E9ajhZkpE",
+   "title": "Biggest Supermoon Since 2018: What If It Came 10x Closer?",
+   "format": "short",
+   "topic": "Dec 23 2026 supermoon, closest full Moon since Jan 2018 (356,740 km); what if the Moon came 10x closer: tides 1/d^3 (8x at half distance, 1,000x at 10x closer), coasts under twice a day; Moon recedes 3.8 cm/yr (laser ranging)",
+   "hook_type": "impossible-claim",
+   "hook": "You'd die if your Moon came ten times closer. But how?",
+   "series": "Space News",
+   "ep": 1,
+   "seconds": 35.5,
+   "mood": "wonder",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "You'd die before seeing a Moon 10x closer. Why?",
+    "Your Moon 10x closer? You'd never survive. But why?"
+   ],
+   "qa_warn": [
+    "pace"
+   ],
+   "date": "2026-12-18",
+   "stats": {}
   }
  ],
  "rules": []
