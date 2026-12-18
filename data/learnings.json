@@ -24,7 +24,7 @@
     "avg_pct": 59.96,
     "avg_sec": 29.0,
     "subs": 0.0,
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
    }
   },
   {
@@ -51,7 +51,7 @@
     "avg_pct": 47.9,
     "avg_sec": 23.0,
     "subs": 1.0,
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
    }
   },
   {
@@ -78,7 +78,7 @@
     "avg_pct": 41.73,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
    }
   },
   {
@@ -105,7 +105,7 @@
     "avg_pct": 46.21,
     "avg_sec": 18.0,
     "subs": 0.0,
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
    }
   },
   {
@@ -242,6 +242,29 @@
     "pace"
    ],
    "date": "2026-12-18",
+   "stats": {}
+  },
+  {
+   "id": "qyf0B828lLI",
+   "title": "Webb Planet STORM 58: What Would Kill You First?",
+   "format": "short",
+   "topic": "STORM 58 / Webb flaring baby planets + first exomoon candidates (Dec 2026)",
+   "hook_type": "question",
+   "hook": "You'd die before touching this one-million-year-old planet. Why?",
+   "series": "Kill You First",
+   "ep": 1,
+   "seconds": 40.5,
+   "mood": "dread",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Why would you die before reaching this 2,000-degree planet?",
+    "Stop. This newborn planet would kill you 3 ways. Why?"
+   ],
+   "qa_warn": [
+    "pace"
+   ],
+   "date": "2026-12-19",
    "stats": {}
   }
  ],
