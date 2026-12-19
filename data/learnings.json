@@ -24,7 +24,7 @@
     "avg_pct": 59.96,
     "avg_sec": 29.0,
     "subs": 0.0,
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
    }
   },
   {
@@ -51,7 +51,7 @@
     "avg_pct": 47.9,
     "avg_sec": 23.0,
     "subs": 1.0,
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
    }
   },
   {
@@ -78,7 +78,7 @@
     "avg_pct": 41.73,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
    }
   },
   {
@@ -105,7 +105,7 @@
     "avg_pct": 46.21,
     "avg_sec": 18.0,
     "subs": 0.0,
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
    }
   },
   {
@@ -265,6 +265,27 @@
     "pace"
    ],
    "date": "2026-12-19",
+   "stats": {}
+  },
+  {
+   "id": "muk9VY_-lHo",
+   "title": "Dec 20 Solar Storm: In Space, Your Eyes Would Flash",
+   "format": "short",
+   "topic": "Dec 20-21 2026 solar storm (CME Dec 17, NOAA G1 watch) / astronauts see cosmic-ray flashes with eyes closed (Apollo ~every 2.9 min), Aug 1972 storm between Apollo 16 and 17",
+   "hook_type": "question",
+   "hook": "Stop. In space, you'd see flashes every three minutes. But why?",
+   "series": "Kill You First",
+   "ep": 8,
+   "seconds": 38.4,
+   "mood": "wonder",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Stop. You'd see flashes every 3 minutes in space. Why?",
+    "Stop. In space, your eyes flash every 3 minutes. Why?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-20",
    "stats": {}
   }
  ],
