@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 8,
+  "last": 9,
   "episodes": [
    {
     "ep": 1,
@@ -47,6 +47,11 @@
     "ep": 8,
     "title": "Dec 20 Solar Storm: In Space, Your Eyes Would Flash",
     "date": "2026-12-20"
+   },
+   {
+    "ep": 9,
+    "title": "Chelyabinsk 2013: What Would Hurt You First?",
+    "date": "2026-12-21"
    }
   ]
  },

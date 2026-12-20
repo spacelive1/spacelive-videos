@@ -1,0 +1,789 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "captionStyle": "pill",
+ "title": "Chelyabinsk 2013: What Would Hurt You First?",
+ "mood": "tense",
+ "loop": true,
+ "captions": "words.json",
+ "lines": "lines.json",
+ "brand": {
+  "series": "Kill You First",
+  "ep": 9,
+  "handle": "@spacelive1",
+  "y": 0.135
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.02,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "asteroid",
+     "id": "rock",
+     "x": 430,
+     "y": 560,
+     "r": 80,
+     "vx": 150,
+     "vy": 40,
+     "seed": 6,
+     "burn": 1,
+     "dir": 0.26,
+     "spin": 0.4
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.1,
+     "speed": 1.8,
+     "z": 0.7
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 2.0,
+     "speed": 2.6,
+     "size": 1.4,
+     "z": 1.4
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 760,
+     "y": 1130,
+     "s": 560,
+     "mood": "scared",
+     "pose": "panic",
+     "light": -2.6
+    },
+    {
+     "type": "big",
+     "text": "1,500 HURT",
+     "sub": "THE ASTEROID NEVER HIT THE GROUND",
+     "y": 0.2,
+     "size": 150,
+     "tone": "yellow",
+     "t0": -0.25
+    },
+    {
+     "type": "flash",
+     "dur": 0.45,
+     "a": 0.7,
+     "cue": "Stop.",
+     "t0": 0.07
+    },
+    {
+     "type": "tag",
+     "text": "CHELYABINSK, RUSSIA \u00b7 15 FEB 2013",
+     "x": 0.06,
+     "y": 0.36,
+     "cue": "asteroid",
+     "t0": 1.31
+    },
+    {
+     "type": "pill",
+     "text": "IT EXPLODED ~30 km UP",
+     "x": 0.1,
+     "y": 0.42,
+     "tone": "red",
+     "cue": "never",
+     "t0": 1.83
+    }
+   ],
+   "lines": [
+    0,
+    1
+   ],
+   "cam": {
+    "shot": "low",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "low"
+     },
+     {
+      "at": 1.31,
+      "shot": "eye"
+     }
+    ],
+    "shake": 6
+   }
+  },
+  {
+   "start": 3.02,
+   "end": 5.72,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.1,
+     "speed": 1.8,
+     "z": 0.7
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 2.6,
+     "speed": 2.6,
+     "size": 1.4,
+     "z": 1.4
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 560,
+     "y": 1150,
+     "s": 700,
+     "mood": "shock",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "type": "counter",
+     "label": "INJURED",
+     "from": 0,
+     "to": 1500,
+     "unit": "people",
+     "x": 0.5,
+     "y": 0.17,
+     "t1": 1.14,
+     "cue": "1,500",
+     "t0": 0.21
+    },
+    {
+     "type": "stamp",
+     "text": "WHY?",
+     "x": 0.5,
+     "y": 0.38,
+     "size": 130,
+     "tone": "yellow",
+     "cue": "Why?",
+     "t0": 2.09
+    }
+   ],
+   "lines": [
+    2,
+    3
+   ],
+   "cam": {
+    "shot": "track",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "track"
+     },
+     {
+      "at": 2.09,
+      "shot": "eye"
+     }
+    ]
+   },
+   "trans": "cut"
+  },
+  {
+   "start": 5.72,
+   "end": 7.91,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 540,
+     "y": 1300,
+     "r": 760,
+     "lon": 60,
+     "z": 0.8,
+     "spin": 0.01,
+     "light": -2.4
+    },
+    {
+     "type": "mapview",
+     "title": "WHERE IT HAPPENED",
+     "w": 0.86,
+     "y": 0.36,
+     "lon0": 60,
+     "t0": 0,
+     "marks": [
+      {
+       "lat": 55.15,
+       "lon": 61.4,
+       "label": "CHELYABINSK",
+       "tone": "red",
+       "pulse": true,
+       "at": 0.95
+      }
+     ]
+    },
+    {
+     "type": "pill",
+     "text": "ABOUT 20 m WIDE \u00b7 19 km/s",
+     "x": 0.12,
+     "y": 0.5,
+     "tone": "red",
+     "cue": "gets",
+     "t0": 1.07
+    }
+   ],
+   "line": 4,
+   "cam": {
+    "shot": "orbit"
+   }
+  },
+  {
+   "start": 7.91,
+   "end": 11.18,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "asteroid",
+     "id": "rock",
+     "x": 180,
+     "y": 260,
+     "r": 40,
+     "vx": 150,
+     "vy": 40,
+     "seed": 6,
+     "burn": 1,
+     "dir": 0.26,
+     "spin": 0.4
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 800,
+     "y": 1180,
+     "s": 480,
+     "mood": "calm",
+     "pose": "float",
+     "light": -2.6
+    },
+    {
+     "type": "flash",
+     "dur": 0.7,
+     "a": 0.85,
+     "cue": "flash,",
+     "t0": 0.8
+    },
+    {
+     "type": "shockwave",
+     "x": 0.3,
+     "y": 0.16,
+     "r": 0.35,
+     "shake": 0,
+     "flash": false,
+     "cue": "flash,",
+     "t0": 0.8
+    },
+    {
+     "type": "pill",
+     "text": "BRIGHTER THAN THE SUN",
+     "x": 0.06,
+     "y": 0.3,
+     "tone": "red",
+     "cue": "flash,",
+     "t0": 1.0
+    },
+    {
+     "type": "callout",
+     "target": "you",
+     "text": "YOU",
+     "lx": 0.3,
+     "ly": 0.46,
+     "cue": "you",
+     "t0": 2.19
+    }
+   ],
+   "line": 5,
+   "cam": {
+    "shot": "high",
+    "cuts": "auto",
+    "every": 1.4
+   }
+  },
+  {
+   "start": 11.18,
+   "end": 13.08,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 700,
+     "y": 1120,
+     "s": 620,
+     "mood": "calm",
+     "pose": "reach",
+     "flip": true,
+     "vx": -30
+    },
+    {
+     "type": "label",
+     "text": "TO THE WINDOW",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 54,
+     "tone": "yellow",
+     "underline": true,
+     "cue": "window",
+     "t0": 0.85
+    },
+    {
+     "type": "label",
+     "text": "to look",
+     "x": 0.5,
+     "y": 0.27,
+     "size": 38,
+     "cue": "look.",
+     "t0": 1.29
+    }
+   ],
+   "line": 6,
+   "cam": {
+    "shot": "track",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "eye"
+     },
+     {
+      "at": 0.85,
+      "shot": "low"
+     }
+    ]
+   },
+   "trans": "cut"
+  },
+  {
+   "start": 13.08,
+   "end": 17.82,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "chain",
+     "y": 0.34,
+     "steps": [
+      {
+       "text": "FLASH",
+       "sub": "speed of light",
+       "at": 0
+      },
+      {
+       "text": "SHOCK WAVE",
+       "sub": "takes its time",
+       "at": 2.59,
+       "tone": "red"
+      },
+      {
+       "text": "WINDOWS",
+       "sub": "still in one piece...",
+       "at": 3.71,
+       "tone": "red"
+      }
+     ],
+     "cue": "flash",
+     "t0": 0.31
+    },
+    {
+     "type": "flash",
+     "dur": 0.4,
+     "a": 0.6,
+     "cue": "flash",
+     "t0": 0.36
+    },
+    {
+     "type": "vector",
+     "x": 0.2,
+     "y": 0.52,
+     "dir": "right",
+     "len": 600,
+     "tone": "yellow",
+     "label": "LIGHT: INSTANT",
+     "cue": "light.",
+     "t0": 1.81
+    },
+    {
+     "type": "vector",
+     "x": 0.2,
+     "y": 0.58,
+     "dir": "right",
+     "len": 180,
+     "tone": "red",
+     "label": "SHOCK WAVE: SLOW",
+     "cue": "shock",
+     "t0": 2.9
+    }
+   ],
+   "lines": [
+    7,
+    8
+   ],
+   "cam": {
+    "shot": "tilt-down",
+    "cuts": "auto",
+    "every": 1.5
+   }
+  },
+  {
+   "start": 17.82,
+   "end": 20.24,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.1,
+     "speed": 1.8,
+     "z": 0.7
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 600,
+     "y": 1100,
+     "s": 560,
+     "mood": "scared",
+     "pose": "tumble",
+     "spin": 0.9,
+     "vx": 120
+    },
+    {
+     "type": "shockwave",
+     "x": 0.5,
+     "y": 0.4,
+     "r": 0.75,
+     "shake": 20,
+     "cue": "arrived,",
+     "t0": 0.44
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 3.2,
+     "speed": 4,
+     "size": 1.4,
+     "z": 1.4,
+     "cue": "windows",
+     "t0": 1.24
+    },
+    {
+     "type": "stamp",
+     "text": "GLASS",
+     "x": 0.5,
+     "y": 0.28,
+     "size": 140,
+     "cue": "in.",
+     "t0": 1.72
+    }
+   ],
+   "line": 9,
+   "cam": {
+    "shot": "crash"
+   },
+   "trans": "flash"
+  },
+  {
+   "start": 20.24,
+   "end": 25.8,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.1,
+     "speed": 1.8,
+     "z": 0.7
+    },
+    {
+     "type": "icons",
+     "count": 30,
+     "cols": 6,
+     "icon": "person",
+     "from": 0,
+     "to": 30,
+     "label": "1 ICON = 50 PEOPLE",
+     "big": "1,500",
+     "y": 0.22,
+     "size": 60,
+     "t1a": 0,
+     "t1": 2.26,
+     "cue": "fifteen",
+     "t0": 0.64
+    },
+    {
+     "type": "pill",
+     "text": "MOSTLY CUT BY FLYING GLASS",
+     "x": 0.1,
+     "y": 0.58,
+     "tone": "red",
+     "cue": "glass.",
+     "t0": 4.85
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.6,
+     "speed": 2.6,
+     "size": 1.4,
+     "z": 1.4,
+     "cue": "flying",
+     "t0": 4.8
+    }
+   ],
+   "line": 10,
+   "cam": {
+    "shot": "eye",
+    "cuts": "auto",
+    "every": 1.6
+   },
+   "trans": "cut"
+  },
+  {
+   "start": 25.8,
+   "end": 30.44,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "counter",
+     "label": "BUILDINGS DAMAGED",
+     "from": 0,
+     "to": 7200,
+     "x": 0.5,
+     "y": 0.17,
+     "t1": 1.56,
+     "cue": "Seven",
+     "t0": 0.12
+    },
+    {
+     "type": "label",
+     "text": "ACROSS 6 CITIES",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 58,
+     "tone": "red",
+     "underline": true,
+     "cue": "six",
+     "t0": 3.71
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 760,
+     "y": 1180,
+     "s": 460,
+     "mood": "shock",
+     "pose": "float",
+     "light": -2.6
+    }
+   ],
+   "line": 11,
+   "cam": {
+    "shot": "high",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "high"
+     },
+     {
+      "at": 2.35,
+      "shot": "tilt-up"
+     }
+    ]
+   }
+  },
+  {
+   "start": 30.44,
+   "end": 33.34,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 700,
+     "y": 1900,
+     "r": 1100,
+     "lon": 60,
+     "z": 0.8,
+     "light": -2.4
+    },
+    {
+     "type": "asteroid",
+     "id": "rock2",
+     "x": 540,
+     "y": 760,
+     "r": 220,
+     "seed": 6,
+     "spin": 0.3,
+     "burn": 0
+    },
+    {
+     "type": "label",
+     "text": "\u2248 20 m \u00b7 a house-sized rock",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 44,
+     "tone": "yellow",
+     "cue": "size,",
+     "t0": 0.8
+    },
+    {
+     "type": "scalebar",
+     "x": 0.72,
+     "y": 0.4,
+     "w": 0.22,
+     "dir": "v",
+     "text": "20 m",
+     "t1": 0.8,
+     "tone": "yellow",
+     "cue": "rock",
+     "t0": 1.5
+    },
+    {
+     "type": "stamp",
+     "text": "NOT THE ROCK",
+     "x": 0.5,
+     "y": 0.52,
+     "size": 110,
+     "tone": "green",
+     "cue": "doesn't",
+     "t0": 1.73
+    }
+   ],
+   "line": 12,
+   "cam": {
+    "shot": "push",
+    "on": "rock2",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "push",
+      "on": "rock2"
+     },
+     {
+      "at": 1.73,
+      "shot": "close",
+      "on": "rock2"
+     }
+    ]
+   },
+   "trans": "leak"
+  },
+  {
+   "start": 33.34,
+   "end": 35.55,
+   "els": [
+    {
+     "type": "city",
+     "sun": 0.08,
+     "lights": 0.8,
+     "seed": 9
+    },
+    {
+     "type": "asteroid",
+     "id": "rock",
+     "x": 260,
+     "y": 340,
+     "r": 46,
+     "vx": 150,
+     "vy": 40,
+     "seed": 6,
+     "burn": 1,
+     "dir": 0.26,
+     "spin": 0.4
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.1,
+     "speed": 1.8,
+     "z": 0.7
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 2.0,
+     "speed": 2.6,
+     "size": 1.4,
+     "z": 1.4
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 760,
+     "y": 1130,
+     "s": 560,
+     "mood": "scared",
+     "pose": "panic",
+     "light": -2.6
+    },
+    {
+     "type": "stamp",
+     "text": "YOUR OWN WINDOW",
+     "x": 0.5,
+     "y": 0.3,
+     "size": 100,
+     "cue": "window",
+     "t0": 0.63
+    }
+   ],
+   "line": 13,
+   "cam": {
+    "shot": "low",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "eye"
+     },
+     {
+      "at": 0.63,
+      "shot": "low"
+     }
+    ],
+    "punch": [
+     0.37
+    ]
+   },
+   "trans": "cut"
+  }
+ ]
+}
