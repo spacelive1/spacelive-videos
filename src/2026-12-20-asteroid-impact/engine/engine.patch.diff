@@ -1,0 +1,30 @@
+623a624,645
+> // asteroid (added 20 Dec 2026, Space Live run): a lumpy, cratered space rock that tumbles. `x y r` · `spin` (rad/s, .15) · `rot` · `seed`
+> // · `light` (radians the sunlight comes from, -2.4 = top-left) · `burn` (0-1: atmospheric entry, a glowing plasma front and a fiery
+> // trail) or `burnAt` (shot seconds the burn ramps up over `burnT`, 1.2 s) · `dir` (radians of travel, for the trail; default .6 = down-right).
+> E.asteroid = (e, t) => { const { x, y, r } = e, R = rng(e.seed || 3), N = 30, rot = (e.rot || 0) + (e.spin ?? .15) * t, la = e.light ?? -2.4;
+>   const bu = e.burnAt != null ? eio(seg(t, e.burnAt, e.burnAt + (e.burnT ?? 1.2))) * (e.burn ?? 1) : (e.burn || 0), dir = e.dir ?? .6, ux = Math.cos(dir), uy = Math.sin(dir);
+>   const rad = []; const ph = [R() * TAU, R() * TAU, R() * TAU]; for (let i = 0; i < N; i++) { const a = i / N * TAU; rad.push(1 + .16 * Math.sin(2 * a + ph[0]) + .09 * Math.sin(3 * a + ph[1]) + .05 * Math.sin(5 * a + ph[2]) + .04 * (R() - .5)); }
+>   const pts = rad.map((q, i) => { const a = i / N * TAU + rot; return [x + Math.cos(a) * r * q * 1.08, y + Math.sin(a) * r * q * .86]; });
+>   const path = () => { c.beginPath(); pts.forEach(([px, py], i) => { const [nx, ny] = pts[(i + 1) % N], mx = (px + nx) / 2, my = (py + ny) / 2; i ? c.quadraticCurveTo(px, py, mx, my) : c.moveTo(mx, my); }); c.closePath(); };
+>   if (bu > 0) { c.save(); c.globalCompositeOperation = 'lighter'; const L = r * (3 + 9 * bu), nx = -uy, ny = ux;
+>     for (let i = 0; i < 46; i++) { const u = i / 46, d = u * L, j = Math.sin(i * 1.7 + t * 9) * r * .12 * u, pr = r * (1.05 - .55 * u) * (1 + .08 * Math.sin(t * 20 + i)), px = x - ux * d + nx * j, py = y - uy * d + ny * j;
+>       const g = c.createRadialGradient(px, py, 0, px, py, pr); const hot = 1 - u; g.addColorStop(0, `rgba(255,${190 + 60 * hot},${120 + 110 * hot},${.22 * bu * (1 - u * .8)})`); g.addColorStop(.5, `rgba(255,${110 + 60 * hot},40,${.1 * bu * (1 - u)})`); g.addColorStop(1, 'rgba(255,90,20,0)');
+>       c.fillStyle = g; c.beginPath(); c.arc(px, py, pr, 0, TAU); c.fill(); }
+>     for (let i = 0; i < 30; i++) { const u = (i / 30 + t * 1.3 + hash(i)) % 1, d = u * L * 1.1, j = (hash(i * 5.1) - .5) * r * 1.6 * (.4 + u); c.fillStyle = `rgba(255,${160 + 80 * hash(i)},80,${(1 - u) * .8 * bu})`; c.beginPath(); c.arc(x - ux * d + nx * j, y - uy * d + ny * j, r * .035 * (1 - u * .6), 0, TAU); c.fill(); }
+>     const fg = c.createRadialGradient(x + ux * r * .4, y + uy * r * .4, 0, x, y, r * 2.2); fg.addColorStop(0, `rgba(255,245,220,${.75 * bu})`); fg.addColorStop(.45, `rgba(255,150,60,${.4 * bu})`); fg.addColorStop(1, 'rgba(255,100,30,0)'); c.fillStyle = fg; c.beginPath(); c.arc(x, y, r * 2.2, 0, TAU); c.fill(); c.restore(); }
+>   c.save(); path(); c.clip(); const lx = Math.cos(la), ly = Math.sin(la);
+>   const g = c.createRadialGradient(x + lx * r * .5, y + ly * r * .5, r * .1, x, y, r * 1.5); g.addColorStop(0, '#a59a8b'); g.addColorStop(.5, '#6b625a'); g.addColorStop(1, '#1d1a18'); c.fillStyle = g; c.fillRect(x - r * 2, y - r * 2, r * 4, r * 4);
+>   const Rc = rng((e.seed || 3) * 7 + 1); for (let i = 0; i < 11; i++) { const a = Rc() * TAU + rot, d = Math.sqrt(Rc()) * r * .8, cr = r * (.04 + .13 * Rc() * Rc()), cx = x + Math.cos(a) * d, cy = y + Math.sin(a) * d * .8;
+>     c.fillStyle = 'rgba(25,20,18,.28)'; c.beginPath(); c.ellipse(cx, cy, cr, cr * .8, 0, 0, TAU); c.fill(); c.strokeStyle = 'rgba(200,190,175,.18)'; c.lineWidth = cr * .22; c.beginPath(); c.ellipse(cx + lx * cr * .1, cy + ly * cr * .1, cr, cr * .8, 0, la + Math.PI * .6, la + Math.PI * 1.4, true); c.stroke(); }
+>   for (let i = 0; i < 260; i++) { const a = Rc() * TAU, d = Math.sqrt(Rc()) * r, bx = x + Math.cos(a) * d, by = y + Math.sin(a) * d; c.fillStyle = Rc() > .5 ? 'rgba(220,210,195,.25)' : 'rgba(15,12,10,.35)'; c.beginPath(); c.arc(bx, by, r * .007 * (1 + 2 * Rc()), 0, TAU); c.fill(); }
+>   const sh = c.createLinearGradient(x + lx * r, y + ly * r, x - lx * r, y - ly * r); sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(.55, 'rgba(0,0,0,.25)'); sh.addColorStop(1, 'rgba(0,0,0,.85)'); c.fillStyle = sh; c.fillRect(x - r * 2, y - r * 2, r * 4, r * 4);
+>   if (bu > 0) { const hg = c.createLinearGradient(x + ux * r, y + uy * r, x - ux * r, y - uy * r); hg.addColorStop(0, `rgba(255,170,80,${.85 * bu})`); hg.addColorStop(.5, `rgba(255,90,30,${.3 * bu})`); hg.addColorStop(1, 'rgba(255,90,30,0)'); c.fillStyle = hg; c.fillRect(x - r * 2, y - r * 2, r * 4, r * 4); }
+>   c.restore(); c.save(); path(); c.strokeStyle = 'rgba(230,220,205,.18)'; c.lineWidth = r * .02; c.stroke(); c.restore(); if (bu > .05) light(x + ux * r * .5, y + uy * r * .5, 1.2 * bu, [255, 190, 120], bu > .5); };
+1079a1102,1103
+> // flash (added 20 Dec 2026, Space Live run; documented in elements.md but missing): a white flash. `dur` (.4) · `a` (peak alpha, 1)
+> O.flash = (e, t) => { const d = e.dur ?? .4, a = (e.a ?? 1) * (1 - seg(t, d * .15, d)) * seg(t, 0, .04); if (a <= 0) return; c.save(); c.globalAlpha = a; c.fillStyle = '#fff8ea'; c.fillRect(0, 0, W, H); c.restore(); };
+1596c1620
+< const WORLD = new Set(['planet', 'sun', 'blackhole', 'astronaut', 'descent', 'surface', 'city', 'probe', 'rocket', 'airship', 'particles', 'impact', 'beam', 'macro']);
+---
+> const WORLD = new Set(['planet', 'sun', 'blackhole', 'astronaut', 'descent', 'surface', 'city', 'probe', 'rocket', 'airship', 'particles', 'impact', 'beam', 'macro', 'asteroid']);

@@ -1,0 +1,199 @@
+{
+ "verdict": "PASS",
+ "fail": 0,
+ "warn": 15,
+ "items": [
+  {
+   "level": "OK",
+   "check": "length",
+   "msg": "8.9 min",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.7 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 30 at 4:14.3"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 4.4 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 41 at 5:54.0"
+  },
+  {
+   "level": "WARN",
+   "check": "motion",
+   "msg": "nothing new for 20.0 s (aim for a new thing every 3 s): add a pill, punch, counter or callout",
+   "where": "shot 55 at 8:32.2"
+  },
+  {
+   "level": "OK",
+   "check": "you",
+   "msg": "YOU appears in 19 of 55 shots (35%; aim for 30%+)",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet earth framed \"wide\" 3 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet earth framed \"push\" 3 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet earth framed \"orbit\" 3 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet earth framed \"dutch\" 3 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "pace",
+   "msg": "7.0 s on one camera angle: cut to a new angle every ~1.5 s (`cam.cuts`)",
+   "where": "shot 55 at 8:32.2"
+  },
+  {
+   "level": "WARN",
+   "check": "pace",
+   "msg": "7.0 s on one camera angle: cut to a new angle every ~1.5 s (`cam.cuts`)",
+   "where": "shot 55 at 8:39.2"
+  },
+  {
+   "level": "OK",
+   "check": "variety",
+   "msg": "21 different camera shots, no framing repeated back to back",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "11.3 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 27 at 3:49.0"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "14.9 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 41 at 5:54.0"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "11.4 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 43 at 6:22.8"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "8.0 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 52 at 8:05.2"
+  },
+  {
+   "level": "WARN",
+   "check": "explain",
+   "msg": "20.0 s with only a backdrop and words: show how or how much (an explainer, a number-object, the body or a photo)",
+   "where": "shot 55 at 8:32.2"
+  },
+  {
+   "level": "WARN",
+   "check": "ending",
+   "msg": "20.8 s of picture after the last word; Shorts should end about 0.8 s after it so they loop",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sync",
+   "msg": "all 129 lines play over their own shots; 145 element(s) land on their words",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "re-hooks",
+   "msg": "longest stretch without a chapter, big or stamp beat: 73 s",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sources",
+   "msg": "9 source link(s) in sources.md",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "audit",
+   "msg": "2785 frames checked on screen: nothing covers YOU's face, no cut-off text, no collisions, every arrow on target",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "video size",
+   "msg": "1920x1080, h264, yuv420p",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "duration",
+   "msg": "532.20 s",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "black frames",
+   "msg": "none",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "empty picture",
+   "msg": "something to look at in every frame",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "frozen picture",
+   "msg": "none",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "loudness",
+   "msg": "-14.5 LUFS",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "peaks",
+   "msg": "true peak -1.1 dBTP",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "silence",
+   "msg": "no dead air",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "contact sheet",
+   "msg": "renders/qa/contact_sheet.jpg (28 frames): look at it before uploading",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sync sheet",
+   "msg": "renders/qa/sync_sheet.jpg (129 lines): check every picture shows what its line says",
+   "where": ""
+  }
+ ]
+}
