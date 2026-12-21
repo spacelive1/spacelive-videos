@@ -311,6 +311,33 @@
    ],
    "date": "2026-12-21",
    "stats": {}
+  },
+  {
+   "id": "6UJYOAWhDao",
+   "title": "Asteroid Impact: What Would Kill You First at 3 Sizes?",
+   "format": "long",
+   "topic": "Asteroid impact at 3 sizes (Chelyabinsk, Tunguska, Chicxulub) + DART/Hera, trending 2026 YV flyby Dec 21 2026",
+   "hook_type": "question",
+   "hook": "Stop. Tomorrow, an asteroid up to ninety meters wide flies past Earth. If it hit, what would kill you first?",
+   "series": "Kill You First",
+   "ep": 9,
+   "seconds": 532.0,
+   "mood": "dread",
+   "look": null,
+   "thumb": "A",
+   "alt_hooks": [
+    "Stop. In 2013, an asteroid hurt 1,500 people, and the rock never touched you or them. So what kills you first?",
+    "Your house is safe from a 20 meter asteroid. Your windows are not. Here's why you'd die standing next to them."
+   ],
+   "qa_warn": [
+    "ending",
+    "explain",
+    "motion",
+    "pace",
+    "variety"
+   ],
+   "date": "2026-12-21",
+   "stats": {}
   }
  ],
  "rules": []
