@@ -78,12 +78,17 @@
  },
  "space news": {
   "name": "Space News",
-  "last": 1,
+  "last": 2,
   "episodes": [
    {
     "ep": 1,
     "title": "Biggest Supermoon Since 2018: What If It Came 10x Closer?",
     "date": "2026-12-18"
+   },
+   {
+    "ep": 2,
+    "title": "Starship Flight 16 Booster Caught: Could You Ride It Home?",
+    "date": "2026-12-22"
    }
   ]
  }
