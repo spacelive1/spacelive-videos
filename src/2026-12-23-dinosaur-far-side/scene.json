@@ -1,0 +1,1006 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "fps": 60,
+ "captionStyle": "pill",
+ "title": "Dinosaur Asteroid: 25 Trillion Tons Hit You a World Away",
+ "mood": "tense",
+ "loop": true,
+ "captions": "words.json",
+ "lines": "lines.json",
+ "brand": {
+  "series": "Kill You First",
+  "ep": 10,
+  "handle": "@spacelive1",
+  "y": 0.135
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.75,
+   "els": [
+    {
+     "type": "surface",
+     "kind": "venus",
+     "heat": 4,
+     "seed": 3,
+     "cols": [
+      "#1a0604",
+      "#5a1408",
+      "#a8300c",
+      "#3a0c06",
+      "#260804",
+      "#120302"
+     ]
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 2.2,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7,
+     "fade": 0
+    },
+    {
+     "type": "asteroid",
+     "id": "rock",
+     "x": 800,
+     "y": 430,
+     "r": 60,
+     "burn": 1,
+     "dir": 2.2,
+     "seed": 6,
+     "spin": 0.4,
+     "vx": -60,
+     "vy": 70
+    },
+    {
+     "type": "asteroid",
+     "id": "rock2",
+     "x": 260,
+     "y": 300,
+     "r": 34,
+     "burn": 1,
+     "dir": 2.2,
+     "seed": 3,
+     "spin": 0.4,
+     "vx": -40,
+     "vy": 60
+    },
+    {
+     "type": "impact",
+     "x": 250,
+     "y": 1250,
+     "s": 120,
+     "from": [
+      -1,
+      -2.2
+     ],
+     "fall": 0.5,
+     "seed": 2,
+     "cue": "Stop.",
+     "t0": 0.07
+    },
+    {
+     "type": "impact",
+     "x": 900,
+     "y": 1320,
+     "s": 150,
+     "from": [
+      1,
+      -2
+     ],
+     "fall": 0.5,
+     "seed": 5,
+     "cue": "away.",
+     "t0": 1.6
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 600,
+     "y": 1080,
+     "s": 560,
+     "mood": "scared",
+     "pose": "panic",
+     "light": -1.75
+    },
+    {
+     "type": "you",
+     "lx": 860,
+     "ly": 760
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.1,
+     "speed": 2.4,
+     "size": 1.4,
+     "dir": 1.45,
+     "z": 1.4,
+     "fade": 0
+    },
+    {
+     "type": "big",
+     "text": "25 TRILLION TONS",
+     "sub": "OF MOLTEN ROCK \u00b7 A WORLD AWAY",
+     "y": 0.19,
+     "size": 120,
+     "tone": "yellow",
+     "t0": -0.25
+    },
+    {
+     "type": "flash",
+     "dur": 0.4,
+     "a": 0.6,
+     "cue": "Stop.",
+     "t0": 0.07
+    },
+    {
+     "type": "pill",
+     "text": "FALLING ON YOU",
+     "x": 0.3,
+     "y": 0.315,
+     "tone": "red",
+     "cue": "trillion",
+     "t0": 3.44
+    }
+   ],
+   "lines": [
+    0,
+    2
+   ],
+   "cam": {
+    "shot": "low",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "low"
+     },
+     {
+      "at": 1.37,
+      "shot": "eye"
+     },
+     {
+      "at": 2.66,
+      "shot": "track"
+     }
+    ],
+    "shake": 5,
+    "punch": [
+     1.6,
+     2.66
+    ]
+   }
+  },
+  {
+   "start": 4.75,
+   "end": 6.54,
+   "els": [
+    {
+     "type": "surface",
+     "kind": "venus",
+     "heat": 4,
+     "seed": 3,
+     "cols": [
+      "#1a0604",
+      "#5a1408",
+      "#a8300c",
+      "#3a0c06",
+      "#260804",
+      "#120302"
+     ]
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 2,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 560,
+     "y": 1000,
+     "s": 760,
+     "mood": "shock",
+     "pose": "panic",
+     "rot": -0.08,
+     "light": -1.75
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.8,
+     "speed": 2.4,
+     "size": 1.4,
+     "dir": 1.45,
+     "z": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "WHY?",
+     "x": 0.5,
+     "y": 0.24,
+     "size": 150,
+     "tone": "yellow",
+     "cue": "Why?",
+     "t0": 1.26
+    }
+   ],
+   "lines": [
+    3,
+    4
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "you",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "close",
+      "on": "you"
+     },
+     {
+      "at": 1.26,
+      "shot": "medium",
+      "on": "you"
+     }
+    ]
+   },
+   "trans": "cut"
+  },
+  {
+   "start": 6.54,
+   "end": 9.34,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 540,
+     "y": 960,
+     "r": 700,
+     "lon": 0,
+     "light": -2.4,
+     "z": 0.8,
+     "spin": 0.01
+    },
+    {
+     "type": "mapview",
+     "kind": "earth",
+     "x": 0.5,
+     "y": 0.38,
+     "w": 0.92,
+     "title": "WHERE YOU STAND",
+     "equator": true,
+     "marks": [
+      {
+       "lat": 21.3,
+       "lon": -89.5,
+       "label": "IMPACT",
+       "tone": "red",
+       "at": 0,
+       "pulse": true
+      },
+      {
+       "lat": -21.3,
+       "lon": 90.5,
+       "label": "YOU",
+       "tone": "yellow",
+       "at": 2.51,
+       "pulse": true
+      }
+     ],
+     "paths": [
+      {
+       "from": [
+        21.3,
+        -89.5
+       ],
+       "to": [
+        -21.3,
+        90.5
+       ],
+       "at": 1.52,
+       "t1": 1.0,
+       "label": "THE OTHER SIDE OF THE WORLD",
+       "tone": "yellow"
+      }
+     ],
+     "cue": "far",
+     "t0": 0.32
+    }
+   ],
+   "line": 5,
+   "cam": {
+    "shot": "wide",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "wide"
+     },
+     {
+      "at": 1.52,
+      "shot": "medium"
+     },
+     {
+      "at": 2.51,
+      "shot": "close"
+     }
+    ],
+    "punch": [
+     1.92
+    ]
+   }
+  },
+  {
+   "start": 9.34,
+   "end": 10.94,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 540,
+     "y": 2300,
+     "r": 1500,
+     "lon": 100,
+     "light": -0.3,
+     "phase": 2.2,
+     "z": 0.8
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 560,
+     "y": 1040,
+     "s": 420,
+     "mood": "happy",
+     "pose": "wave",
+     "light": -0.3
+    },
+    {
+     "type": "label",
+     "text": "SAFE?",
+     "x": 0.5,
+     "y": 0.19,
+     "size": 90,
+     "tone": "green",
+     "cue": "safe.",
+     "t0": 0.91
+    }
+   ],
+   "line": 5,
+   "cam": {
+    "shot": "horizon",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "horizon"
+     },
+     {
+      "at": 0.52,
+      "shot": "wide",
+      "on": "you"
+     }
+    ]
+   }
+  },
+  {
+   "start": 10.94,
+   "end": 12.37,
+   "els": [
+    {
+     "type": "surface",
+     "kind": "venus",
+     "heat": 4,
+     "seed": 3,
+     "cols": [
+      "#1a0604",
+      "#5a1408",
+      "#a8300c",
+      "#3a0c06",
+      "#260804",
+      "#120302"
+     ]
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 540,
+     "y": 1180,
+     "s": 520,
+     "mood": "shock",
+     "pose": "reach",
+     "light": -1.75
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.5,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7,
+     "cue": "look",
+     "t0": 0.57
+    },
+    {
+     "type": "asteroid",
+     "id": "rock",
+     "x": 820,
+     "y": 360,
+     "r": 50,
+     "burn": 1,
+     "dir": 2.2,
+     "seed": 6,
+     "spin": 0.4,
+     "vx": -60,
+     "vy": 70,
+     "cue": "up.",
+     "t0": 0.8
+    },
+    {
+     "type": "flash",
+     "dur": 0.5,
+     "a": 0.45,
+     "cue": "up.",
+     "t0": 0.8
+    }
+   ],
+   "line": 6,
+   "cam": {
+    "shot": "tilt-up"
+   }
+  },
+  {
+   "start": 12.37,
+   "end": 16.92,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 540,
+     "y": 2100,
+     "r": 1400,
+     "lon": -90,
+     "light": -2.4,
+     "z": 0.8
+    },
+    {
+     "type": "evidence",
+     "src": "media/PIA03381.jpg",
+     "credit": "NASA/JPL \u00b7 SRTM",
+     "tag": "REAL IMAGE \u00b7 NASA SRTM, 2003",
+     "x": 0.5,
+     "y": 0.33,
+     "w": 560,
+     "h": 360,
+     "zoom": 1.9,
+     "dur": 2.6,
+     "fx": 0.55,
+     "fy": 0.22,
+     "rot": -0.02,
+     "cue": "impact",
+     "t0": 0.36
+    },
+    {
+     "type": "label",
+     "text": "CHICXULUB CRATER RIM \u00b7 YUCAT\u00c1N",
+     "x": 0.5,
+     "y": 0.475,
+     "size": 34,
+     "tone": "yellow",
+     "cue": "threw",
+     "t0": 0.83
+    },
+    {
+     "type": "counter",
+     "label": "MOLTEN ROCK THROWN UP",
+     "from": 0,
+     "to": 25,
+     "unit": "trillion tons",
+     "x": 0.5,
+     "y": 0.555,
+     "t1": 1.19,
+     "cue": "twenty-five",
+     "t0": 1.07
+    }
+   ],
+   "line": 7,
+   "cam": {
+    "shot": "horizon",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "horizon"
+     },
+     {
+      "at": 1.07,
+      "shot": "dutch"
+     },
+     {
+      "at": 2.74,
+      "shot": "looming"
+     },
+     {
+      "at": 4.17,
+      "shot": "profile"
+     }
+    ],
+    "punch": [
+     3.21,
+     4.17
+    ]
+   }
+  },
+  {
+   "start": 16.92,
+   "end": 20.04,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "id": "earth",
+     "x": 540,
+     "y": 900,
+     "r": 420,
+     "lon": -60,
+     "light": -2.4,
+     "spin": 0.03,
+     "z": 1
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 2.2,
+     "speed": 1.8,
+     "dir": 1.57,
+     "z": 0.9,
+     "cue": "rained",
+     "t0": 0.59
+    },
+    {
+     "type": "shockwave",
+     "from": "earth",
+     "r": 0.45,
+     "speed": 1.4,
+     "rings": 2,
+     "shake": 8,
+     "debris": 30,
+     "cue": "planet,",
+     "t0": 2.5
+    },
+    {
+     "type": "pill",
+     "text": "IT FELL BACK EVERYWHERE",
+     "x": 0.2,
+     "y": 0.2,
+     "tone": "red",
+     "cue": "all",
+     "t0": 1.55
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 0.8,
+     "speed": 2.4,
+     "size": 1.4,
+     "dir": 1.45,
+     "z": 1.4
+    }
+   ],
+   "line": 7,
+   "cam": {
+    "shot": "orbit",
+    "on": "earth",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "orbit",
+      "on": "earth"
+     },
+     {
+      "at": 1.31,
+      "shot": "close",
+      "on": "earth"
+     },
+     {
+      "at": 2.5,
+      "shot": "wide",
+      "on": "earth"
+     }
+    ],
+    "punch": [
+     1.07
+    ]
+   }
+  },
+  {
+   "start": 20.04,
+   "end": 21.34,
+   "els": [
+    {
+     "type": "surface",
+     "kind": "venus",
+     "heat": 4,
+     "seed": 3,
+     "cols": [
+      "#1a0604",
+      "#5a1408",
+      "#a8300c",
+      "#3a0c06",
+      "#260804",
+      "#120302"
+     ]
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 2.2,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7
+    },
+    {
+     "type": "impact",
+     "x": 300,
+     "y": 1300,
+     "s": 140,
+     "from": [
+      -1,
+      -2
+     ],
+     "fall": 0.4,
+     "seed": 7,
+     "cue": "glowing",
+     "t0": 0.22
+    },
+    {
+     "type": "impact",
+     "x": 820,
+     "y": 1250,
+     "s": 120,
+     "from": [
+      1.2,
+      -2
+     ],
+     "fall": 0.4,
+     "seed": 9,
+     "cue": "hot.",
+     "t0": 0.59
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 560,
+     "y": 1060,
+     "s": 600,
+     "mood": "scared",
+     "pose": "panic",
+     "rot": 0.1,
+     "light": -1.75
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.8,
+     "speed": 2.4,
+     "size": 1.4,
+     "dir": 1.45,
+     "z": 1.4
+    }
+   ],
+   "line": 7,
+   "cam": {
+    "shot": "track",
+    "shake": 6
+   }
+  },
+  {
+   "start": 21.34,
+   "end": 23.79,
+   "els": [
+    {
+     "type": "surface",
+     "kind": "venus",
+     "heat": 4,
+     "seed": 3,
+     "cols": [
+      "#1a0604",
+      "#5a1408",
+      "#a8300c",
+      "#3a0c06",
+      "#260804",
+      "#120302"
+     ]
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.5,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7
+    },
+    {
+     "type": "impact",
+     "x": 240,
+     "y": 1350,
+     "s": 110,
+     "from": [
+      -0.6,
+      -2
+     ],
+     "fall": 0.45,
+     "seed": 3,
+     "cue": "falling",
+     "t0": 1.1
+    },
+    {
+     "type": "impact",
+     "x": 860,
+     "y": 1420,
+     "s": 130,
+     "from": [
+      0.8,
+      -2
+     ],
+     "fall": 0.45,
+     "seed": 4,
+     "cue": "debris",
+     "t0": 1.59
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 540,
+     "y": 1150,
+     "s": 330,
+     "mood": "scared",
+     "pose": "panic",
+     "light": -1.75
+    },
+    {
+     "type": "tag",
+     "text": "WHAT SCIENTISTS THINK",
+     "x": 0.06,
+     "y": 0.2,
+     "cue": "Scientists",
+     "t0": 0.12
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 0.9,
+     "speed": 2.4,
+     "size": 1.4,
+     "dir": 1.45,
+     "z": 1.4
+    }
+   ],
+   "line": 8,
+   "cam": {
+    "shot": "high",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "high"
+     },
+     {
+      "at": 1.59,
+      "shot": "low"
+     }
+    ]
+   }
+  },
+  {
+   "start": 23.79,
+   "end": 27.87,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 540,
+     "y": 2200,
+     "r": 1500,
+     "lon": 30,
+     "light": -2.0,
+     "z": 0.8
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 0.8,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss071e439719.jpg",
+     "credit": "NASA/JSC \u00b7 ISS071-E-439719",
+     "tag": "REAL IMAGE \u00b7 NASA ISS, 2024",
+     "x": 0.45,
+     "y": 0.37,
+     "w": 540,
+     "h": 440,
+     "zoom": 1.3,
+     "fx": 0.45,
+     "fy": 0.6,
+     "rot": 0.02,
+     "dur": 1.08,
+     "cue": "fire",
+     "t0": 0.37
+    },
+    {
+     "type": "pie",
+     "title": "WORLD'S FORESTS",
+     "x": 0.5,
+     "y": 0.36,
+     "r": 210,
+     "slices": [
+      {
+       "v": 70,
+       "label": "MAY HAVE BURNED",
+       "col": "#FF3B30"
+      },
+      {
+       "v": 30,
+       "label": "",
+       "col": "#3a6a2a"
+      }
+     ],
+     "cue": "seventy",
+     "t0": 1.35
+    }
+   ],
+   "line": 8,
+   "cam": {
+    "shot": "profile",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "profile"
+     },
+     {
+      "at": 1.35,
+      "shot": "looming"
+     },
+     {
+      "at": 3.06,
+      "shot": "dutch"
+     }
+    ],
+    "punch": [
+     2.08,
+     3.3
+    ]
+   },
+   "trans": "cut"
+  },
+  {
+   "start": 27.87,
+   "end": 31.62,
+   "els": [
+    {
+     "type": "surface",
+     "kind": "venus",
+     "heat": 4,
+     "seed": 3,
+     "cols": [
+      "#1a0604",
+      "#5a1408",
+      "#a8300c",
+      "#3a0c06",
+      "#260804",
+      "#120302"
+     ]
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.8,
+     "speed": 1.4,
+     "dir": 1.45,
+     "z": 0.7
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 560,
+     "y": 1100,
+     "s": 620,
+     "mood": "shock",
+     "pose": "float",
+     "light": -1.75
+    },
+    {
+     "type": "beam",
+     "kind": "heat",
+     "x0": 540,
+     "y0": -300,
+     "x1": 560,
+     "y1": 900,
+     "w": 380,
+     "cue": "heat",
+     "t0": 2.24
+    },
+    {
+     "type": "label",
+     "text": "A WORLD AWAY",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 54,
+     "tone": "yellow",
+     "cue": "world",
+     "t0": 1.05
+    },
+    {
+     "type": "particles",
+     "kind": "ember",
+     "density": 1.2,
+     "speed": 2.4,
+     "size": 1.4,
+     "dir": 1.45,
+     "z": 1.4
+    }
+   ],
+   "line": 9,
+   "cam": {
+    "shot": "medium",
+    "on": "you",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "wide",
+      "on": "you"
+     },
+     {
+      "at": 2.24,
+      "shot": "close",
+      "on": "you"
+     }
+    ]
+   }
+  },
+  {
+   "start": 31.62,
+   "end": 33.01,
+   "els": [
+    {
+     "type": "macro",
+     "kind": "skin",
+     "effect": "burn",
+     "at": 0.05,
+     "t1": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "SKIN FIRST",
+     "x": 0.5,
+     "y": 0.24,
+     "size": 120,
+     "cue": "first.",
+     "t0": 0.35
+    }
+   ],
+   "line": 9,
+   "cam": {
+    "shot": "extreme",
+    "cuts": [
+     {
+      "at": 0,
+      "shot": "extreme"
+     },
+     {
+      "at": 0.35,
+      "shot": "close"
+     }
+    ]
+   },
+   "trans": "cut"
+  }
+ ]
+}
