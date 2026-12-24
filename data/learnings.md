@@ -1,10 +1,11 @@
-# What works on this channel (updated 2026-12-24)
+# What works on this channel (updated 2026-12-25)
 
 Read this before picking a topic or writing a script. Repeat what wins, drop what loses, and fix recurring warnings at the source.
 
 ## Rules learned (standing)
 - Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-22)
 - Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-24)
+- Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-25)
 
 ## Shorts: 13 logged, 10 with numbers (score = % who stayed (viewed vs swiped away))
 Best: "Betelgeuse Is 700x the Sun: Earth Would Vanish Inside ⭐" 62 (question hook, 34.7 s); "Comet 67P: Your 10 cm Hop Would Launch You Forever" 58 (question hook, 49.8 s); "Jupiter-Sized Earth: You'd Weigh 11 Times More" 55 (question hook, 33.6 s)
