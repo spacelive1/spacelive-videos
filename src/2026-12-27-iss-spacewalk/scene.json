@@ -1,0 +1,2958 @@
+{
+ "width": 1920,
+ "height": 1080,
+ "render": "3d",
+ "fps": 24,
+ "character": true,
+ "title": "ISS Spacewalk: 5 Things That Would Kill You First",
+ "mood": "tense",
+ "captions": "words.json",
+ "captionSize": 64,
+ "lines": "lines.json",
+ "brand": {
+  "series": "Kill You First",
+  "ep": 10,
+  "handle": "@spacelive1"
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 8.93,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 860,
+     "y": 940,
+     "r": 560,
+     "light": -2.2,
+     "z": 0.8,
+     "spin": 0.004
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 1480,
+     "y": 560,
+     "s": 420,
+     "mood": "shock",
+     "pose": "reach",
+     "rot": 0.15
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 0.5,
+     "z": 1.35,
+     "cue": "drown",
+     "t0": 1.51
+    },
+    {
+     "type": "big",
+     "text": "YOU COULD DROWN",
+     "size": 110,
+     "x": 0.3,
+     "y": 0.16,
+     "tone": "red",
+     "dur": 5.43,
+     "cue": "drown",
+     "t0": 1.51
+    },
+    {
+     "type": "label",
+     "text": "SPACEWALK \u00b7 JULY 2013",
+     "x": 0.3,
+     "y": 0.27,
+     "dur": 3.24,
+     "size": 34,
+     "tone": "yellow",
+     "cue": "2013",
+     "t0": 3.7
+    },
+    {
+     "type": "big",
+     "text": "WHAT KILLS YOU FIRST?",
+     "size": 100,
+     "x": 0.33,
+     "y": 0.16,
+     "tone": "yellow",
+     "cue": "kill",
+     "t0": 7.24
+    }
+   ],
+   "cam": {
+    "shot": "wide>medium",
+    "on": "you",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "wide>medium",
+      "on": "_comp"
+     },
+     {
+      "at": 4.46,
+      "shot": "wide>medium",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6
+   },
+   "lines": [
+    0,
+    3
+   ]
+  },
+  {
+   "start": 8.93,
+   "end": 23.37,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2100,
+     "r": 1300,
+     "light": -2.2,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 40
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss066e080382.jpg",
+     "credit": "NASA/JSC \u00b7 Thomas Pesquet",
+     "tag": "REAL IMAGE \u00b7 NASA ISS, 2021",
+     "cue": "station",
+     "x": 0.5,
+     "y": 0.36,
+     "w": 760,
+     "h": 470,
+     "t0": 6.65
+    },
+    {
+     "type": "tag",
+     "text": "21 DEC 2026 \u00b7 ISS COOLING PUMP",
+     "x": 0.56,
+     "y": 0.05,
+     "cue": "twenty-first",
+     "t0": 3.57
+    },
+    {
+     "type": "stamp",
+     "text": "PUMP DOWN",
+     "x": 0.78,
+     "y": 0.2,
+     "cue": "died",
+     "t0": 7.06
+    },
+    {
+     "type": "label",
+     "text": "SPACEWALK 2: SCHEDULED TODAY",
+     "x": 0.5,
+     "y": 0.72,
+     "size": 36,
+     "tone": "yellow",
+     "cue": "today",
+     "t0": 11.72
+    }
+   ],
+   "cam": {
+    "shot": "horizon",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     1.56,
+     10.34
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    4,
+    6
+   ]
+  },
+  {
+   "start": 23.37,
+   "end": 37.79,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 780,
+     "y": 940,
+     "r": 560,
+     "light": -2.6,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": -60
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 1400,
+     "y": 560,
+     "s": 400,
+     "mood": "happy",
+     "pose": "wave",
+     "rot": -0.1
+    },
+    {
+     "type": "big",
+     "text": "5 KILLERS",
+     "size": 130,
+     "x": 0.24,
+     "y": 0.5,
+     "tone": "yellow",
+     "cue": "five",
+     "t0": 2.44
+    },
+    {
+     "type": "pill",
+     "text": "THE WORST: THE JOB THEY'RE DOING RIGHT NOW",
+     "x": 0.05,
+     "y": 0.08,
+     "tone": "red",
+     "cue": "dangerous",
+     "t0": 9.91
+    }
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "you",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "medium",
+      "on": "_comp"
+     },
+     {
+      "at": 4.81,
+      "shot": "medium",
+      "on": "_comp"
+     },
+     {
+      "at": 9.61,
+      "shot": "medium",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     3.8,
+     5.6,
+     7.45,
+     11.38,
+     13.33
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    7,
+    9
+   ]
+  },
+  {
+   "start": 37.79,
+   "end": 56.39,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1400,
+     "y": 1450,
+     "r": 900,
+     "light": -2.4,
+     "z": 0.85,
+     "spin": 0.01,
+     "lon": 80
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #1",
+     "text": "BEFORE THE HATCH",
+     "dur": 1.3
+    },
+    {
+     "type": "compare",
+     "a": "Inside the station",
+     "b": "Inside your suit",
+     "y": 0.2,
+     "x": 0.4,
+     "w": 0.7,
+     "rowH": 120,
+     "toneA": "cyan",
+     "rows": [
+      {
+       "label": "Pressure (psi)",
+       "a": 14.7,
+       "b": 4.3,
+       "unit": "psi",
+       "dec": 1,
+       "badge": false,
+       "at": 4.2,
+       "t1": 1.0
+      }
+     ],
+     "cue": "station",
+     "t0": 4.77
+    },
+    {
+     "type": "label",
+     "text": "LESS THAN 1/3",
+     "x": 0.4,
+     "y": 0.6,
+     "size": 54,
+     "tone": "red",
+     "cue": "third",
+     "t0": 15.69
+    }
+   ],
+   "cam": {
+    "shot": "orbit",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "orbit",
+      "on": "_comp"
+     },
+     {
+      "at": 4.65,
+      "shot": "orbit",
+      "on": "_comp"
+     },
+     {
+      "at": 9.3,
+      "shot": "orbit",
+      "on": "_comp"
+     },
+     {
+      "at": 13.95,
+      "shot": "orbit",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     2.1,
+     6.35,
+     8.45,
+     10.78,
+     13.85,
+     17.97
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    10,
+    13
+   ]
+  },
+  {
+   "start": 56.39,
+   "end": 72.58,
+   "els": [
+    {
+     "type": "macro",
+     "kind": "vessel",
+     "effect": "bubbles",
+     "at": 8.71,
+     "t1": 1.8
+    },
+    {
+     "type": "label",
+     "text": "DISSOLVED NITROGEN",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 40,
+     "tone": "yellow",
+     "cue": "nitrogen",
+     "t0": 3.57
+    },
+    {
+     "type": "stamp",
+     "text": "THE BENDS",
+     "x": 0.5,
+     "y": 0.22,
+     "cue": "bends",
+     "t0": 13.38
+    }
+   ],
+   "cam": {
+    "shot": "close",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.07,
+     6.51,
+     8.55,
+     10.85
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    14,
+    17
+   ],
+   "trans": "cut"
+  },
+  {
+   "start": 72.58,
+   "end": 89.19,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1380,
+     "y": 940,
+     "r": 560,
+     "light": -1.8,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 120
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 760,
+     "y": 560,
+     "s": 430,
+     "mood": "calm",
+     "pose": "float",
+     "rot": 0.05
+    },
+    {
+     "type": "timer",
+     "label": "PREBREATHE (ONE METHOD)",
+     "from": 0,
+     "to": 14400,
+     "x": 0.74,
+     "y": 0.14,
+     "t1": 1.6,
+     "cue": "four",
+     "t0": 6.81
+    },
+    {
+     "type": "label",
+     "text": "PURE OXYGEN",
+     "x": 0.74,
+     "y": 0.32,
+     "size": 40,
+     "tone": "yellow",
+     "cue": "oxygen",
+     "t0": 2.44
+    },
+    {
+     "type": "label",
+     "text": "OR: CAMP OUT OVERNIGHT IN THE AIRLOCK",
+     "x": 0.5,
+     "y": 0.72,
+     "size": 34,
+     "cue": "overnight",
+     "t0": 11.43
+    }
+   ],
+   "cam": {
+    "shot": "push",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     4.33,
+     9.89,
+     14.32,
+     16.08
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    18,
+    20
+   ]
+  },
+  {
+   "start": 89.19,
+   "end": 107.59,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 1900,
+     "r": 1150,
+     "light": -2.0,
+     "z": 0.8,
+     "lon": 150
+    },
+    {
+     "type": "chain",
+     "y": 0.3,
+     "steps": [
+      {
+       "text": "SHORT, HARD\nEXERCISE",
+       "at": 0
+      },
+      {
+       "text": "PURE\nOXYGEN",
+       "at": 3.3
+      },
+      {
+       "text": "NITROGEN\nOUT",
+       "at": 5.07,
+       "tone": "green"
+      }
+     ],
+     "cue": "exercise",
+     "t0": 1.62
+    },
+    {
+     "type": "gauge",
+     "label": "BENDS RISK LIMIT",
+     "from": 0,
+     "to": 4,
+     "min": 0,
+     "max": 10,
+     "unit": "%",
+     "x": 0.5,
+     "y": 0.62,
+     "r": 150,
+     "mark": {
+      "v": 4,
+      "label": "4%"
+     },
+     "t1": 1.0,
+     "cue": "four",
+     "t0": 13.96
+    },
+    {
+     "type": "stamp",
+     "text": "LONGEST WAIT FOR A DOOR",
+     "tone": "yellow",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 80,
+     "cue": "door",
+     "t0": 16.59
+    }
+   ],
+   "cam": {
+    "shot": "looming",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     3.17,
+     5.94,
+     8.65,
+     11.1,
+     12.42
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    21,
+    23
+   ]
+  },
+  {
+   "start": 107.59,
+   "end": 118.29,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 530,
+     "y": 920,
+     "r": 560,
+     "light": -2.4,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 200
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 1150,
+     "y": 540,
+     "s": 420,
+     "mood": "happy",
+     "pose": "reach",
+     "rot": -0.2,
+     "flip": true
+    },
+    {
+     "type": "pill",
+     "text": "NASA: NO CASE OF THE MOST SERIOUS BENDS IN SPACEFLIGHT",
+     "x": 0.04,
+     "y": 0.08,
+     "tone": "green",
+     "cue": "never",
+     "t0": 2.57
+    },
+    {
+     "type": "stamp",
+     "text": "HATCH OPEN",
+     "tone": "green",
+     "x": 0.3,
+     "y": 0.3,
+     "cue": "hatch",
+     "t0": 10.11
+    }
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     5.23,
+     7.01,
+     8.51
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    24,
+    26
+   ]
+  },
+  {
+   "start": 118.29,
+   "end": 132.89,
+   "els": [
+    {
+     "type": "sun",
+     "x": 1700,
+     "y": 200,
+     "r": 60,
+     "z": 0.7
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 700,
+     "y": 1500,
+     "r": 900,
+     "light": -0.6,
+     "z": 0.85,
+     "lon": 10
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #2",
+     "text": "HEAT AND COLD",
+     "dur": 1.3
+    },
+    {
+     "type": "thermo",
+     "label": "IN SUNLIGHT",
+     "from": 0,
+     "to": 121,
+     "min": -200,
+     "max": 200,
+     "x": 0.25,
+     "y": 0.42,
+     "t1": 2.03,
+     "cue": "two",
+     "cueN": 2,
+     "t0": 7.95
+    },
+    {
+     "type": "label",
+     "text": "+250 \u00b0F",
+     "x": 0.25,
+     "y": 0.64,
+     "size": 48,
+     "tone": "red",
+     "cue": "Fahrenheit",
+     "t0": 9.88
+    },
+    {
+     "type": "thermo",
+     "label": "IN SHADOW",
+     "from": 0,
+     "to": -157,
+     "min": -200,
+     "max": 200,
+     "x": 0.52,
+     "y": 0.42,
+     "t1": 1.48,
+     "cue": "minus",
+     "t0": 12.39
+    },
+    {
+     "type": "label",
+     "text": "-250 \u00b0F",
+     "x": 0.52,
+     "y": 0.64,
+     "size": 48,
+     "tone": "yellow",
+     "cue": "fifty",
+     "cueN": 2,
+     "t0": 13.77
+    }
+   ],
+   "cam": {
+    "shot": "flyby",
+    "on": 1,
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     1.66,
+     3.58,
+     5.11
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    27,
+    30
+   ]
+  },
+  {
+   "start": 132.89,
+   "end": 147.89,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 540,
+     "r": 640,
+     "light": -2.4,
+     "z": 0.8,
+     "spin": 0.02
+    },
+    {
+     "type": "mapview",
+     "title": "ONE ORBIT \u2248 90 MINUTES",
+     "w": 0.6,
+     "y": 0.42,
+     "scroll": 6,
+     "night": {
+      "at": 2.56,
+      "t1": 3
+     },
+     "cue": "station",
+     "t0": 1.98
+    },
+    {
+     "type": "counter",
+     "label": "SUNRISES PER DAY",
+     "from": 0,
+     "to": 16,
+     "x": 0.84,
+     "y": 0.14,
+     "t1": 0.9,
+     "cue": "sixteen",
+     "t0": 5.94
+    },
+    {
+     "type": "label",
+     "text": "EVERY ~45 MIN: OVEN \u2194 FREEZER",
+     "x": 0.5,
+     "y": 0.74,
+     "size": 36,
+     "tone": "yellow",
+     "cue": "forty-five",
+     "t0": 10.54
+    }
+   ],
+   "cam": {
+    "shot": "extreme",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     3.52,
+     8.32,
+     12.28,
+     13.81
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    31,
+    34
+   ]
+  },
+  {
+   "start": 147.89,
+   "end": 163.25,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1380,
+     "y": 940,
+     "r": 560,
+     "light": -2.0,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 260
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 760,
+     "y": 560,
+     "s": 470,
+     "mood": "happy",
+     "pose": "float",
+     "rot": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "UNDERWEAR",
+     "tone": "yellow",
+     "x": 0.74,
+     "y": 0.2,
+     "cue": "underwear",
+     "t0": 1.28
+    },
+    {
+     "type": "scalebar",
+     "x": 0.74,
+     "y": 0.44,
+     "w": 420,
+     "text": "\u2248 300 FT OF COOLING TUBES",
+     "tone": "cyan",
+     "cue": "three",
+     "t0": 6.87
+    },
+    {
+     "type": "label",
+     "text": "UP TO 16 LAYERS",
+     "x": 0.74,
+     "y": 0.58,
+     "size": 40,
+     "cue": "sixteen",
+     "t0": 14.39
+    }
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     3.9,
+     9.62,
+     12.01
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    35,
+    38
+   ]
+  },
+  {
+   "start": 163.25,
+   "end": 181.71,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2000,
+     "r": 1200,
+     "light": -2.2,
+     "z": 0.8,
+     "lon": 300
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss065e129879.jpg",
+     "credit": "NASA/JSC",
+     "tag": "REAL IMAGE \u00b7 NASA ISS SPACEWALK, 2021",
+     "cue": "backpack",
+     "x": 0.36,
+     "y": 0.34,
+     "w": 620,
+     "h": 380,
+     "t0": 0.36
+    },
+    {
+     "type": "counter",
+     "label": "OLD SUIT ON EARTH",
+     "from": 0,
+     "to": 113,
+     "unit": "kg",
+     "x": 0.8,
+     "y": 0.14,
+     "t1": 1.56,
+     "cue": "one",
+     "t0": 9.59
+    },
+    {
+     "type": "stamp",
+     "text": "0 kg UP HERE",
+     "tone": "green",
+     "x": 0.78,
+     "y": 0.44,
+     "cue": "nothing",
+     "t0": 14.93
+    },
+    {
+     "type": "label",
+     "text": "a refrigerator you wear",
+     "x": 0.78,
+     "y": 0.6,
+     "size": 34,
+     "cue": "refrigerator",
+     "t0": 16.83
+    }
+   ],
+   "cam": {
+    "shot": "high",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.26,
+     4.42,
+     6.78,
+     11.0
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    39,
+    42
+   ]
+  },
+  {
+   "start": 181.71,
+   "end": 187.68,
+   "els": [
+    {
+     "type": "macro",
+     "kind": "skin",
+     "effect": "burn",
+     "at": 3.73,
+     "t1": 1.2
+    },
+    {
+     "type": "frost",
+     "amount": 0.7,
+     "t1": 1.2,
+     "cue": "froze",
+     "t0": 5.49
+    },
+    {
+     "type": "label",
+     "text": "SUN SIDE: COOKS \u00b7 SHADE SIDE: FREEZES",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 36,
+     "tone": "red",
+     "cue": "sunny",
+     "t0": 2.57
+    }
+   ],
+   "cam": {
+    "shot": "extreme",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     4.03
+    ],
+    "punchAmt": 0.04
+   },
+   "line": 43,
+   "trans": "cut"
+  },
+  {
+   "start": 187.68,
+   "end": 206.28,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2300,
+     "r": 1450,
+     "light": -2.2,
+     "z": 0.85,
+     "lon": 20
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #3",
+     "text": "DROWNING",
+     "dur": 1.3
+    },
+    {
+     "type": "tag",
+     "text": "EVA 23 \u00b7 16 JULY 2013 \u00b7 LUCA PARMITANO",
+     "x": 0.56,
+     "y": 0.05,
+     "cue": "sixteenth",
+     "t0": 5.48
+    },
+    {
+     "type": "timer",
+     "label": "INTO THE SPACEWALK",
+     "from": 0,
+     "to": 2640,
+     "x": 0.3,
+     "y": 0.14,
+     "t1": 1.2,
+     "cue": "forty-four",
+     "t0": 10.05
+    },
+    {
+     "type": "label",
+     "text": "\u201cA LOT OF WATER ON THE BACK OF MY HEAD\u201d",
+     "x": 0.5,
+     "y": 0.4,
+     "size": 40,
+     "tone": "yellow",
+     "cue": "water",
+     "cueN": 2,
+     "t0": 16.72
+    }
+   ],
+   "cam": {
+    "shot": "horizon",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     1.91,
+     7.23,
+     13.07
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    44,
+    47
+   ]
+  },
+  {
+   "start": 206.28,
+   "end": 219.2,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 340,
+     "y": 900,
+     "r": 560,
+     "light": 1.0,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 60,
+     "phase": 2.0
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 960,
+     "y": 520,
+     "s": 460,
+     "mood": "scared",
+     "pose": "panic"
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 0.9,
+     "speed": 0.4,
+     "z": 1.3,
+     "cue": "drip",
+     "t0": 4.36
+    },
+    {
+     "type": "label",
+     "text": "IN ZERO G, WATER CLINGS",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 42,
+     "tone": "yellow",
+     "cue": "clings",
+     "t0": 5.49
+    },
+    {
+     "type": "callout",
+     "target": "you",
+     "text": "EARS \u00b7 EYES \u00b7 NOSE",
+     "lx": 0.22,
+     "ly": 0.3,
+     "cue": "ears",
+     "t0": 11.01
+    }
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.43,
+     7.77
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    48,
+    51
+   ]
+  },
+  {
+   "start": 219.2,
+   "end": 227.53,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1500,
+     "y": 700,
+     "r": 420,
+     "light": 1.2,
+     "phase": 1.8,
+     "z": 0.8,
+     "lon": 40
+    },
+    {
+     "type": "body",
+     "organ": "lungs",
+     "effect": "fluid",
+     "at": 1.45,
+     "t1": 2,
+     "x": 0.32,
+     "y": 0.55
+    },
+    {
+     "type": "label",
+     "text": "BREATHING THROUGH HIS MOUTH",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 40,
+     "cue": "mouth",
+     "t0": 1.45
+    },
+    {
+     "type": "label",
+     "text": "RADIO CUTTING OUT",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 34,
+     "tone": "red",
+     "cue": "radio",
+     "t0": 2.5
+    }
+   ],
+   "cam": {
+    "shot": "close",
+    "punch": [
+     4.45,
+     5.79
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    52,
+    54
+   ],
+   "trans": "cut"
+  },
+  {
+   "start": 227.53,
+   "end": 241.43,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2000,
+     "r": 1250,
+     "light": -2.2,
+     "z": 0.85,
+     "spin": 0.01,
+     "lon": 70
+    },
+    {
+     "type": "timeline",
+     "label": "EVA 23 \u00b7 MINUTES INTO THE SPACEWALK",
+     "fmt": "none",
+     "range": [
+      40,
+      105
+     ],
+     "y": 0.4,
+     "w": 0.82,
+     "items": [
+      {
+       "v": 44,
+       "label": "44 MIN",
+       "sub": "water reported",
+       "at": 0
+      },
+      {
+       "v": 67,
+       "label": "67 MIN",
+       "sub": "ordered back",
+       "at": 1.9,
+       "tone": "red"
+      },
+      {
+       "v": 72,
+       "label": "72 MIN",
+       "sub": "at the airlock",
+       "at": 4.9
+      }
+     ],
+     "cue": "order",
+     "t0": 0.31
+    },
+    {
+     "type": "label",
+     "text": "COLD + METALLIC = COOLING WATER",
+     "x": 0.5,
+     "y": 0.7,
+     "size": 38,
+     "tone": "yellow",
+     "cue": "metal",
+     "t0": 8.84
+    }
+   ],
+   "cam": {
+    "shot": "tilt-up",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "tilt-up",
+      "on": "_comp"
+     },
+     {
+      "at": 4.63,
+      "shot": "tilt-up",
+      "on": "_comp"
+     },
+     {
+      "at": 9.27,
+      "shot": "tilt-up",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     1.83,
+     4.0,
+     6.51,
+     11.04,
+     13.05
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    55,
+    58
+   ]
+  },
+  {
+   "start": 241.43,
+   "end": 256.52,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2000,
+     "r": 1200,
+     "light": 1.4,
+     "phase": 1.9,
+     "z": 0.8,
+     "lon": 100
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss036e019660.jpg",
+     "credit": "NASA/JSC",
+     "tag": "REAL IMAGE \u00b7 NASA EVA 23, 2013",
+     "cue": "NASA",
+     "x": 0.3,
+     "y": 0.36,
+     "w": 420,
+     "h": 560,
+     "t0": 0.12
+    },
+    {
+     "type": "counter",
+     "label": "WATER IN HIS HELMET",
+     "from": 0,
+     "to": 1.5,
+     "unit": "liters",
+     "decimals": 1,
+     "x": 0.72,
+     "y": 0.14,
+     "t1": 1.13,
+     "cue": "one",
+     "t0": 2.04
+    },
+    {
+     "type": "label",
+     "text": "MORE THAN 3 SODA CANS",
+     "x": 0.72,
+     "y": 0.32,
+     "size": 38,
+     "tone": "yellow",
+     "cue": "cans",
+     "t0": 6.35
+    },
+    {
+     "type": "timer",
+     "label": "HELMET OFF AT",
+     "from": 0,
+     "to": 6000,
+     "x": 0.72,
+     "y": 0.48,
+     "t1": 1.2,
+     "cue": "hundred",
+     "t0": 9.47
+    }
+   ],
+   "cam": {
+    "shot": "low",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     4.26,
+     7.77,
+     12.33,
+     14.41
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    59,
+    61
+   ]
+  },
+  {
+   "start": 256.52,
+   "end": 266.51,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 540,
+     "r": 600,
+     "light": -2.2,
+     "z": 0.8,
+     "lon": 140,
+     "spin": 0.02
+    },
+    {
+     "type": "chain",
+     "y": 0.32,
+     "steps": [
+      {
+       "text": "DRAIN HOLES\nBLOCKED",
+       "at": 0,
+       "tone": "red"
+      },
+      {
+       "text": "COOLING\nWATER",
+       "at": 5.11
+      },
+      {
+       "text": "INTO HIS\nAIR SUPPLY",
+       "at": 7.55,
+       "tone": "red"
+      }
+     ],
+     "cue": "Inorganic",
+     "t0": 1.4
+    },
+    {
+     "type": "big",
+     "text": "THE CAUSE?",
+     "size": 110,
+     "y": 0.7,
+     "tone": "yellow",
+     "cue": "cause",
+     "t0": 0.49
+    }
+   ],
+   "cam": {
+    "shot": "crash",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     4.28,
+     6.51,
+     8.28
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    62,
+    63
+   ]
+  },
+  {
+   "start": 266.51,
+   "end": 278.56,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 530,
+     "y": 940,
+     "r": 560,
+     "light": -2.2,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 180
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 1150,
+     "y": 560,
+     "s": 430,
+     "mood": "calm",
+     "pose": "float",
+     "rot": -0.15
+    },
+    {
+     "type": "pill",
+     "text": "PURE OXYGEN",
+     "x": 0.05,
+     "y": 0.1,
+     "cue": "oxygen",
+     "t0": 3.01
+    },
+    {
+     "type": "pill",
+     "text": "HEAT + COLD",
+     "x": 0.05,
+     "y": 0.18,
+     "cue": "heat",
+     "t0": 5.45
+    },
+    {
+     "type": "pill",
+     "text": "ONE CLOGGED PART",
+     "x": 0.05,
+     "y": 0.26,
+     "tone": "red",
+     "cue": "clogged",
+     "t0": 7.1
+    },
+    {
+     "type": "stamp",
+     "text": "BULLETS?",
+     "tone": "yellow",
+     "x": 0.3,
+     "y": 0.5,
+     "cue": "bullets",
+     "t0": 11.44
+    }
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     8.71
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    64,
+    66
+   ],
+   "trans": "leak"
+  },
+  {
+   "start": 278.56,
+   "end": 296.78,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2150,
+     "r": 1350,
+     "light": -2.0,
+     "z": 0.85,
+     "lon": 220
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #4",
+     "text": "SPACE BULLETS",
+     "dur": 1.3
+    },
+    {
+     "type": "counter",
+     "label": "ORBIT SPEED",
+     "from": 0,
+     "to": 8,
+     "unit": "km/s",
+     "x": 0.2,
+     "y": 0.14,
+     "t1": 1.37,
+     "cue": "eight",
+     "t0": 2.3
+    },
+    {
+     "type": "label",
+     "text": "THE STATION: ~5 MILES EVERY SECOND",
+     "x": 0.62,
+     "y": 0.14,
+     "size": 34,
+     "cue": "five",
+     "t0": 6.67
+    },
+    {
+     "type": "scalebar",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 600,
+     "text": "109 m END TO END \u00b7 LONGER THAN A FOOTBALL FIELD",
+     "tone": "yellow",
+     "cue": "one",
+     "t0": 9.68
+    },
+    {
+     "type": "counter",
+     "label": "MASS",
+     "from": 0,
+     "to": 420000,
+     "unit": "kg",
+     "x": 0.5,
+     "y": 0.56,
+     "t1": 2.17,
+     "cue": "four",
+     "cueN": 2,
+     "t0": 15.19
+    }
+   ],
+   "cam": {
+    "shot": "descend",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     4.68,
+     12.98,
+     17.21
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    67,
+    69
+   ]
+  },
+  {
+   "start": 296.78,
+   "end": 315.91,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 1900,
+     "r": 1150,
+     "light": -2.4,
+     "z": 0.8,
+     "lon": 250
+    },
+    {
+     "type": "asteroid",
+     "x": 560,
+     "y": 420,
+     "r": 70,
+     "vx": 60,
+     "vy": 10,
+     "seed": 3,
+     "spin": 1.5,
+     "light": -2.4
+    },
+    {
+     "type": "asteroid",
+     "x": 1350,
+     "y": 470,
+     "r": 50,
+     "vx": -50,
+     "vy": 10,
+     "seed": 8,
+     "spin": 2,
+     "light": -2.4
+    },
+    {
+     "type": "asteroid",
+     "x": 960,
+     "y": 300,
+     "r": 36,
+     "vx": 40,
+     "vy": 15,
+     "seed": 11,
+     "spin": 2,
+     "light": -2.4
+    },
+    {
+     "type": "particles",
+     "kind": "dust",
+     "density": 1.2,
+     "speed": 3.5,
+     "z": 1.35,
+     "cue": "junk",
+     "t0": 0.55
+    },
+    {
+     "type": "label",
+     "text": "SATELLITES \u00b7 ROCKET PARTS \u00b7 PAINT \u00b7 ROCK",
+     "x": 0.5,
+     "y": 0.62,
+     "size": 36,
+     "cue": "satellites",
+     "t0": 3.23
+    },
+    {
+     "type": "counter",
+     "label": "AVERAGE CRASH SPEED",
+     "from": 0,
+     "to": 10,
+     "unit": "km/s",
+     "x": 0.5,
+     "y": 0.2,
+     "t1": 1.44,
+     "cue": "ten",
+     "t0": 12.95
+    },
+    {
+     "type": "shockwave",
+     "x": 0.62,
+     "y": 0.45,
+     "r": 0.3,
+     "shake": 10,
+     "cue": "bullet",
+     "t0": 18.31
+    },
+    {
+     "type": "stamp",
+     "text": "LIKE A BULLET",
+     "x": 0.7,
+     "y": 0.3,
+     "cue": "bullet",
+     "t0": 18.31
+    }
+   ],
+   "cam": {
+    "shot": "track",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "track",
+      "on": "_comp"
+     },
+     {
+      "at": 4.78,
+      "shot": "track",
+      "on": "_comp"
+     },
+     {
+      "at": 9.57,
+      "shot": "track",
+      "on": "_comp"
+     },
+     {
+      "at": 14.35,
+      "shot": "track",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     6.26,
+     7.99,
+     10.86,
+     15.47
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    70,
+    73
+   ]
+  },
+  {
+   "start": 315.91,
+   "end": 329.94,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1350,
+     "y": 1500,
+     "r": 800,
+     "light": -2.6,
+     "z": 0.85,
+     "spin": 0.01,
+     "lon": 280
+    },
+    {
+     "type": "counter",
+     "label": "LARGE TRACKED OBJECTS",
+     "from": 0,
+     "to": 50000,
+     "x": 0.25,
+     "y": 0.12,
+     "t1": 1.49,
+     "cue": "fifty",
+     "t0": 1.16
+    },
+    {
+     "type": "counter",
+     "label": "MILLIMETER-SIZED PIECES (EST.)",
+     "from": 1,
+     "to": 100000000,
+     "log": true,
+     "x": 0.25,
+     "y": 0.3,
+     "t1": 1.25,
+     "cue": "hundred",
+     "t0": 5.47
+    },
+    {
+     "type": "label",
+     "text": "STATION ARMOR STOPS UP TO 1 cm",
+     "x": 0.3,
+     "y": 0.5,
+     "size": 38,
+     "tone": "yellow",
+     "cue": "centimeter",
+     "t0": 12.81
+    }
+   ],
+   "cam": {
+    "shot": "profile",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "profile",
+      "on": "_comp"
+     },
+     {
+      "at": 4.68,
+      "shot": "profile",
+      "on": "_comp"
+     },
+     {
+      "at": 9.35,
+      "shot": "profile",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     2.5,
+     7.52,
+     9.65,
+     11.23
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    74,
+    75
+   ]
+  },
+  {
+   "start": 329.94,
+   "end": 338.51,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2300,
+     "r": 1450,
+     "light": -2.0,
+     "z": 0.85,
+     "lon": 300
+    },
+    {
+     "type": "asteroid",
+     "id": "junk",
+     "x": 1450,
+     "y": 300,
+     "r": 90,
+     "vx": -60,
+     "seed": 21,
+     "spin": 0.8,
+     "light": -2.6
+    },
+    {
+     "type": "vector",
+     "x": 0.5,
+     "y": 0.5,
+     "dir": "up",
+     "len": 220,
+     "tone": "cyan",
+     "label": "STATION MOVES ASIDE",
+     "cue": "way",
+     "t0": 2.94
+    },
+    {
+     "type": "counter",
+     "label": "DODGES SINCE 1999",
+     "from": 0,
+     "to": 41,
+     "x": 0.25,
+     "y": 0.14,
+     "t1": 0.9,
+     "cue": "forty-one",
+     "t0": 5.47
+    }
+   ],
+   "cam": {
+    "shot": "looming",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "looming",
+      "on": "_comp"
+     },
+     {
+      "at": 4.28,
+      "shot": "looming",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6
+   },
+   "lines": [
+    76,
+    77
+   ]
+  },
+  {
+   "start": 338.51,
+   "end": 349.12,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1520,
+     "y": 940,
+     "r": 560,
+     "light": -2.2,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 310
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 900,
+     "y": 560,
+     "s": 480,
+     "mood": "scared",
+     "pose": "reach",
+     "rot": 0.2
+    },
+    {
+     "type": "asteroid",
+     "x": 200,
+     "y": 260,
+     "r": 10,
+     "vx": 600,
+     "vy": 50,
+     "seed": 5,
+     "spin": 3,
+     "cue": "armor",
+     "t0": 1.35
+    },
+    {
+     "type": "stamp",
+     "text": "FABRIC + LUCK",
+     "tone": "yellow",
+     "x": 0.2,
+     "y": 0.5,
+     "cue": "luck",
+     "t0": 4.78
+    },
+    {
+     "type": "pill",
+     "text": "THE WORST: INSIDE THE PIPES",
+     "x": 0.6,
+     "y": 0.08,
+     "tone": "red",
+     "cue": "pipes",
+     "t0": 9.36
+    }
+   ],
+   "cam": {
+    "shot": "close",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     7.64
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    78,
+    81
+   ]
+  },
+  {
+   "start": 349.12,
+   "end": 358.12,
+   "els": [
+    {
+     "type": "sun",
+     "x": 220,
+     "y": 180,
+     "r": 50,
+     "z": 0.7
+    },
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2100,
+     "r": 1300,
+     "light": -2.2,
+     "z": 0.85,
+     "lon": 330
+    },
+    {
+     "type": "chapter",
+     "n": "KILLER #5",
+     "text": "AMMONIA",
+     "dur": 1.3
+    },
+    {
+     "type": "chain",
+     "y": 0.3,
+     "steps": [
+      {
+       "text": "STATION\nHEAT",
+       "at": 0
+      },
+      {
+       "text": "AMMONIA\nLOOPS",
+       "at": 1.67
+      },
+      {
+       "text": "OUT TO\nSPACE",
+       "at": 0.72
+      }
+     ],
+     "cue": "heat",
+     "t0": 3.51
+    },
+    {
+     "type": "stamp",
+     "text": "TOXIC",
+     "x": 0.5,
+     "y": 0.62,
+     "cue": "toxic",
+     "t0": 8.07
+    }
+   ],
+   "cam": {
+    "shot": "reveal",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "reveal",
+      "on": "_comp"
+     },
+     {
+      "at": 4.5,
+      "shot": "reveal",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     5.9
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    82,
+    83
+   ]
+  },
+  {
+   "start": 358.12,
+   "end": 373.92,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 540,
+     "r": 620,
+     "light": -2.0,
+     "z": 0.8,
+     "lon": 0,
+     "spin": 0.02
+    },
+    {
+     "type": "tag",
+     "text": "21 DEC 2026 \u00b7 LOOP B",
+     "x": 0.56,
+     "y": 0.05,
+     "cue": "twenty-first",
+     "t0": 0.56
+    },
+    {
+     "type": "chain",
+     "y": 0.32,
+     "steps": [
+      {
+       "text": "VOLTAGE\nSPIKE",
+       "at": 0,
+       "tone": "red"
+      },
+      {
+       "text": "BREAKER\nTRIPS",
+       "at": 2.63,
+       "tone": "red"
+      },
+      {
+       "text": "PUMP WON'T\nRESTART",
+       "at": 5.72,
+       "tone": "red"
+      }
+     ],
+     "cue": "circuit",
+     "t0": 2.55
+    },
+    {
+     "type": "label",
+     "text": "3 MODULES POWERED DOWN \u00b7 LOAD MOVED TO LOOP A",
+     "x": 0.5,
+     "y": 0.7,
+     "size": 34,
+     "tone": "yellow",
+     "cue": "three",
+     "t0": 10.92
+    }
+   ],
+   "cam": {
+    "shot": "orbit",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "orbit",
+      "on": "_comp"
+     },
+     {
+      "at": 3.95,
+      "shot": "orbit",
+      "on": "_comp"
+     },
+     {
+      "at": 7.9,
+      "shot": "orbit",
+      "on": "_comp"
+     },
+     {
+      "at": 11.85,
+      "shot": "orbit",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     4.53,
+     6.28,
+     8.05,
+     13.71
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    84,
+    85
+   ]
+  },
+  {
+   "start": 373.92,
+   "end": 388.55,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1500,
+     "y": 2000,
+     "r": 1100,
+     "light": -2.2,
+     "z": 0.85,
+     "lon": 30
+    },
+    {
+     "type": "meters",
+     "title": "COOLING LOOPS",
+     "x": 0.3,
+     "y": 0.5,
+     "bars": [
+      {
+       "label": "LOOP A",
+       "level": 0.95,
+       "note": "RUNNING",
+       "at": 0
+      },
+      {
+       "label": "LOOP B",
+       "level": 0.04,
+       "note": "DOWN",
+       "at": 0.4
+      }
+     ],
+     "cue": "safe",
+     "t0": 0.9
+    },
+    {
+     "type": "timeline",
+     "label": "AMMONIA PUMP SWAPS",
+     "fmt": "none",
+     "range": [
+      2008,
+      2028
+     ],
+     "x": 0.66,
+     "y": 0.3,
+     "w": 0.55,
+     "items": [
+      {
+       "v": 2010,
+       "label": "2010",
+       "sub": "3 spacewalks",
+       "at": 0
+      },
+      {
+       "v": 2013,
+       "label": "2013",
+       "sub": "2 spacewalks",
+       "at": 6.96
+      },
+      {
+       "v": 2026,
+       "label": "2026",
+       "sub": "this week",
+       "at": 7.86,
+       "tone": "red"
+      }
+     ],
+     "cue": "third",
+     "t0": 5.97
+    }
+   ],
+   "cam": {
+    "shot": "dutch",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     3.31,
+     8.61,
+     10.24,
+     12.24
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    86,
+    89
+   ]
+  },
+  {
+   "start": 388.55,
+   "end": 402.58,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2050,
+     "r": 1300,
+     "light": -2.0,
+     "z": 0.8,
+     "lon": 60
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss065e129879.jpg",
+     "credit": "NASA/JSC",
+     "tag": "REAL IMAGE \u00b7 NASA ISS SPACEWALK, 2021",
+     "cue": "Christmas",
+     "x": 0.34,
+     "y": 0.36,
+     "w": 620,
+     "h": 380,
+     "zoom": 1.6,
+     "fx": 0.55,
+     "fy": 0.45,
+     "t0": 0.6
+    },
+    {
+     "type": "timer",
+     "label": "24 DEC SPACEWALK",
+     "from": 0,
+     "to": 22800,
+     "x": 0.78,
+     "y": 0.14,
+     "t1": 1.5,
+     "cue": "six",
+     "t0": 4.56
+    },
+    {
+     "type": "counter",
+     "label": "ISS SPACEWALK NO. (CBS)",
+     "from": 0,
+     "to": 287,
+     "x": 0.78,
+     "y": 0.36,
+     "t1": 2.18,
+     "cue": "two",
+     "t0": 9.24
+    }
+   ],
+   "cam": {
+    "shot": "low",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.54,
+     7.01,
+     11.27
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    90,
+    91
+   ]
+  },
+  {
+   "start": 402.58,
+   "end": 414.15,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 1950,
+     "r": 1250,
+     "light": -2.4,
+     "z": 0.8,
+     "lon": 90,
+     "spin": 0.01
+    },
+    {
+     "type": "counter",
+     "label": "PUMP WEIGHT ON EARTH",
+     "from": 0,
+     "to": 780,
+     "unit": "lb",
+     "x": 0.25,
+     "y": 0.14,
+     "t1": 1.85,
+     "cue": "seven",
+     "t0": 3.96
+    },
+    {
+     "type": "loading",
+     "text": "AMMONIA LINES FREED",
+     "to": 0.5,
+     "x": 0.5,
+     "y": 0.42,
+     "t1": 1.0,
+     "cue": "freed",
+     "t0": 7.17
+    },
+    {
+     "type": "stamp",
+     "text": "CLAMP STUCK",
+     "x": 0.72,
+     "y": 0.22,
+     "cue": "clamp",
+     "t0": 10.23
+    }
+   ],
+   "cam": {
+    "shot": "push",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "push",
+      "on": "_comp"
+     },
+     {
+      "at": 3.86,
+      "shot": "push",
+      "on": "_comp"
+     },
+     {
+      "at": 7.71,
+      "shot": "push",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     2.56
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    92,
+    93
+   ]
+  },
+  {
+   "start": 414.15,
+   "end": 432.61,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1520,
+     "y": 940,
+     "r": 560,
+     "light": -2.2,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 120
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 900,
+     "y": 560,
+     "s": 450,
+     "mood": "shock",
+     "pose": "panic"
+    },
+    {
+     "type": "particles",
+     "kind": "ice",
+     "density": 1.4,
+     "speed": 1.4,
+     "color": "#f4ffb0",
+     "z": 1.3,
+     "cue": "sprays",
+     "t0": 1.06
+    },
+    {
+     "type": "stamp",
+     "text": "POISON",
+     "x": 0.76,
+     "y": 0.24,
+     "cue": "poison",
+     "t0": 5.04
+    },
+    {
+     "type": "label",
+     "text": "BAKE THE AMMONIA OFF BEFORE YOU GO IN",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 36,
+     "tone": "yellow",
+     "cue": "bake",
+     "t0": 10.84
+    },
+    {
+     "type": "label",
+     "text": "SPACEWALK 2: SCHEDULED THIS MORNING",
+     "x": 0.7,
+     "y": 0.62,
+     "size": 32,
+     "cue": "morning",
+     "t0": 14.76
+    }
+   ],
+   "cam": {
+    "shot": "medium",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.48,
+     6.44,
+     9.24,
+     13.12,
+     16.59
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    94,
+    97
+   ]
+  },
+  {
+   "start": 432.61,
+   "end": 451.4,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 580,
+     "y": 900,
+     "r": 560,
+     "light": -2.2,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 150
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 1200,
+     "y": 520,
+     "s": 380,
+     "mood": "scared",
+     "pose": "tumble",
+     "vx": 15,
+     "spin": 0.25
+    },
+    {
+     "type": "chapter",
+     "n": "SURVIVAL",
+     "text": "COULD YOU SURVIVE IT?",
+     "dur": 1.3
+    },
+    {
+     "type": "options",
+     "title": "THE SURVIVAL GAME",
+     "x": 0.05,
+     "y": 0.14,
+     "items": [
+      {
+       "text": "Let go and drift",
+       "at": 6.28
+      },
+      {
+       "text": "Tethers fail: SAFER jetpack",
+       "at": 10.18
+      },
+      {
+       "text": "Oxygen runs low",
+       "at": 19.89
+      },
+      {
+       "text": "Hit by debris",
+       "at": 30.84,
+       "out": 34.28
+      }
+     ],
+     "t0": 0
+    },
+    {
+     "type": "stamp",
+     "text": "CAUGHT",
+     "tone": "green",
+     "x": 0.74,
+     "y": 0.24,
+     "cue": "catch",
+     "t0": 8.34
+    },
+    {
+     "type": "label",
+     "text": "A LIFEBOAT THE SIZE OF A BACKPACK",
+     "x": 0.7,
+     "y": 0.66,
+     "size": 32,
+     "tone": "yellow",
+     "cue": "lifeboat",
+     "t0": 16.63
+    }
+   ],
+   "cam": {
+    "shot": "wide",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     1.65,
+     4.59,
+     6.07,
+     11.39,
+     13.28,
+     15.17
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    98,
+    104
+   ]
+  },
+  {
+   "start": 451.4,
+   "end": 467.57,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 1400,
+     "y": 1400,
+     "r": 850,
+     "light": -2.0,
+     "z": 0.85,
+     "lon": 180
+    },
+    {
+     "type": "options",
+     "title": "THE SURVIVAL GAME",
+     "x": 0.05,
+     "y": 0.14,
+     "items": [
+      {
+       "text": "Let go and drift",
+       "at": -12.51
+      },
+      {
+       "text": "Tethers fail: SAFER jetpack",
+       "at": -8.61
+      },
+      {
+       "text": "Oxygen runs low",
+       "at": 1.1
+      },
+      {
+       "text": "Hit by debris",
+       "at": 12.05,
+       "out": 15.49
+      }
+     ],
+     "t0": 0
+    },
+    {
+     "type": "timer",
+     "label": "MAIN OXYGEN (OLDER SUITS)",
+     "from": 0,
+     "to": 25200,
+     "x": 0.74,
+     "y": 0.14,
+     "t1": 1.2,
+     "cue": "seven-hour",
+     "t0": 5.73
+    },
+    {
+     "type": "label",
+     "text": "+ 30-MINUTE BACKUP",
+     "x": 0.74,
+     "y": 0.32,
+     "size": 38,
+     "tone": "green",
+     "cue": "thirty-minute",
+     "t0": 7.98
+    },
+    {
+     "type": "asteroid",
+     "x": 1700,
+     "y": 120,
+     "r": 14,
+     "vx": -500,
+     "vy": 120,
+     "seed": 9,
+     "spin": 3,
+     "cue": "hit",
+     "t0": 11.61
+    },
+    {
+     "type": "stamp",
+     "text": "NO PLAN FOUR",
+     "x": 0.74,
+     "y": 0.5,
+     "cue": "plan",
+     "cueN": 3,
+     "t0": 13.71
+    }
+   ],
+   "cam": {
+    "shot": "dutch",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.89,
+     9.6
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    105,
+    109
+   ]
+  },
+  {
+   "start": 467.57,
+   "end": 481.13,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2300,
+     "r": 1450,
+     "light": -2.2,
+     "z": 0.8,
+     "lon": 210
+    },
+    {
+     "type": "chain",
+     "y": 0.3,
+     "steps": [
+      {
+       "text": "THE BENDS",
+       "sub": "at the door",
+       "at": 1.27
+      },
+      {
+       "text": "HEAT + COLD",
+       "sub": "every 45 min",
+       "at": 2.98
+      },
+      {
+       "text": "WATER",
+       "sub": "can drown you",
+       "at": 6.05
+      },
+      {
+       "text": "DEBRIS",
+       "sub": "can shoot you",
+       "at": 7.6
+      },
+      {
+       "text": "AMMONIA",
+       "sub": "this week",
+       "at": 10.43,
+       "tone": "red"
+      }
+     ],
+     "cue": "answer",
+     "t0": 0.87
+    }
+   ],
+   "cam": {
+    "shot": "horizon",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     3.85,
+     5.88,
+     8.47,
+     10.27,
+     12.11
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    110,
+    115
+   ]
+  },
+  {
+   "start": 481.13,
+   "end": 496.96,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 380,
+     "y": 920,
+     "r": 560,
+     "light": -2.6,
+     "z": 0.8,
+     "spin": 0.004,
+     "lon": 240
+    },
+    {
+     "type": "astronaut",
+     "id": "you",
+     "x": 1000,
+     "y": 540,
+     "s": 440,
+     "mood": "happy",
+     "pose": "wave",
+     "rot": 0.1
+    },
+    {
+     "type": "label",
+     "text": "EVERY KILLER HAS AN ANSWER",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 40,
+     "tone": "yellow",
+     "cue": "answer",
+     "t0": 9.18
+    },
+    {
+     "type": "stamp",
+     "text": "A SPACECRAFT SHAPED LIKE YOU",
+     "tone": "green",
+     "x": 0.72,
+     "y": 0.55,
+     "size": 66,
+     "cue": "spacecraft",
+     "t0": 13.67
+    }
+   ],
+   "cam": {
+    "shot": "push",
+    "on": "you",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     2.16,
+     3.98,
+     6.76,
+     10.49
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    116,
+    120
+   ],
+   "trans": "leak",
+   "calm": true
+  },
+  {
+   "start": 496.96,
+   "end": 512.91,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2000,
+     "r": 1200,
+     "light": -2.0,
+     "z": 0.8,
+     "lon": 270
+    },
+    {
+     "type": "evidence",
+     "src": "media/iss023e057948.jpg",
+     "credit": "NASA/JSC",
+     "tag": "REAL IMAGE \u00b7 NASA ISS, 2010",
+     "cue": "close",
+     "x": 0.5,
+     "y": 0.36,
+     "w": 820,
+     "h": 460,
+     "t0": 1.56
+    },
+    {
+     "type": "counter",
+     "label": "BOARD RECOMMENDATIONS",
+     "from": 0,
+     "to": 49,
+     "x": 0.72,
+     "y": 0.66,
+     "t1": 0.9,
+     "cue": "forty-nine",
+     "t0": 4.47
+    },
+    {
+     "type": "stamp",
+     "text": "THE SUIT GOT THERE FIRST",
+     "tone": "green",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 80,
+     "cue": "suit",
+     "t0": 14.65
+    }
+   ],
+   "cam": {
+    "shot": "high",
+    "cuts": "auto",
+    "every": 2.6,
+    "punch": [
+     6.78,
+     9.05,
+     10.63,
+     12.23
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    121,
+    124
+   ],
+   "calm": true
+  },
+  {
+   "start": 512.91,
+   "end": 520.94,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 2150,
+     "r": 1250,
+     "light": -2.0,
+     "z": 0.8,
+     "lon": 300
+    },
+    {
+     "type": "lineup",
+     "y": 0.5,
+     "gap": 40,
+     "items": [
+      {
+       "kind": "mercury",
+       "r": 40,
+       "label": "MERCURY",
+       "at": 0.0
+      },
+      {
+       "kind": "venus",
+       "r": 70,
+       "label": "VENUS",
+       "at": 0.35
+      },
+      {
+       "kind": "earth",
+       "r": 72,
+       "label": "EARTH",
+       "at": 0.7
+      },
+      {
+       "kind": "mars",
+       "r": 50,
+       "label": "MARS",
+       "at": 1.0499999999999998
+      },
+      {
+       "kind": "jupiter",
+       "r": 150,
+       "label": "JUPITER",
+       "at": 1.4
+      },
+      {
+       "kind": "saturn",
+       "r": 130,
+       "label": "SATURN",
+       "at": 1.75
+      },
+      {
+       "kind": "uranus",
+       "r": 95,
+       "label": "URANUS",
+       "at": 2.0999999999999996
+      },
+      {
+       "kind": "neptune",
+       "r": 92,
+       "label": "NEPTUNE",
+       "at": 2.4499999999999997
+      }
+     ],
+     "cue": "If",
+     "t0": 0.12
+    },
+    {
+     "type": "label",
+     "text": "WATCH NEXT: HOW LONG COULD YOU SURVIVE ON ALL 8 PLANETS?",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 36,
+     "tone": "yellow",
+     "cue": "watch",
+     "t0": 3.21
+    }
+   ],
+   "cam": {
+    "shot": "wide",
+    "cuts": [
+     {
+      "at": 0.0,
+      "shot": "wide",
+      "on": "_comp"
+     },
+     {
+      "at": 4.02,
+      "shot": "wide",
+      "on": "_comp"
+     }
+    ],
+    "zoomFrom": 1.0,
+    "zoomTo": 1.12,
+    "every": 2.6,
+    "punch": [
+     1.44,
+     4.75,
+     6.41
+    ],
+    "punchAmt": 0.04
+   },
+   "lines": [
+    125,
+    126
+   ],
+   "calm": true
+  },
+  {
+   "start": 520.94,
+   "end": 540.94,
+   "line": 126,
+   "trans": "leak",
+   "calm": true,
+   "els": [
+    {
+     "type": "planet",
+     "kind": "earth",
+     "x": 960,
+     "y": 1350,
+     "r": 650,
+     "light": -2.4,
+     "z": 0.8,
+     "spin": 0.01
+    },
+    {
+     "type": "endcard",
+     "text": "THANKS FOR WATCHING",
+     "ask": "Which killer would get you first?"
+    },
+    {
+     "type": "label",
+     "text": "HOW LONG COULD YOU SURVIVE ON ALL 8 PLANETS?",
+     "x": 0.755,
+     "y": 0.66,
+     "size": 22
+    }
+   ],
+   "cam": {
+    "zoomFrom": 1.0,
+    "zoomTo": 1.08
+   }
+  }
+ ]
+}

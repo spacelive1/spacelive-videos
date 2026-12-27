@@ -1,0 +1,169 @@
+{
+ "verdict": "PASS",
+ "fail": 0,
+ "warn": 7,
+ "items": [
+  {
+   "level": "OK",
+   "check": "length",
+   "msg": "9.0 min",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "motion",
+   "msg": "something new on screen in every stretch",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "character",
+   "msg": "YOU in 11 of 38 shots, always inside the place",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet earth framed \"push\" 4 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "planet earth framed \"wide\" 4 times: vary the camera shot",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "pace",
+   "msg": "8.3 s on one camera angle: cut to a new angle every ~1.5 s (`cam.cuts`)",
+   "where": "shot 16 at 3:39.2"
+  },
+  {
+   "level": "OK",
+   "check": "variety",
+   "msg": "20 different camera shots, no framing repeated back to back",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "variety",
+   "msg": "31 info panels vs 22 things moving in the world: show it happening (impact, beam, particles, frost, body, a day/night sweep...) more than you label it",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "explain",
+   "msg": "every shot shows how or how much",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "ending",
+   "msg": "end card holds 20.0 s after the narration",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "numbers",
+   "msg": "numbers read as digits: 2013,. Write them as words so the voice says them right.",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sync",
+   "msg": "all 127 lines play over their own shots; 106 element(s) land on their words",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "media",
+   "msg": "\"media/iss023e057948.jpg\" is dark (brightness 30/255); check it reads at phone size",
+   "where": "shot 36 at 8:17.0"
+  },
+  {
+   "level": "OK",
+   "check": "re-hooks",
+   "msg": "longest stretch without a chapter, big or stamp beat: 69 s",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sources",
+   "msg": "10 source link(s) in sources.md",
+   "where": ""
+  },
+  {
+   "level": "WARN",
+   "check": "audit",
+   "msg": "counter #7 \"AVERAGE CRASH SPEED\" and stamp #9 \"LIKE A BULLET\" overlap",
+   "where": "5:15.6-5:15.6"
+  },
+  {
+   "level": "OK",
+   "check": "audit",
+   "msg": "2160 frames checked on screen: nothing covers YOU's face, no cut-off text, no collisions, every arrow on target",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "video size",
+   "msg": "1920x1080, h264, yuv420p",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "duration",
+   "msg": "540.94 s",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "black frames",
+   "msg": "none",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "empty picture",
+   "msg": "something to look at in every frame",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "frozen picture",
+   "msg": "none",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "loudness",
+   "msg": "-14.6 LUFS",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "peaks",
+   "msg": "true peak -1.1 dBTP",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "silence",
+   "msg": "no dead air",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "contact sheet",
+   "msg": "renders/qa/contact_sheet.jpg (38 frames): look at it before uploading",
+   "where": ""
+  },
+  {
+   "level": "OK",
+   "check": "sync sheet",
+   "msg": "renders/qa/sync_sheet.jpg (127 lines): check every picture shows what its line says",
+   "where": ""
+  }
+ ]
+}
