@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 9,
+  "last": 10,
   "episodes": [
    {
     "ep": 1,
@@ -57,6 +57,11 @@
     "ep": 9,
     "title": "Asteroid Impact: What Would Kill You First at 3 Sizes?",
     "date": "2026-12-21"
+   },
+   {
+    "ep": 10,
+    "title": "ISS Spacewalk: 5 Things That Would Kill You First",
+    "date": "2026-12-27"
    }
   ]
  },

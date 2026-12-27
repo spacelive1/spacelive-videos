@@ -401,6 +401,33 @@
    "qa_warn": [],
    "date": "2026-12-22",
    "stats": {}
+  },
+  {
+   "id": "4LO5r2QWVjY",
+   "title": "ISS Spacewalk: 5 Things That Would Kill You First",
+   "format": "long",
+   "topic": "ISS spacewalk dangers (ISS cooling pump failure, Dec 2026)",
+   "hook_type": "stop + near-miss story",
+   "hook": "Stop. You could drown on a spacewalk. In 2013, it almost happened. What else would kill you first out there?",
+   "series": "Kill You First",
+   "ep": 10,
+   "seconds": 541.0,
+   "mood": "tense",
+   "look": null,
+   "thumb": "frame",
+   "alt_hooks": [
+    "Stop. Your spacesuit swings from 250 degrees below zero to 250 above every 45 minutes. What kills you first?",
+    "Stop. Right now two astronauts are outside the space station fixing a dead pump. If you were out there, what would kill you first?"
+   ],
+   "qa_warn": [
+    "audit",
+    "media",
+    "numbers",
+    "pace",
+    "variety"
+   ],
+   "date": "2026-12-27",
+   "stats": {}
   }
  ],
  "rules": [
