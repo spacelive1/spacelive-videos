@@ -1,4 +1,4 @@
-# What works on this channel (updated 2026-12-27)
+# What works on this channel (updated 2026-12-28)
 
 Read this before picking a topic or writing a script. Repeat what wins, drop what loses, and fix recurring warnings at the source.
 
