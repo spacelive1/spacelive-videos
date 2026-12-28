@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Orbit auto-upgrade overlay (set up 27 Dec 2026).
 
-The weekly "Orbit auto-upgrade" scheduled task improves the Orbit video skill and stores the result
+The daily "Orbit auto-upgrade" scheduled task improves the Orbit video skill and stores the result
 here, as the files it changed relative to the user's saved skill. Every video run applies it on top of
 its copy of the skill, so upgrades go live without waiting for the user to save a new skill file.
 
@@ -128,7 +128,7 @@ def cmd_build(base, up, summary):
         dst = os.path.join(FILES, rel); os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(U[rel], dst)
     m = {'version': m.get('version', 0) + 1, 'built': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()), 'files': files}
     json.dump(m, open(MANIFEST, 'w'), indent=1)
-    head = '# Orbit auto-upgrade log\n\nNewest first. Each entry is one weekly upgrade; the overlay always holds every change since the user\'s saved skill.\n\n'
+    head = '# Orbit auto-upgrade log\n\nNewest first. Each entry is one daily upgrade; the overlay always holds every change since the user\'s saved skill.\n\n'
     old = open(LOG).read().split('\n\n', 2)[2] if os.path.exists(LOG) and open(LOG).read().count('\n\n') >= 2 else ''
     open(LOG, 'w').write(head + f'## v{m["version"]} - {m["built"]}\n\n{summary.strip()}\n\nFiles changed vs the saved skill: {", ".join(sorted(files)) or "none"}\n\n' + old)
     print(f'overlay v{m["version"]} built: {len(files)} file(s) differ from the saved skill'); return 0

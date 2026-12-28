@@ -1,8 +1,8 @@
 # Orbit auto-upgrade overlay
 
-Set up on 27 Dec 2026 (the user asked for "Auto Upgradation of skill": weekly, applied automatically).
+Set up on 27 Dec 2026 (the user asked for "Auto Upgradation of skill": applied automatically; daily since 28 Dec 2026).
 
-- The weekly scheduled task **"Orbit auto-upgrade (weekly)"** improves the Orbit video skill (weak spots seen in
+- The daily scheduled task **"Orbit auto-upgrade (daily)"** (1:17 p.m. IST) improves the Orbit video skill (weak spots seen in
   last week's videos, new animations, 3D realism, render speed), tests the result, and stores the files it
   changed here (`files/`, listed with their checksums in `manifest.json`; the log is `OVERLAY.md`).
 - Every video run (daily Short, weekly long video) copies the saved skill, runs setup, then
