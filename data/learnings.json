@@ -24,7 +24,7 @@
     "avg_pct": 58.08,
     "avg_sec": 29.0,
     "subs": 0.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -51,7 +51,7 @@
     "avg_pct": 47.83,
     "avg_sec": 23.0,
     "subs": 1.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -78,7 +78,7 @@
     "avg_pct": 41.73,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -105,7 +105,7 @@
     "avg_pct": 44.03,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -132,7 +132,7 @@
     "avg_pct": 61.96,
     "avg_sec": 21.0,
     "subs": 0.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -161,11 +161,11 @@
    ],
    "date": "2026-12-13",
    "stats": {
-    "views": 125.0,
-    "avg_pct": 23.99,
-    "avg_sec": 139.0,
+    "views": 142.0,
+    "avg_pct": 24.94,
+    "avg_sec": 144.0,
     "subs": 1.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -188,11 +188,11 @@
    "qa_warn": [],
    "date": "2026-12-14",
    "stats": {
-    "views": 194.0,
-    "avg_pct": 53.46,
+    "views": 203.0,
+    "avg_pct": 52.12,
     "avg_sec": 20.0,
     "subs": 0.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -215,11 +215,11 @@
    "qa_warn": [],
    "date": "2026-12-16",
    "stats": {
-    "views": 529.0,
-    "avg_pct": 53.68,
+    "views": 532.0,
+    "avg_pct": 53.73,
     "avg_sec": 22.0,
     "subs": 1.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -244,11 +244,11 @@
    ],
    "date": "2026-12-17",
    "stats": {
-    "views": 894.0,
-    "avg_pct": 55.28,
+    "views": 896.0,
+    "avg_pct": 55.22,
     "avg_sec": 18.0,
     "subs": 0.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -273,11 +273,11 @@
    ],
    "date": "2026-12-18",
    "stats": {
-    "views": 512.0,
-    "avg_pct": 52.37,
+    "views": 625.0,
+    "avg_pct": 51.17,
     "avg_sec": 18.0,
     "subs": 1.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -302,11 +302,11 @@
    ],
    "date": "2026-12-19",
    "stats": {
-    "views": 343.0,
-    "avg_pct": 40.99,
+    "views": 379.0,
+    "avg_pct": 41.4,
     "avg_sec": 16.0,
     "subs": 1.0,
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    }
   },
   {
@@ -328,7 +328,13 @@
    ],
    "qa_warn": [],
    "date": "2026-12-20",
-   "stats": {}
+   "stats": {
+    "views": 141.0,
+    "avg_pct": 64.84,
+    "avg_sec": 25.0,
+    "subs": 1.0,
+    "updated": "2026-12-29"
+   }
   },
   {
    "id": "zcXJXQut8yE",
@@ -352,7 +358,13 @@
     "sources"
    ],
    "date": "2026-12-21",
-   "stats": {}
+   "stats": {
+    "views": 8.0,
+    "avg_pct": 21.6,
+    "avg_sec": 7.0,
+    "subs": 0.0,
+    "updated": "2026-12-29"
+   }
   },
   {
    "id": "6UJYOAWhDao",
@@ -379,7 +391,13 @@
     "variety"
    ],
    "date": "2026-12-21",
-   "stats": {}
+   "stats": {
+    "views": 35.0,
+    "avg_pct": 15.92,
+    "avg_sec": 84.0,
+    "subs": 0.0,
+    "updated": "2026-12-29"
+   }
   },
   {
    "id": "3W8RPo7RaOs",
@@ -400,7 +418,13 @@
    ],
    "qa_warn": [],
    "date": "2026-12-22",
-   "stats": {}
+   "stats": {
+    "views": 594.0,
+    "avg_pct": 76.59,
+    "avg_sec": 24.0,
+    "subs": 1.0,
+    "updated": "2026-12-29"
+   }
   },
   {
    "id": "4LO5r2QWVjY",
@@ -433,6 +457,9 @@
  "rules": [
   "Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-22)",
   "Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-24)",
-  "Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-25)"
+  "Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-25)",
+  "Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-29)",
+  "Shorts: under 35 s held and spread better than 35-45 s: median 62.0% viewed and 594 views (n=3) vs 47.6% and 291 views (n=8), 28 days to 2026-12-27; aim for 30-35 s (2026-12-29)",
+  "Shorts: new trending topics reached more people than Shorts cut from the long video: median 449 views (n=11) vs 231 (n=4), % viewed about equal (51.2 vs 52.9), 28 days to 2026-12-27; cut at most one Short per long video (2026-12-29)"
  ]
 }

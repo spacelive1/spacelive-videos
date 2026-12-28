@@ -1,4 +1,4 @@
-# What works on this channel (updated 2026-12-28)
+# What works on this channel (updated 2026-12-29)
 
 Read this before picking a topic or writing a script. Repeat what wins, drop what loses, and fix recurring warnings at the source.
 
@@ -6,22 +6,25 @@ Read this before picking a topic or writing a script. Repeat what wins, drop wha
 - Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-22)
 - Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-24)
 - Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-25)
+- Shorts: mood dread held worse than wonder/tense: median 42.9% viewed and 367 views (n=4) vs 54.6% and 501 views (n=6), 28 days to 2026-12-20; prefer wonder or tense unless the topic truly needs dread (2026-12-29)
+- Shorts: under 35 s held and spread better than 35-45 s: median 62.0% viewed and 594 views (n=3) vs 47.6% and 291 views (n=8), 28 days to 2026-12-27; aim for 30-35 s (2026-12-29)
+- Shorts: new trending topics reached more people than Shorts cut from the long video: median 449 views (n=11) vs 231 (n=4), % viewed about equal (51.2 vs 52.9), 28 days to 2026-12-27; cut at most one Short per long video (2026-12-29)
 
-## Shorts: 13 logged, 10 with numbers (score = % who stayed (viewed vs swiped away))
-Best: "Betelgeuse Is 700x the Sun: Earth Would Vanish Inside ⭐" 62 (question hook, 34.7 s); "Comet 67P: Your 10 cm Hop Would Launch You Forever" 58 (question hook, 49.8 s); "Jupiter-Sized Earth: You'd Weigh 11 Times More" 55 (question hook, 33.6 s)
-Weakest: "Mercury Cooks You at 430°C, Then Freezes You at -180°C" 44 (question hook); "Glass Rain at 7,000 km/h: What Would Kill You First?" 42 (list hook); "Webb Planet STORM 58: What Would Kill You First?" 41 (question hook)
-- Hook type: not enough data yet (need 3+ videos per kind; have impossible-claim (1), list (1), question (7), statistic (1)).
-- Series: not enough data yet (need 3+ videos per kind; have How Big Really (2), Kill You First (7), Space News (1)).
-- Mood: **wonder** 56 (n=3) > **tense** 56 (n=3) > **dread** 44 (n=4)
+## Shorts: 13 logged, 13 with numbers (score = % who stayed (viewed vs swiped away))
+Best: "Starship Flight 16 Booster Caught: Could You Ride It Home?" 77 (statistic hook, 31.4 s); "Dec 20 Solar Storm: In Space, Your Eyes Would Flash" 65 (question hook, 38.4 s); "Betelgeuse Is 700x the Sun: Earth Would Vanish Inside ⭐" 62 (question hook, 34.7 s)
+Weakest: "Glass Rain at 7,000 km/h: What Would Kill You First?" 42 (list hook); "Webb Planet STORM 58: What Would Kill You First?" 41 (question hook); "Chelyabinsk 2013: What Would Hurt You First?" 22 (question hook)
+- Hook type: not enough data yet (need 3+ videos per kind; have impossible-claim (1), list (1), question (9), statistic (2)).
+- Series: not enough data yet (need 3+ videos per kind; have How Big Really (2), Kill You First (9), Space News (2)).
+- Mood: **wonder** 58 (n=4) > **tense** 53 (n=5) > **dread** 44 (n=4)
 - Thumbnail layout: not enough data yet (need 3+ videos per kind; have none yet).
-- Length: not enough data yet (need 3+ videos per kind; have 35-45 s (6), over 45 s (2), under 35 s (2)).
+- Length: **under 35 s** 65 (n=3) > **35-45 s** 46 (n=8)
 
-## Long videos: 3 logged, 1 with numbers (score = avg % viewed ×0.7 + CTR ×3)
-Best: "How Long Could You Survive on All 8 Planets?" 24 (The Clock hook, 580.0 s)
-- Hook type: not enough data yet (need 3+ videos per kind; have The Clock (1)).
-- Series: not enough data yet (need 3+ videos per kind; have Kill You First (1)).
-- Mood: not enough data yet (need 3+ videos per kind; have dread (1)).
-- Thumbnail layout: not enough data yet (need 3+ videos per kind; have A (1)).
+## Long videos: 3 logged, 2 with numbers (score = avg % viewed ×0.7 + CTR ×3)
+Best: "How Long Could You Survive on All 8 Planets?" 25 (The Clock hook, 580.0 s); "Asteroid Impact: What Would Kill You First at 3 Sizes?" 16 (question hook, 532.0 s)
+- Hook type: not enough data yet (need 3+ videos per kind; have The Clock (1), question (1)).
+- Series: not enough data yet (need 3+ videos per kind; have Kill You First (2)).
+- Mood: not enough data yet (need 3+ videos per kind; have dread (2)).
+- Thumbnail layout: not enough data yet (need 3+ videos per kind; have A (2)).
 
 ## Quality warnings that keep coming back (last 12 videos)
 - **pace**: 5 videos. Fix it in the planning step, not after the render.
