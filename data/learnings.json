@@ -452,6 +452,27 @@
    ],
    "date": "2026-12-27",
    "stats": {}
+  },
+  {
+   "id": "TKbnukk8Fg0",
+   "title": "NASA's Moon Rocket Hits 176 Decibels. Could You Survive?",
+   "format": "short",
+   "topic": "Artemis III SLS short stack rollout Dec 28 2026: 176 dB at liftoff, ears hurt at 120 dB, 136 dB 1 mile away (Artemis I), 8.8M lb thrust, ~450,000 gal sound-suppression water, LH2 -253 C",
+   "hook_type": "question",
+   "hook": "Your ears hurt at one hundred twenty decibels. Why's NASA's Moon rocket one seventy-six?",
+   "series": "Kill You First",
+   "ep": 11,
+   "seconds": 30.8,
+   "mood": "tense",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "Stop. You near NASA's Moon rocket at 176 decibels? Why never?",
+    "You'd lose your hearing at 176 decibels. Why NASA's rocket?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-29",
+   "stats": {}
   }
  ],
  "rules": [

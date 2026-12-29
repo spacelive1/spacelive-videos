@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 10,
+  "last": 11,
   "episodes": [
    {
     "ep": 1,
@@ -62,6 +62,11 @@
     "ep": 10,
     "title": "ISS Spacewalk: 5 Things That Would Kill You First",
     "date": "2026-12-27"
+   },
+   {
+    "ep": 11,
+    "title": "NASA's Moon Rocket Hits 176 Decibels. Could You Survive?",
+    "date": "2026-12-29"
    }
   ]
  },
