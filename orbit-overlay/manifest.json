@@ -1,4 +1,34 @@
 {
- "version": 0,
- "files": {}
+ "version": 1,
+ "built": "2026-12-29 08:18 UTC",
+ "files": {
+  "SKILL.md": {
+   "base": "f8e4ecf73de6fb1c6c60be76d2237946878b5ce1afcc5485285dd5aa2b625c73",
+   "sha": "a021c4283761ed3797faa65a8eb82f15f1e24bcb13f084622935c2ba6f50a735"
+  },
+  "references/style.md": {
+   "base": "4879093e0f970b240e76a5960f52fffd525f97a044cda4afbe1e8c013ec5c306",
+   "sha": "bb17b7709de6a34d88b9d70d7dd2757a6efc6b11ab1bbef47b27a7284914f15b"
+  },
+  "references/elements.md": {
+   "base": "be8209e0b5b2ca7f69473f99105e47c43b0f29c69319e0ba67b1876c2d115b0e",
+   "sha": "9e4cabdf7a71bb8cb507132a05a89d0cc3962c9bdcc22a17a563791e283987da"
+  },
+  "engine/gl3d.js": {
+   "base": "3993af3522b8db4958f9eecf82262fcda03a1a69ec93137d933efe58cd2462ad",
+   "sha": "a88b4d213f281fe3da073be8028d00a63097aa4e4c1812276d8e9db78a8bfe73"
+  },
+  "engine/engine.js": {
+   "base": "746ddd486405e0504b15421860ebaa2bd6750cb719a37e32a1e49fb116d1d249",
+   "sha": "953b1dbf131f70557435baa714798ec48856d7bd72f4251c9bacd406fb22c9b5"
+  },
+  "scripts/long_to_short.py": {
+   "base": "6118ae97a66b5cc8634731a509085b2c1897e967e5f011432eec547976b2e305",
+   "sha": "025b2125e0265b8e3acb1e24bcc01e9fbad879d8ed7afdaaacc1c48e046a1fef"
+  },
+  "scripts/qa.py": {
+   "base": "dbe360e65fc7885258808ef80f8e1427b103380716ea846503c1140d13e74b6f",
+   "sha": "14f82b6b638c8a65a57d47e1262944a7ff6b33c91115fcc27d786dfcd2ce7cdd"
+  }
+ }
 }
