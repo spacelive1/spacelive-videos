@@ -24,7 +24,7 @@
     "avg_pct": 58.08,
     "avg_sec": 29.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -51,7 +51,7 @@
     "avg_pct": 47.83,
     "avg_sec": 23.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -78,7 +78,7 @@
     "avg_pct": 41.73,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -105,7 +105,7 @@
     "avg_pct": 44.03,
     "avg_sec": 17.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -132,7 +132,7 @@
     "avg_pct": 61.96,
     "avg_sec": 21.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -165,7 +165,7 @@
     "avg_pct": 24.94,
     "avg_sec": 144.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -192,7 +192,7 @@
     "avg_pct": 52.12,
     "avg_sec": 20.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -219,7 +219,7 @@
     "avg_pct": 53.73,
     "avg_sec": 22.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -248,7 +248,7 @@
     "avg_pct": 55.22,
     "avg_sec": 18.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -277,7 +277,7 @@
     "avg_pct": 51.17,
     "avg_sec": 18.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -306,7 +306,7 @@
     "avg_pct": 41.4,
     "avg_sec": 16.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -333,7 +333,7 @@
     "avg_pct": 64.84,
     "avg_sec": 25.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -363,7 +363,7 @@
     "avg_pct": 21.6,
     "avg_sec": 7.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -396,7 +396,7 @@
     "avg_pct": 15.92,
     "avg_sec": 84.0,
     "subs": 0.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -423,7 +423,7 @@
     "avg_pct": 76.59,
     "avg_sec": 24.0,
     "subs": 1.0,
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    }
   },
   {
@@ -472,6 +472,27 @@
    ],
    "qa_warn": [],
    "date": "2026-12-29",
+   "stats": {}
+  },
+  {
+   "id": "2BPPmMsmSqM",
+   "title": "Quadrantid Meteor Shower: Why 40 km/s Sand Can't Kill You",
+   "format": "short",
+   "topic": "Quadrantid meteor shower peak Jan 3-4 2027: 40.4 km/s, parent 2003 EH1 (~3 km, maybe dead comet), sand-to-pea grains, ram pressure ~100 km up, >1,650 C, up to 120/h",
+   "hook_type": "warning",
+   "hook": "You'd die if this sand reached you at forty kilometres a second. So why doesn't it?",
+   "series": "Why Space Does That",
+   "ep": 1,
+   "seconds": 31.0,
+   "mood": "wonder",
+   "look": null,
+   "thumb": null,
+   "alt_hooks": [
+    "You'd never survive sand at 40 km/s. So why do you?",
+    "You'd die if this 40 km/s sand reached you. Why can't it?"
+   ],
+   "qa_warn": [],
+   "date": "2026-12-30",
    "stats": {}
   }
  ],
