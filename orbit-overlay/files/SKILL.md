@@ -121,6 +121,10 @@ Folder map:
   minutes (27 and 28 Dec). Every line set on or near the space station now puts the `station` element in the shot (behind YOU
   on a spacewalk, alone for the station's own news, with `leak` for a cooling-loop / ammonia line), and changes its `yaw` and
   framing from shot to shot. Fields and placement in `elements.md` (`station`).
+- **Asteroid close-ups (auto-upgrade 2026-12-30):** the 3D `asteroid` is now a smooth, high-detail cratered rock (the old one
+  showed flat triangles when it filled the frame, Quadrantid Short 30 Dec 0:06-0:12). Use it big: a `close` or `push` with
+  `r` 300-400 on the line that names the rock, lit from the side the camera sees (`light`), with Earth or the Sun in the frame
+  so the shot is never an empty black frame. `"mesh": "low"` restores the old rock.
 The channel's standing rules, on top of everything below (set by the user on 10 Dec 2026):
 - **Shorts: 30–42 s (about 70–88 words with am_michael at 1.0), never past 45 s.** The seconds win over any word count: check vo.wav's length right after voicing and cut words until it fits. Shock in the first 0–2.5 s (no "picture this" warm-up), and a readable
   yellow hook on screen in frame 1 for muted viewers: a `big` (or `title`) with `"t0": -0.25` so it is already fully drawn at 0:00.

@@ -1,10 +1,10 @@
 {
- "version": 1,
- "built": "2026-12-29 08:18 UTC",
+ "version": 2,
+ "built": "2026-12-30 08:02 UTC",
  "files": {
   "SKILL.md": {
    "base": "f8e4ecf73de6fb1c6c60be76d2237946878b5ce1afcc5485285dd5aa2b625c73",
-   "sha": "a021c4283761ed3797faa65a8eb82f15f1e24bcb13f084622935c2ba6f50a735"
+   "sha": "61a0a9a2099ef07ac8ceb2ec8f051d40c4bf35b16edf18ea6e7f388a59f1d78d"
   },
   "references/style.md": {
    "base": "4879093e0f970b240e76a5960f52fffd525f97a044cda4afbe1e8c013ec5c306",
@@ -12,11 +12,11 @@
   },
   "references/elements.md": {
    "base": "be8209e0b5b2ca7f69473f99105e47c43b0f29c69319e0ba67b1876c2d115b0e",
-   "sha": "9e4cabdf7a71bb8cb507132a05a89d0cc3962c9bdcc22a17a563791e283987da"
+   "sha": "08798157d7ac53b6a8a03bb8996af466d63f7641e5ad1b3fb5602b568eae986e"
   },
   "engine/gl3d.js": {
    "base": "3993af3522b8db4958f9eecf82262fcda03a1a69ec93137d933efe58cd2462ad",
-   "sha": "a88b4d213f281fe3da073be8028d00a63097aa4e4c1812276d8e9db78a8bfe73"
+   "sha": "436ddbe3484c2312f9728d15b1ce0e917aac247350029319b969876309940de4"
   },
   "engine/engine.js": {
    "base": "746ddd486405e0504b15421860ebaa2bd6750cb719a37e32a1e49fb116d1d249",

@@ -458,6 +458,28 @@ const asteroidGeo = (seed) => { if (ASTG[seed]) return ASTG[seed]; const geo = n
     v.multiplyScalar(r); v.x *= 1.18; v.z *= .86; pos.setXYZ(i, v.x, v.y, v.z);
     const n = NZ.fbm(v.x * 3 + 9, v.y * 3, v.z * 3, 3), b = clamp(.42 + .3 * (n - .5) + shade * .5, .12, .9); cols.push(b * 1.05, b, b * .93); }
   geo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3)); geo.computeVertexNormals(); return ASTG[seed] = geo; };
+// (auto-upgrade 2026-12-30) the 25 Dec mesh above was a non-indexed icosahedron of detail 6 (~980 faces), so its normals came
+// out per face and close-ups read as a faceted low-poly rock (Quadrantid Short, 30 Dec, 0:06-0:12). asteroidGeoHD keeps the same
+// shape (same noise, same big craters, same seed) on ~34k faces, adds a field of small craters and fine grit, and averages the
+// normals over each shared corner, so the rock shades smoothly. `"mesh": "low"` (element) or `"asteroidMesh": "low"` (scene)
+// brings back the old mesh.
+const ASTH = {};
+const asteroidGeoHD = (seed) => { if (ASTH[seed]) return ASTH[seed]; const geo = new THREE.IcosahedronGeometry(1, 40), pos = geo.attributes.position, R = OR.rng(seed * 13 + 1), cols = new Float32Array(pos.count * 3);
+  const cr = []; for (let i = 0; i < 26; i++) { const u = R() * 2 - 1, t = R() * TAU, s = Math.sqrt(1 - u * u); cr.push([Math.cos(t) * s, u, Math.sin(t) * s, .06 + .3 * R() * R(), .4 + .6 * R()]); }
+  const R2 = OR.rng(seed * 31 + 7); for (let i = 0; i < 60; i++) { const u = R2() * 2 - 1, t = R2() * TAU, s = Math.sqrt(1 - u * u); cr.push([Math.cos(t) * s, u, Math.sin(t) * s, .035 + .085 * R2() * R2(), .5 + .5 * R2()]); }
+  const v = new THREE.Vector3(), sd = seed * 2.1, cache = new Map(), keyOf = (x, y, z) => Math.round(x * 2e4) + ',' + Math.round(y * 2e4) + ',' + Math.round(z * 2e4), keys = new Array(pos.count);
+  for (let i = 0; i < pos.count; i++) { v.fromBufferAttribute(pos, i).normalize(); const k = keyOf(v.x, v.y, v.z); keys[i] = k; let c = cache.get(k);
+    if (!c) { let r = 1 + .28 * (NZ.fbm(v.x * 1.3 + sd, v.y * 1.3, v.z * 1.3, 3) - .5) * 2 + .06 * (NZ.fbm(v.x * 6, v.y * 6 + sd, v.z * 6, 4) - .5) * 2 + .03 * (NZ.fbm(v.x * 22 + sd, v.y * 22, v.z * 22, 3) - .5) * 2, shade = 0;
+      for (const [cx, cy, cz, rad, dep] of cr) { const dt = v.x * cx + v.y * cy + v.z * cz; if (dt < Math.cos(Math.min(rad * 1.35, 3.1))) continue; const d = Math.acos(clamp(dt, -1, 1)) / rad; if (d < 1.35) { const bowl = d < 1 ? -(1 - d * d) * .55 : 0, rim = Math.exp(-Math.pow((d - 1) / .18, 2)) * .22; r += (bowl + rim) * rad * dep * .7; shade += (d < 1 ? -.25 * (1 - d) : .18 * rim / .22) * dep; } }
+      const x = v.x * r * 1.18, y = v.y * r, z = v.z * r * .86, n = NZ.fbm(x * 3 + 9, y * 3, z * 3, 3), b = clamp(.42 + .3 * (n - .5) + shade * .5, .12, .9);
+      c = [x, y, z, b, new THREE.Vector3()]; cache.set(k, c); }
+    pos.setXYZ(i, c[0], c[1], c[2]); cols[i * 3] = c[3] * 1.05; cols[i * 3 + 1] = c[3]; cols[i * 3 + 2] = c[3] * .93; }
+  // smooth normals: area-weighted face normals summed per shared corner (the geometry stays non-indexed, so its UVs keep working)
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), c3 = new THREE.Vector3(), fn = new THREE.Vector3();
+  for (let i = 0; i < pos.count; i += 3) { a.fromBufferAttribute(pos, i); b.fromBufferAttribute(pos, i + 1); c3.fromBufferAttribute(pos, i + 2); fn.crossVectors(b.sub(a), c3.sub(a));
+    for (let j = 0; j < 3; j++) cache.get(keys[i + j])[4].add(fn); }
+  const nr = new Float32Array(pos.count * 3); for (let i = 0; i < pos.count; i++) { const q = cache.get(keys[i])[4]; const L = q.length() || 1; nr[i * 3] = q.x / L; nr[i * 3 + 1] = q.y / L; nr[i * 3 + 2] = q.z / L; }
+  geo.setAttribute('normal', new THREE.BufferAttribute(nr, 3)); geo.setAttribute('color', new THREE.BufferAttribute(cols, 3)); return ASTH[seed] = geo; };
 const rockTex = (() => { let t = null; return () => t || (t = (() => { const w = 512, cv = document.createElement('canvas'); cv.width = cv.height = w; const g = cv.getContext('2d'), d = g.createImageData(w, w), a = d.data;
   for (let j = 0; j < w; j++) for (let i = 0; i < w; i++) { const n = NZ.pfbm(i / w * 8, j / w * 8, 8, 3, 5) * .7 + NZ.pfbm(i / w * 64, j / w * 64, 64, 9, 3) * .3, o = (j * w + i) * 4, v = 120 + 135 * n; a[o] = a[o + 1] = a[o + 2] = v; a[o + 3] = 255; }
   g.putImageData(d, 0, 0); const tx = new THREE.CanvasTexture(cv); tx.wrapS = tx.wrapT = THREE.RepeatWrapping; tx.anisotropy = 8; return tx; })()); })();
@@ -467,7 +489,7 @@ B.asteroid = (e) => { const R = radiusFix(e.r ?? 100), g = new THREE.Group(), se
   m.onBeforeCompile = sh => { sh.uniforms.heat = heat; sh.uniforms.dirW = dirW;
     sh.fragmentShader = 'uniform float heat; uniform vec3 dirW;\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
       { vec3 nw = normalize((vec4(normal, 0.) * viewMatrix).xyz); float lead = pow(max(dot(nw, dirW), 0.), 1.6); totalEmissiveRadiance += mix(vec3(1., .3, .06), vec3(1., .85, .55), lead) * heat * (lead * 4. + .25); }`); };
-  const rock = new THREE.Mesh(asteroidGeo(seed), m); rock.scale.setScalar(R * .9); rock.castShadow = true; g.add(rock);
+  const lowMesh = e.mesh === 'low' || S.asteroidMesh === 'low' || CLASSIC(e), rock = new THREE.Mesh(lowMesh ? asteroidGeo(seed) : asteroidGeoHD(seed), m); rock.scale.setScalar(R * .9); rock.castShadow = true; g.add(rock);
   // plasma: a bow-shock shell squashed against the leading face, and a trail of glowing puffs + sparks streaming back
   const bow = new THREE.Mesh(new THREE.SphereGeometry(R * 1.35, 48, 32), fresnel('#ffb070', 1.4, 1.2)); g.add(bow);
   const trail = []; for (let i = 0; i < 40; i++) { const s = glowSprite(i < 8 ? 'rgba(255,236,200,1)' : 'rgba(255,140,60,1)', 1, 1); s.material.opacity = 0; g.add(s); trail.push(s); }
