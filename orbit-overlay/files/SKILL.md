@@ -125,6 +125,11 @@ Folder map:
   showed flat triangles when it filled the frame, Quadrantid Short 30 Dec 0:06-0:12). Use it big: a `close` or `push` with
   `r` 300-400 on the line that names the rock, lit from the side the camera sees (`light`), with Earth or the Sun in the frame
   so the shot is never an empty black frame. `"mesh": "low"` restores the old rock.
+- **Clean 3D ground (auto-upgrade 2026-12-31):** the 3D `surface` no longer shimmers into crinkly white "wireframe" lines on
+  far slopes and mountains (Proxima c Short 31 Dec, 0:00-0:30, the hook frame): the fine rock grain now fades where it is
+  smaller than a pixel and a coarser grain of lumps and small pits takes over, so ground reads like an Apollo photo at every
+  distance. Nothing to add to scenes; `"grain": "classic"` (element) or `"groundGrain": "classic"` (scene) brings back the old
+  shading. Frame the ground `eye`/`low` with YOU large, so the far ridges sit behind him, not across his helmet.
 The channel's standing rules, on top of everything below (set by the user on 10 Dec 2026):
 - **Shorts: 30–42 s (about 70–88 words with am_michael at 1.0), never past 45 s.** The seconds win over any word count: check vo.wav's length right after voicing and cut words until it fits. Shock in the first 0–2.5 s (no "picture this" warm-up), and a readable
   yellow hook on screen in frame 1 for muted viewers: a `big` (or `title`) with `"t0": -0.25` so it is already fully drawn at 0:00.

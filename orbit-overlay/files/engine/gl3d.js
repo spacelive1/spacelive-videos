@@ -529,6 +529,25 @@ const skyDome = (top, hor, sunCol, disc, air = 1) => new THREE.Mesh(new THREE.Sp
       gl_FragColor = vec4(col, 1.); }` }));
 const SKYLOOK = { venus: { top: '#4a1c06', hor: '#c26a26', sun: '#ffb466', disc: 0, haze: .016 }, mars: { top: '#5e3a2a', hor: '#c08868', sun: '#dfe8ff', disc: .55, haze: .011 },
   moon: { top: '#000000', hor: '#020204', sun: '#ffffff', disc: 1, haze: .0004, air: 0 }, earth: { top: '#3d6fb8', hor: '#cfe0f2', sun: '#fff2d8', disc: 1, haze: .007 } };
+// (auto-upgrade 2026-12-31) ground grain without shimmer: three.js bumps a surface by differencing the bump texture one screen
+// pixel apart, so where the tiled grain (70 repeats) is smaller than a pixel, on far slopes and the mountains, that difference
+// turns into bright crinkly "worm" lines that read as a wireframe mesh (Proxima c Short, 31 Dec, 0:00-0:30, the hook frame).
+// grainAA fades the grain out where one pixel covers more than ~1.5 texels (it would average away in a real photo anyway) and
+// keeps it at full strength near the camera. `"grain": "classic"` (surface element) or `"groundGrain": "classic"` (scene)
+// brings back the old shading.
+// Where the fine grain fades, the same texture at 1/8 scale (coarse lumps and slab cracks, still bigger than a pixel) takes
+// over, faded the same way, so the middle distance keeps its texture instead of turning to smooth clay.
+const GRAIN_FN = `vec2 dHdxy_fwd() {
+		vec2 dSTdx = dFdx( vBumpMapUv ), dSTdy = dFdy( vBumpMapUv );
+		float tpp = max( length( dSTdx ), length( dSTdy ) ) * 1024., gAA = 1. - smoothstep( .8, 2.6, tpp ), cAA = ( 1. - gAA ) * ( 1. - smoothstep( 6.4, 20.8, tpp ) ) * 3.;
+		vec2 d = vec2( 0. );
+		if ( gAA > 0. ) { float h = textureGrad( bumpMap, vBumpMapUv, dSTdx, dSTdy ).x; d += bumpScale * gAA * vec2( textureGrad( bumpMap, vBumpMapUv + dSTdx, dSTdx, dSTdy ).x - h, textureGrad( bumpMap, vBumpMapUv + dSTdy, dSTdx, dSTdy ).x - h ); }
+		if ( cAA > 0. ) { vec2 cuv = vBumpMapUv * .125, gx = dSTdx * .7071, gy = dSTdy * .7071; float h = textureGrad( bumpMap, cuv, gx, gy ).x; d += bumpScale * cAA * vec2( textureGrad( bumpMap, cuv + dSTdx * .125, gx, gy ).x - h, textureGrad( bumpMap, cuv + dSTdy * .125, gx, gy ).x - h ); }
+		return d;
+	}`;
+const grainAA = (m) => { m.onBeforeCompile = sh => { const ch = THREE.ShaderChunk.bumpmap_pars_fragment, a = ch.indexOf('vec2 dHdxy_fwd()'), b = ch.indexOf('vec3 perturbNormalArb');
+    if (a < 0 || b < 0) return; sh.fragmentShader = sh.fragmentShader.replace('#include <bumpmap_pars_fragment>', ch.slice(0, a) + GRAIN_FN + '\n\t' + ch.slice(b)); };
+  m.customProgramCacheKey = () => 'grainAA'; return m; };
 B.surface = (e) => { if (CLASSIC(e)) return LEGACY.surface(e);
   const kind = e.kind || 'venus', G = e.cols || OR.GROUND[kind] || OR.GROUND.venus, g = new THREE.Group(), R = OR.rng(e.seed || 5), GY = wy(DH * .8), sd = (e.seed || 5) * 1.3;
   const H = (x, z) => { const far = sstep(-15, -95, z), mtn = sstep(-55, -120, z);
@@ -539,6 +558,7 @@ B.surface = (e) => { if (CLASSIC(e)) return LEGACY.surface(e);
   geo.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); geo.computeVertexNormals();
   const T = groundTex(G, (e.seed || 5)); T.map.repeat.set(70, 70); T.bump.repeat.set(70, 70);
   const ground = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, map: T.map, bumpMap: T.bump, bumpScale: 3.5, roughness: .97, metalness: 0, envMapIntensity: .3 }));
+  if (e.grain !== 'classic' && S.groundGrain !== 'classic') grainAA(ground.material);
   ground.position.y = GY; ground.receiveShadow = true; g.add(ground);
   // boulders: a few noise-shaped rock meshes, instanced, half-buried, many small and a few big (a power law, like real fields)
   if (e.rocks !== false) { const shapes = [0, 1, 2, 3].map(k => { const gg = new THREE.IcosahedronGeometry(1, 3), p = gg.attributes.position, v = new THREE.Vector3();
