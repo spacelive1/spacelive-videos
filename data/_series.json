@@ -1,7 +1,7 @@
 {
  "kill you first": {
   "name": "Kill You First",
-  "last": 12,
+  "last": 13,
   "episodes": [
    {
     "ep": 1,
@@ -72,6 +72,11 @@
     "ep": 12,
     "title": "Proxima c: You'd Freeze Dead at -234°C",
     "date": "2026-12-31"
+   },
+   {
+    "ep": 13,
+    "title": "Titan: You Could Fly, Then Freeze at -179°C",
+    "date": "2027-01-01"
    }
   ]
  },
