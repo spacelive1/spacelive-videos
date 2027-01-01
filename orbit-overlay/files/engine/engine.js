@@ -720,7 +720,32 @@ function rbc(x, y, sz, tumble, col = '#c8222a', a = 1) { c.save(); c.globalAlpha
   c.fillStyle = 'rgba(90,4,10,.35)'; c.beginPath(); c.ellipse(0, 0, sz * .45, ry * .45, 0, 0, TAU); c.fill(); wetSpec(-sz * .35, -ry * .4, sz * .35, ry * .18, .45); c.restore(); }
 function bubble(x, y, r, a = 1) { if (r <= .5) return; const g = c.createRadialGradient(x - r * .3, y - r * .35, r * .05, x, y, r); g.addColorStop(0, `rgba(255,255,255,${.5 * a})`); g.addColorStop(.6, `rgba(255,230,230,${.12 * a})`); g.addColorStop(.92, `rgba(255,240,240,${.55 * a})`); g.addColorStop(1, 'rgba(255,255,255,0)');
   c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); }
-function iceGrow(x, y, ang, len, u, seed, w) { const Rn = rng(seed); const br = (x, y, a, l, d, g) => { if (d > 3 || g <= 0) return; const L2 = l * Math.min(1, g), x2 = x + Math.cos(a) * L2, y2 = y + Math.sin(a) * L2; c.lineWidth = w * (1 - d * .22); c.beginPath(); c.moveTo(x, y); c.lineTo(x2, y2); c.stroke();
+// Realistic frost (auto-upgrade 2027-01-01): fern / dendrite crystals like frost on a window: a slightly wandering stem
+// with side branches at 60° that shorten toward its tip, small twigs on them, grown in order (stem first, branches behind
+// it), drawn as a soft blue glow pass plus a crisp white core so they read as ice, not sticks. The shape is built once per
+// seed (cached, unit length) so it never flickers as it grows. `"crystals": "classic"` (frost / macro element) or
+// `"frostLook": "classic"` (scene) brings back the old straight-line crystals.
+const FROST_CLASSIC = e => (e && e.crystals === 'classic') || S.frostLook === 'classic';
+const FERN = new Map();
+function fernGeo(seed) { let g = FERN.get(seed); if (g) return g; const Rn = rng(seed * 1.37 + 11); g = [[], [], []];
+  const grow = (x, y, a, len, t0, t1, d, n) => { const step = len / n, dt = (t1 - t0) / n; let cx = x, cy = y;
+    for (let i = 0; i < n; i++) { a += (Rn() - .5) * (d ? .2 : .24); const nx = cx + Math.cos(a) * step, ny = cy + Math.sin(a) * step, ts = t0 + dt * i; g[d].push(cx, cy, nx, ny, ts, ts + dt);
+      if (d < 2) for (const sd of [-1, 1]) { const r1 = Rn(), r2 = Rn(), r3 = Rn(); if (d === 1 && r1 < .4) continue; if (d === 0 && i === 0) continue;
+        const bl = len * (d ? .26 : .34) * (1 - .8 * i / n) * (.65 + .6 * r2), bt0 = ts + dt * (.6 + .6 * r3), bt1 = Math.min(1, bt0 + (t1 - t0) * (d ? .35 : .5) * (bl / len) * 2.2);
+        grow(nx, ny, a + sd * (Math.PI / 3 + (r2 - .5) * .2), bl, bt0, bt1, d + 1, d ? 3 : 4); }
+      cx = nx; cy = ny; } };
+  grow(0, 0, 0, 1, 0, .62, 0, 8); FERN.set(seed, g); return g; }
+// adds one crystal (root x,y, direction ang, length len, growth u 0-1) to the per-depth paths P[0..2]
+function fernAdd(P, x, y, ang, len, u, seed) { if (u <= 0) return; const g = fernGeo(seed), ca = Math.cos(ang) * len, sa = Math.sin(ang) * len;
+  for (let d = 0; d < 3; d++) { const a = g[d], p = P[d]; for (let i = 0; i < a.length; i += 6) { const ts = a[i + 4], te = a[i + 5]; if (u <= ts) continue; const f = Math.min(1, (u - ts) / (te - ts));
+    const x1 = a[i], y1 = a[i + 1], x2 = x1 + (a[i + 2] - x1) * f, y2 = y1 + (a[i + 3] - y1) * f;
+    p.moveTo(x + x1 * ca - y1 * sa, y + x1 * sa + y1 * ca); p.lineTo(x + x2 * ca - y2 * sa, y + x2 * sa + y2 * ca); } } }
+// strokes the collected crystals: glow, then core. `w` = stem width in px, `a` = opacity
+function fernDraw(P, w, a = 1, core = 'rgba(245,252,255,.92)') { c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
+  for (let d = 0; d < 3; d++) { c.strokeStyle = `rgba(170,220,255,${.2 * a})`; c.lineWidth = w * (2.8 - d * .55); c.stroke(P[d]); }
+  c.globalAlpha *= a; c.strokeStyle = core; for (let d = 0; d < 3; d++) { c.lineWidth = w * [1, .62, .4][d]; c.stroke(P[d]); } c.restore(); }
+const fernPaths = () => [new Path2D(), new Path2D(), new Path2D()];
+function iceGrow(x, y, ang, len, u, seed, w, real) { if (real) { const P = fernPaths(); fernAdd(P, x, y, ang, len * 1.15, u, seed); fernDraw(P, w * .8); return; } const Rn = rng(seed); const br = (x, y, a, l, d, g) => { if (d > 3 || g <= 0) return; const L2 = l * Math.min(1, g), x2 = x + Math.cos(a) * L2, y2 = y + Math.sin(a) * L2; c.lineWidth = w * (1 - d * .22); c.beginPath(); c.moveTo(x, y); c.lineTo(x2, y2); c.stroke();
     if (g > 1) for (const s of [-1, 1]) br(x + Math.cos(a) * L2 * .5, y + Math.sin(a) * L2 * .5, a + s * 1.05, l * .5, d + 1, (g - 1) * 1.5); }; br(x, y, ang, len, 0, u * 3); }
 E.macro = (e, t) => { const S = Math.min(W, H) / 1080, kind = e.kind || 'vessel', fx = e.effect, u = fx ? eio(clamp((t - (e.at ?? .5)) / (e.t1 ?? 1.6))) : 0, cx = W / 2, cy = H / 2, Rn = rng(e.seed || 7);
   if (kind === 'vessel') { macroBg(t, S, fx === 'freeze' ? ['#2a3a58', '#0a1020'] : null);
@@ -735,7 +760,7 @@ E.macro = (e, t) => { const S = Math.min(W, H) / 1080, kind = e.kind || 'vessel'
       rbc(x + jit, y + jit * .6, sz, t * (.8 + h3) + i, col); }
     if (fx === 'bubbles' || fx === 'boil') for (let i = 0; i < 14; i++) { const st = hash(i * 9.1) * .6, g = clamp((u - st) / (1 - st)), bx = (hash(i * 4.4) - .5) * Lh * 1.2, by = (hash(i * 6.6) - .5) * 1.4 * R, br = g * (35 + 70 * hash(i * 2.2)) * S * (fx === 'boil' ? 1 + .1 * Math.sin(t * 9 + i) : 1);
       bubble(bx + (fx === 'boil' ? 0 : 0), by - (fx === 'boil' ? g * 60 * S : 0), Math.min(br, R * .95)); }
-    if (fx === 'freeze') { c.strokeStyle = 'rgba(230,245,255,.85)'; for (let i = 0; i < 12; i++) iceGrow((hash(i) - .5) * Lh * 1.6, i % 2 ? -R : R, i % 2 ? Math.PI / 2 : -Math.PI / 2, R * 1.1, u, i + 3, 4 * S); c.fillStyle = `rgba(160,210,255,${.28 * u})`; c.fillRect(-Lh, -R, Lh * 2, R * 2); }
+    if (fx === 'freeze') { c.strokeStyle = 'rgba(230,245,255,.85)'; for (let i = 0; i < 12; i++) iceGrow((hash(i) - .5) * Lh * 1.6, i % 2 ? -R : R, i % 2 ? Math.PI / 2 : -Math.PI / 2, R * 1.1, u, i + 3, 4 * S, !FROST_CLASSIC(e)); c.fillStyle = `rgba(160,210,255,${.28 * u})`; c.fillRect(-Lh, -R, Lh * 2, R * 2); }
     if (fx === 'radiation') { c.save(); c.globalCompositeOperation = 'lighter'; for (let i = 0; i < 9; i++) { const p = (t * .9 + hash(i * 5)) % 1, x = (hash(i * 3) - .5) * Lh * 1.5; c.strokeStyle = `rgba(170,255,90,${.75 * u * (1 - p)})`; c.lineWidth = 4 * S; c.beginPath(); c.moveTo(x - 300 * S + p * 600 * S, -R * 1.6 + p * R * 3.2); c.lineTo(x - 300 * S + p * 600 * S - 40 * S, -R * 1.6 + p * R * 3.2 - 80 * S); c.stroke(); } c.restore(); }
     for (const sg of [-1, 1]) { const wy = sg * R, wg = c.createLinearGradient(0, wy - sg * 10 * S, 0, wy + sg * 60 * S); wg.addColorStop(0, '#f09a9a'); wg.addColorStop(.4, '#c4505a'); wg.addColorStop(1, '#6a141c');
       c.fillStyle = wg; c.beginPath(); c.moveTo(-Lh, wy); for (let x = -Lh; x <= Lh; x += 40 * S) c.lineTo(x, wy + Math.sin(x / (90 * S) + t * 1.5) * 6 * S); c.lineTo(Lh, wy + sg * 70 * S); c.lineTo(-Lh, wy + sg * 70 * S); c.fill();
@@ -765,7 +790,7 @@ E.macro = (e, t) => { const S = Math.min(W, H) / 1080, kind = e.kind || 'vessel'
       for (let i = 0; i < 6; i++) { const g2 = clamp((burn - hash(i) * .4) * 2), bx = x0 + bw * (.1 + .16 * i), br = g2 * (40 + 30 * hash(i * 3)) * S; if (br > 1) { c.fillStyle = 'rgba(255,230,190,.55)'; c.beginPath(); c.ellipse(bx, top - sk * .3, br, br * .7, 0, Math.PI, TAU); c.fill(); wetSpec(bx - br * .3, top - sk * .3 - br * .45, br * .3, br * .15, .7); } }
       for (let k = 0; k < 8; k++) { const pu = (t * .4 + k / 8) % 1, px = x0 + bw * hash(k * 5) + Math.sin(t + k) * 30 * S, py = top - sk - pu * 500 * S, pr = (40 + 120 * pu) * S, pg = c.createRadialGradient(px, py, 0, px, py, pr); pg.addColorStop(0, `rgba(80,70,70,${.4 * burn * (1 - pu)})`); pg.addColorStop(1, 'rgba(80,70,70,0)'); c.fillStyle = pg; c.fillRect(px - pr, py - pr, pr * 2, pr * 2); }
       light(cx, top, .3 * burn, [255, 150, 70], false); }
-    if (fz) { c.fillStyle = `rgba(170,215,255,${.45 * fz})`; c.fillRect(x0, top, bw, fz * (ep + de + fa * .5)); c.strokeStyle = 'rgba(240,250,255,.9)'; for (let i = 0; i < 14; i++) iceGrow(x0 + bw * hash(i * 1.3), top, Math.PI / 2 + (hash(i) - .5) * .8, (ep + de) * .6, fz, i + 9, 4 * S);
+    if (fz) { c.fillStyle = `rgba(170,215,255,${.45 * fz})`; c.fillRect(x0, top, bw, fz * (ep + de + fa * .5)); c.strokeStyle = 'rgba(240,250,255,.9)'; for (let i = 0; i < 14; i++) iceGrow(x0 + bw * hash(i * 1.3), top, Math.PI / 2 + (hash(i) - .5) * .8, (ep + de) * .6, fz, i + 9, 4 * S, !FROST_CLASSIC(e));
       c.fillStyle = `rgba(240,250,255,${.85 * fz})`; c.beginPath(); c.moveTo(x0, top); c.lineTo(x0 + 90 * S, top - sk); c.lineTo(x0 + bw + 90 * S, top - sk); c.lineTo(x0 + bw, top); c.fill(); }
     if (fx === 'acid') { for (let i = 0; i < 7; i++) { const st = hash(i * 3.1) * .5, g = clamp((u - st) / (1 - st)), px = x0 + bw * (.1 + .13 * i), fall = clamp(((t - (e.at ?? .5)) - st * (e.t1 ?? 1.6)) / .35);
         if (fall < 1) { c.fillStyle = '#b6ff3a'; c.beginPath(); c.ellipse(px, lerp(top - 600 * S, top - sk * .4, fall), 12 * S, 18 * S, 0, 0, TAU); c.fill(); continue; }
@@ -1522,6 +1547,7 @@ O.compare = (e, t) => { const a = fadeIO(e, t, .35); if (a <= 0) return; const r
   c.restore(); };
 // frost: ice crystals grow in from the frame's edges and corners (screen space), with a cold blue tint. `at`, `t1` (seconds to cover), `amount` (0-1)
 O.frost = (e, t) => { const a = fadeIO(e, t, .3); if (a <= 0) return; const u = eio(clamp((t - (e.at ?? 0)) / (e.t1 ?? 1.6))) * (e.amount ?? 1); if (u <= 0) return;
+  if (!FROST_CLASSIC(e)) { frostReal(e, t, a, u); return; }
   c.save(); c.globalAlpha = a; const vg = c.createRadialGradient(W / 2, H / 2, Math.min(W, H) * (.75 - .35 * u), W / 2, H / 2, Math.max(W, H) * .75); vg.addColorStop(0, 'rgba(160,210,255,0)'); vg.addColorStop(1, `rgba(190,225,255,${.55 * u})`); c.fillStyle = vg; c.fillRect(0, 0, W, H);
   c.strokeStyle = `rgba(235,248,255,${.75})`; c.lineCap = 'round'; const Rn = rng(e.seed || 3);
   const branch = (x, y, ang, len, depth, grow) => { if (depth > 4 || grow <= 0) return; const l = len * Math.min(1, grow), x2 = x + Math.cos(ang) * l, y2 = y + Math.sin(ang) * l; c.lineWidth = (3.2 - depth * .6) * K; c.beginPath(); c.moveTo(x, y); c.lineTo(x2, y2); c.stroke();
@@ -1529,6 +1555,28 @@ O.frost = (e, t) => { const a = fadeIO(e, t, .3); if (a <= 0) return; const u = 
   for (let i = 0; i < 26; i++) { const side = i % 4, f = Rn(), x = side === 0 ? f * W : side === 1 ? W : side === 2 ? f * W : 0, y = side === 0 ? 0 : side === 1 ? f * H : side === 2 ? H : f * H, ang = [Math.PI / 2, Math.PI, -Math.PI / 2, 0][side] + (Rn() - .5) * .9;
     branch(x, y, ang, (120 + 200 * Rn()) * K, 0, u * 3.2 * (.6 + .5 * Rn())); }
   c.restore(); };
+// realistic frost overlay (auto-upgrade 2027-01-01): a frosted-glass rim (cold tint + fine rime speckle, thickest in the
+// corners) with fern crystals growing in from the edges and corners, and a few glints that twinkle
+function frostReal(e, t, a, u) { const Rn = rng(e.seed || 3), D = Math.max(W, H), md = Math.min(W, H);
+  c.save(); c.globalAlpha = a;
+  const vg = c.createRadialGradient(W / 2, H / 2, md * (.78 - .38 * u), W / 2, H / 2, D * .78); vg.addColorStop(0, 'rgba(150,200,245,0)'); vg.addColorStop(.55, `rgba(175,215,250,${.22 * u})`); vg.addColorStop(1, `rgba(225,240,255,${.62 * u})`); c.fillStyle = vg; c.fillRect(0, 0, W, H);
+  // rime: fine frozen speckle hugging the edges (fixed positions, revealed as it spreads)
+  const Rr = rng((e.seed || 3) + 91); c.fillStyle = 'rgba(240,250,255,.55)';
+  for (let i = 0; i < 700; i++) { const side = i % 4, f = Rr(), dd = Math.pow(Rr(), 2.2) * md * .32 * (1 + 1.2 * Math.pow(Math.abs(f - .5) * 2, 3)), r = (.8 + 2.2 * Rr()) * K, show = Rr();
+    if (show > u * (1.25 - dd / (md * .32) * .5)) continue; const x = side === 0 ? f * W : side === 1 ? W - dd : side === 2 ? f * W : dd, y = side === 0 ? dd : side === 1 ? f * H : side === 2 ? H - dd : f * H; c.fillRect(x - r / 2, y - r / 2, r, r); }
+  // crystals: 4 big ones from the corners, the rest along the edges, pointing inward
+  const P = fernPaths(), Pf = fernPaths();
+  for (let i = 0; i < 44; i++) { let x, y, ang, L; const r1 = Rn(), r2 = Rn(), r3 = Rn(), r4 = Rn();
+    if (i < 8) { const k = i >> 1; x = k % 2 ? W : 0; y = k < 2 ? 0 : H; ang = Math.atan2(H / 2 - y, W / 2 - x) + (i % 2 ? .42 : -.42) + (r2 - .5) * .3; L = (170 + 100 * r3) * K; }
+    else { const side = i % 4, f = r1; x = side === 0 ? f * W : side === 1 ? W : side === 2 ? f * W : 0; y = side === 0 ? 0 : side === 1 ? f * H : side === 2 ? H : f * H; ang = [Math.PI / 2, Math.PI, -Math.PI / 2, 0][side] + (r2 - .5) * 1.2; L = (80 + 130 * r3) * K; }
+    fernAdd(i % 3 === 2 ? Pf : P, x, y, ang, L, clamp(u * (1.15 + .35 * r4) - .12 * r4), (e.seed || 3) * 31 + i); }
+  fernDraw(Pf, 1.5 * K, .6); fernDraw(P, 2.2 * K, .95);
+  // glints
+  for (let i = 0; i < 12; i++) { const side = i % 4, f = hash(i * 7.3 + (e.seed || 3)), dd = (20 + 160 * hash(i * 3.1)) * K * u, x = side === 0 ? f * W : side === 1 ? W - dd : side === 2 ? f * W : dd, y = side === 0 ? dd : side === 1 ? f * H : side === 2 ? H - dd : f * H;
+    const tw = Math.max(0, Math.sin(t * (2.2 + hash(i) * 2) + i * 1.7)) * u, s = (10 + 14 * hash(i * 5.5)) * K * tw; if (s < 1) continue;
+    const gl = c.createRadialGradient(x, y, 0, x, y, s * 1.6); gl.addColorStop(0, `rgba(255,255,255,${.9 * tw})`); gl.addColorStop(1, 'rgba(200,235,255,0)'); c.fillStyle = gl; c.fillRect(x - s * 1.6, y - s * 1.6, s * 3.2, s * 3.2);
+    c.strokeStyle = `rgba(255,255,255,${.85 * tw})`; c.lineWidth = 1.4 * K; c.beginPath(); c.moveTo(x - s, y); c.lineTo(x + s, y); c.moveTo(x, y - s); c.lineTo(x, y + s); c.stroke(); }
+  c.restore(); }
 O.timeline = (e, t) => { const a = fadeIO(e, t, .35); if (a <= 0) return; const it = e.items || [], n = it.length; if (!n) return; const vert = e.dir ? e.dir === 'v' : PORTRAIT;
   const vals = it.map(q => +q.v), lo = e.range ? e.range[0] : Math.min(...vals), hi = e.range ? e.range[1] : Math.max(...vals), L = e.log && lo > 0;
   const f = v => clamp(L ? (Math.log(v) - Math.log(lo)) / (Math.log(hi) - Math.log(lo) || 1) : (v - lo) / ((hi - lo) || 1));

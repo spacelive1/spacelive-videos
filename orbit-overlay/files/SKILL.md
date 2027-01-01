@@ -130,6 +130,12 @@ Folder map:
   smaller than a pixel and a coarser grain of lumps and small pits takes over, so ground reads like an Apollo photo at every
   distance. Nothing to add to scenes; `"grain": "classic"` (element) or `"groundGrain": "classic"` (scene) brings back the old
   shading. Frame the ground `eye`/`low` with YOU large, so the far ridges sit behind him, not across his helmet.
+- **Real frost (auto-upgrade 2027-01-01):** `frost` and the `macro` `freeze` effects no longer draw straight white sticks
+  (Proxima c Short 31 Dec 0:02 and 0:14, Titan Short 1 Jan 0:18): they grow feathery fern crystals (60° side branches, fine
+  twigs, a soft blue glow under a crisp white core) with a frosted-glass rim, fine rime and twinkling glints, and keep the
+  middle of the frame clear. Use `frost` on every "you freeze" / "-XXX °C" line (cue `at` on the number word, `t1` 1.2-1.8),
+  over a surface shot with YOU large; put the temperature (`big`/`thermo`) in the middle, never in a corner, where the ice
+  is thickest. `"crystals": "classic"` (element) or `"frostLook": "classic"` (scene) brings back the old look.
 The channel's standing rules, on top of everything below (set by the user on 10 Dec 2026):
 - **Shorts: 30–42 s (about 70–88 words with am_michael at 1.0), never past 45 s.** The seconds win over any word count: check vo.wav's length right after voicing and cut words until it fits. Shock in the first 0–2.5 s (no "picture this" warm-up), and a readable
   yellow hook on screen in frame 1 for muted viewers: a `big` (or `title`) with `"t0": -0.25` so it is already fully drawn at 0:00.
