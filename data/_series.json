@@ -114,12 +114,17 @@
  },
  "why space does that": {
   "name": "Why Space Does That",
-  "last": 1,
+  "last": 2,
   "episodes": [
    {
     "ep": 1,
     "title": "Quadrantid Meteor Shower: Why 40 km/s Sand Can't Kill You",
     "date": "2026-12-30"
+   },
+   {
+    "ep": 2,
+    "title": "Perihelion 2027: Closest to the Sun, So Why So Cold?",
+    "date": "2027-01-02"
    }
   ]
  }
