@@ -136,6 +136,15 @@ Folder map:
   middle of the frame clear. Use `frost` on every "you freeze" / "-XXX °C" line (cue `at` on the number word, `t1` 1.2-1.8),
   over a surface shot with YOU large; put the temperature (`big`/`thermo`) in the middle, never in a corner, where the ice
   is thickest. `"crystals": "classic"` (element) or `"frostLook": "classic"` (scene) brings back the old look.
+- **Show the tilt on the planet (auto-upgrade 2027-01-02):** the Perihelion Short (2 Jan) said "Earth is tilted" at 0:16
+  over an upright globe with a loose "AXIS" line coming in from the frame corner, and "the north leans away" at 0:18 with no
+  lean at all. Every line about axial tilt, seasons, a planet on its side (Uranus 98°), a wobble or "the Sun stays low"
+  now uses `planet` `axis`: the globe itself leans, a glowing rod sticks out of both poles, a dashed upright line and an arc
+  with the angle sweep in. Tip it over on the "is tilted" word (`"axis": {"tilt": 23.4, "from": 0, "at": <word s>}`), keep
+  it (`"axis": true`) on the next shots about that lean, `r` 240-320 in 9:16 so the rod and the label stay in frame, the Sun
+  (`sun` or `light`) on the side the story needs (north pole leaning away from the Sun = northern winter). Works in 2D and 3D.
+  The rod and the angle stand ~0.5 × `r` above the globe: keep the planet's centre at `y` 1100-1200 in 9:16 (a plain
+  `zoomFrom/zoomTo` push, not `cam.shot` `medium`, which lifts the globe into the title band) so they clear a top title.
 The channel's standing rules, on top of everything below (set by the user on 10 Dec 2026):
 - **Shorts: 30–42 s (about 70–88 words with am_michael at 1.0), never past 45 s.** The seconds win over any word count: check vo.wav's length right after voicing and cut words until it fits. Shock in the first 0–2.5 s (no "picture this" warm-up), and a readable
   yellow hook on screen in frame 1 for muted viewers: a `big` (or `title`) with `"t0": -0.25` so it is already fully drawn at 0:00.

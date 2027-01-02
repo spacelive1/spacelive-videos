@@ -155,6 +155,7 @@ E_planet = (e, t) => {
   const tex = texture(P.kind || 'venus', P.seed || 3, P.pal, P.base, P.style, P.spot);
   c.save(); c.beginPath(); { const tz = Math.hypot(c.getTransform().a, c.getTransform().b); if (tz > 1.6) { const N = Math.min(4096, Math.ceil(r * tz * .8)); for (let i = 0; i <= N; i++) { const a = i / N * TAU; c.lineTo(x + Math.cos(a) * r, y + Math.sin(a) * r); } } else c.arc(x, y, r, 0, TAU); } c.clip();   // up close, a fine polygon: the browser's own arc shows facets when magnified
   const sp = ((P.spin ?? .02) * t % 1 + 1) % 1, tw = r * 4, ox = x - r * 2 - sp * tw;   // texture covers 2 diameters (half the strip visible)
+  const AX = axisSpec(e), axA = AX ? axisAngle(AX, t) : 0; if (axA) { c.translate(x, y); c.rotate(axA); c.translate(-x, -y); }   // (auto-upgrade 2027-01-02) a tilted axis tips the globe itself; the light stays put
   const mk_ = mapKey(e);
   if (mk_) {   // a real map, wrapped on a true sphere (edges squeeze like a real globe)
     const tz = Math.hypot(c.getTransform().a, c.getTransform().b), n = Math.max(16, Math.min(1400, Math.ceil(r * 2 * Math.min(2, Math.max(1, tz))))), rot = sp + (P.lon ?? 0) / 360, SPH = sphere(mk_, n, rot);
@@ -163,6 +164,7 @@ E_planet = (e, t) => {
     if ((e.kind === 'earth') && MAPIMG.earth_clouds && MAPIMG.earth_clouds.naturalWidth && e.clouds !== false) {
       c.globalAlpha = .85; c.drawImage(sphere('earth_clouds', n, rot * 1.15 + .03, true), x - r, y - r, r * 2, r * 2); c.globalAlpha = 1; }
   } else { c.drawImage(tex, ox, y - r, tw, r * 2); c.drawImage(tex, ox + tw, y - r, tw, r * 2); }
+  if (axA) { c.translate(x, y); c.rotate(-axA); c.translate(-x, -y); }
   if (real) {   // physically lit sphere: Lambert light with a soft terminator, a dark night side, atmospheric scattering at the lit limb, ocean glint
     const sw = P.phaseTo != null || P.lightTo != null ? eio(clamp(t / (P.sweep ?? 3))) : 0, ph = Math.round(lerp(P.phase ?? 1.05, P.phaseTo ?? P.phase ?? 1.05, sw) * 50) / 50, la2 = Math.round(lerp(la, P.lightTo ?? la, sw) * 50) / 50;
     const tsc = Math.hypot(c.getTransform().a, c.getTransform().b), n = Math.max(32, Math.min(1024, Math.ceil(r * Math.max(1, tsc) / 32) * 32)), L = shadeMasks(n, la2, ph, airless ? null : P.atmo);
@@ -174,6 +176,7 @@ E_planet = (e, t) => {
     if (e.kind === 'earth' || P.glint) { const gx = x + L.gx * r, gy = y + L.gy * r, gg = c.createRadialGradient(gx, gy, 0, gx, gy, r * .16); gg.addColorStop(0, 'rgba(255,250,235,.32)'); gg.addColorStop(1, 'rgba(255,250,235,0)');
       c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = gg; c.fillRect(gx - r * .2, gy - r * .2, r * .4, r * .4); c.restore(); }
     c.restore(); if (P.rings) ring(x, y, r, P, 1);
+    if (AX) AXQ.push({ m: c.getTransform(), x, y, r, A: AX, t, ang: axA, ref: 0 });
     if (P.label) { c.font = F(800, 26); c.fillStyle = T.ink; c.textAlign = 'center'; c.fillText(P.label, x, y + r + 46 * K); c.textAlign = 'left'; }
     return; }
   // limb darkening + day/night terminator
@@ -184,8 +187,35 @@ E_planet = (e, t) => {
   c.restore();
   c.strokeStyle = rgba(P.atmo, .7); c.lineWidth = Math.max(2, r * .02); c.beginPath(); c.arc(x, y, r * .996, la - 1.15, la + 1.15); c.stroke();
   if (P.rings) ring(x, y, r, P, 1);
+  if (AX) AXQ.push({ m: c.getTransform(), x, y, r, A: AX, t, ang: axA, ref: 0 });
   if (P.label) { c.font = F(800, 26); c.fillStyle = T.ink; c.textAlign = 'center'; c.fillText(P.label, x, y + r + 46 * K); c.textAlign = 'left'; }
 };
+// (auto-upgrade 2027-01-02) TILTED AXIS: planet `axis` = true (Earth's 23.4 degrees) | degrees | {tilt, from, at, dur, arc, label, ref, poles, col}.
+// The globe itself leans (+ = north pole to the right), a glowing rod sticks out of both poles, a dashed upright line marks
+// "no tilt" and an arc with the angle sweeps between them. `from` tips the globe over from that angle to `tilt` (the
+// "Earth is tilted" moment). Seasons, Uranus on its side, Mars' wobble: show the lean on the planet, not a loose line.
+function axisSpec(e) { const a = e.axis; if (a == null || a === false) return null; const o = typeof a === 'object' ? a : { tilt: a === true ? 23.4 : +a };
+  return { tilt: o.tilt ?? 23.4, from: o.from, at: o.at ?? .2, dur: o.dur ?? 1.2, arc: o.arc !== false, ref: o.ref ?? (o.arc !== false), poles: !!o.poles, label: o.label, col: o.col || T.cyan }; }
+function axisAngle(A, t) { const k = A.from != null ? eio(clamp((t - A.at) / A.dur)) : 1; return lerp(A.from ?? A.tilt, A.tilt, k) * Math.PI / 180; }
+function axisProg(A, t) { return { rod: eo(clamp((t - A.at) / (A.dur * .6))), arc: eio(clamp((t - A.at - A.dur * .45) / A.dur)) }; }
+// drawn after the lens pass (flushAxes), so the light rays never smear the rod and the label into ghost copies; in 3D the
+// globe tilts in 3D and gl3d.js reports the projected centre, radius, pole and upright directions here
+const AXQ = [];
+function flushAxes() { for (const q of AXQ.splice(0)) { c.save(); c.setTransform(q.m); drawAxis(q.x, q.y, q.r, q.A, q.t, q.ang, q.ref); c.restore(); } }
+function drawAxis(x, y, r, A, t, ang, ref0 = 0) { const pr = axisProg(A, t); if (!(pr.rod > 0)) return;
+  const ux = Math.sin(ang), uy = -Math.cos(ang), L = r * .42 * pr.rod;
+  c.save(); c.lineCap = 'round';
+  for (const s of [1, -1]) { const x0 = x + ux * r * .985 * s, y0 = y + uy * r * .985 * s, x1 = x + ux * (r + L) * s, y1 = y + uy * (r + L) * s;
+    for (const [lw, col, al] of [[18, A.col, .18], [8, A.col, .55], [3.2, '#ffffff', .95]]) { c.globalAlpha = al; c.strokeStyle = col; c.lineWidth = lw * K; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); }
+    c.globalAlpha = pr.rod; c.fillStyle = '#ffffff'; c.beginPath(); c.arc(x1, y1, 5 * K, 0, TAU); c.fill();
+    if (A.poles && pr.rod > .9) { c.font = F(800, 30); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = T.ink; c.fillText(s > 0 ? 'N' : 'S', x1 + ux * 30 * K * s, y1 + uy * 30 * K * s); c.textBaseline = 'alphabetic'; c.textAlign = 'left'; } }
+  const da = ang - ref0;
+  if (pr.arc > 0 && Math.abs(da) > .01) { const rr = r * 1.24, a0 = -Math.PI / 2 + ref0, a1 = a0 + da * pr.arc, rx = Math.sin(ref0), ry = -Math.cos(ref0);
+    if (A.ref) { c.globalAlpha = .75 * pr.arc; c.strokeStyle = '#ffffff'; c.lineWidth = 3 * K; c.setLineDash([12 * K, 10 * K]); c.beginPath(); c.moveTo(x + rx * r, y + ry * r); c.lineTo(x + rx * r * 1.5, y + ry * r * 1.5); c.stroke(); c.setLineDash([]); }
+    if (A.arc) { c.globalAlpha = pr.arc; c.strokeStyle = T.y; c.lineWidth = 5 * K; c.beginPath(); c.arc(x, y, rr, a0, a1, da < 0); c.stroke();
+      const am = a0 + da * pr.arc * .5, lr = rr + 62 * K, lx = x + Math.cos(am) * lr, ly = y + Math.sin(am) * lr, txt = A.label ?? `${Math.abs(A.tilt).toFixed(Math.abs(A.tilt) % 1 ? 1 : 0)}°`;
+      c.font = F(900, 40); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineWidth = 7 * K; c.strokeStyle = 'rgba(0,0,0,.75)'; c.lineJoin = 'round'; c.strokeText(txt, lx, ly); c.fillStyle = T.y; c.fillText(txt, lx, ly); c.textBaseline = 'alphabetic'; c.textAlign = 'left'; } }
+  c.restore(); }
 // per-pixel sphere lighting, cached per size / light angle / phase: `dark` = the night side and limb darkening as black alpha,
 // `rim` = atmospheric scattering (the blue edge you see in real photos of Earth), gx/gy = where the sun glints off the ocean.
 // light: angle in the picture (where the sun is); phase: how far the sun is behind the planet (0 = full, 1.57 = half lit, 2.4 = crescent)
@@ -1870,7 +1900,7 @@ function drawShot(sh, t) {
       track(e, ex, ey, lt, zz);
       E[e.type]({ ...e, x: ex, y: ey, r: (e.r ?? 100) * K }, lt); c.restore();
       if (soft) { c = C0; c.save(); c.filter = `blur(${bl * K}px)`; c.drawImage(DB, 0, 0); c.restore(); } };
-  POS.length = 0; POS.byId = {}; LIGHTS.length = 0;
+  POS.length = 0; POS.byId = {}; LIGHTS.length = 0; AXQ.length = 0;
   if (MODE3D && window.GL3D && is3dShot(sh)) { window.GL3D.draw(sh, tl, cam, t); c.drawImage(window.GL3D.canvas, 0, 0, W, H);
     for (const e of sh.els) if (WORLD.has(e.type) && !window.GL3D.has(e.type) && active(sh, tl, e)) world(e); }   // anything the 3D layer has no model for (particles, impacts, beams, macro close-ups, strike, reentry, ...) is drawn in 2D over its frame (25 Dec 2026: strike/reentry used to vanish in 3D)
   else {
@@ -1880,6 +1910,7 @@ function drawShot(sh, t) {
     bloom(sh.bloom ?? LOOK.bloom); grade(LOOK.grade); lensFX(sh, t, cam);
   }
   if (MODE3D && REAL && is3dShot(sh)) { bloom((sh.bloom ?? LOOK.bloom) * .8); grade(LOOK.grade); lensFX(sh, t, cam); }   // the same cinematic finish on 3D frames
+  if (AXQ.length) flushAxes();
   c.restore();
   vignette(sh.vig ?? .55);
   let hideSubs = false; K = K0 * UI;
@@ -1972,5 +2003,5 @@ window.READY = Promise.all([document.fonts.ready, ...['40px Anton', '900 10px In
   ...Object.values(VID).map(v => v.readyState >= 2 ? 0 : new Promise(r => { v.onloadeddata = v.onerror = r; setTimeout(r, 8000); })),
   MODE3D ? new Promise(r => { const k = () => window.GL3D ? window.GL3D.ready.then(r) : setTimeout(k, 50); k(); }) : 0]);
 // shared with the 3D layer (gl3d.js)
-window.ORBIT = { texture, MAPIMG, mapKey, PRESET, GROUND, rng, hash, astroPose, K, DW, DH, W, H, PORTRAIT, T, LOOK, POS, LIGHTS };
+window.ORBIT = { texture, MAPIMG, mapKey, PRESET, GROUND, rng, hash, astroPose, K, DW, DH, W, H, PORTRAIT, T, LOOK, POS, LIGHTS, axis: { spec: axisSpec, angle: axisAngle, prog: axisProg, Q: AXQ } };
 })();

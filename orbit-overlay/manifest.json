@@ -1,34 +1,22 @@
 {
- "version": 4,
- "built": "2027-01-01 08:22 UTC",
+ "version": 5,
+ "built": "2027-01-02 08:21 UTC",
  "files": {
   "SKILL.md": {
-   "base": "f8e4ecf73de6fb1c6c60be76d2237946878b5ce1afcc5485285dd5aa2b625c73",
-   "sha": "e207684df7dfffe4796ece47be93e2b68796548afc8b4d5dfd385a7c7d4a3168"
-  },
-  "references/style.md": {
-   "base": "4879093e0f970b240e76a5960f52fffd525f97a044cda4afbe1e8c013ec5c306",
-   "sha": "bb17b7709de6a34d88b9d70d7dd2757a6efc6b11ab1bbef47b27a7284914f15b"
+   "base": "e207684df7dfffe4796ece47be93e2b68796548afc8b4d5dfd385a7c7d4a3168",
+   "sha": "b5c7634a5545cb806f457e4417d8319d6fd1c0afba2ca793e799a425072db720"
   },
   "references/elements.md": {
-   "base": "be8209e0b5b2ca7f69473f99105e47c43b0f29c69319e0ba67b1876c2d115b0e",
-   "sha": "9f1d5aea5399bb32bbc30bdd77225cac498958f0ba9a4282f2ba4fcf96f56f9a"
+   "base": "9f1d5aea5399bb32bbc30bdd77225cac498958f0ba9a4282f2ba4fcf96f56f9a",
+   "sha": "cc56a71772e698783e993ff643ce928553d958cddb3f02815f30417868b05b60"
   },
   "engine/gl3d.js": {
-   "base": "3993af3522b8db4958f9eecf82262fcda03a1a69ec93137d933efe58cd2462ad",
-   "sha": "c3f40b8d1e7a6db3f6c3adc2b31b41d28970cfd491384bd3f50a647a39eaa9ad"
+   "base": "c3f40b8d1e7a6db3f6c3adc2b31b41d28970cfd491384bd3f50a647a39eaa9ad",
+   "sha": "f83673db3c1406505cc5761169d875c00670ef87f02c5560965e70ac93a7d92f"
   },
   "engine/engine.js": {
-   "base": "746ddd486405e0504b15421860ebaa2bd6750cb719a37e32a1e49fb116d1d249",
-   "sha": "42ec95f099330fde5b9a633f0a7fb50faf223877bb517f0ce97878bf034a7d89"
-  },
-  "scripts/long_to_short.py": {
-   "base": "6118ae97a66b5cc8634731a509085b2c1897e967e5f011432eec547976b2e305",
-   "sha": "025b2125e0265b8e3acb1e24bcc01e9fbad879d8ed7afdaaacc1c48e046a1fef"
-  },
-  "scripts/qa.py": {
-   "base": "dbe360e65fc7885258808ef80f8e1427b103380716ea846503c1140d13e74b6f",
-   "sha": "14f82b6b638c8a65a57d47e1262944a7ff6b33c91115fcc27d786dfcd2ce7cdd"
+   "base": "42ec95f099330fde5b9a633f0a7fb50faf223877bb517f0ce97878bf034a7d89",
+   "sha": "a3fd08642fe29d59badaee65141fa604828eac8e77bd18dc5779a1b4c8032b28"
   }
  }
 }

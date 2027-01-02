@@ -442,10 +442,26 @@ B.planet = (e) => { if (CLASSIC(e)) return LEGACY.planet(e);
       const b = .82 + .18 * Math.sin(u * 37) * n; c.fillStyle = `rgba(${226 * b},${206 * b},${170 * b},${(.2 + .7 * n) * gap * (u > .06 ? 1 : u / .06)})`; c.fillRect(i, 0, 1, h); } });
     const rg = new THREE.RingGeometry(R * 1.3, R * 2.35, 256, 1), pos = rg.attributes.position, uv = rg.attributes.uv; for (let i = 0; i < pos.count; i++) { const d = Math.hypot(pos.getX(i), pos.getY(i)); uv.setXY(i, (d - R * 1.3) / (R * 1.05), .5); }
     const ring = new THREE.Mesh(rg, new THREE.MeshStandardMaterial({ map: rt, transparent: true, side: THREE.DoubleSide, roughness: .9, depthWrite: false })); ring.rotation.x = -Math.PI / 2 + .32; ring.rotation.y = -.35; g.add(ring); }
+  const AX = OR.axis && OR.axis.spec(e), ax = AX ? axis3d(g, R, [m, clouds, cl2], AX) : null;
   return { obj: g, R, setL(v) { for (const q of mats) q.uniforms.L.value.copy(v); },
     update(e, lt) { m.rotation.y = (e.spin ?? .02) * lt * TAU + (e.seed || 0); m.material.uniforms.time.value = lt;
-      const cr = m.rotation.y * (st === 'venus' ? 1.6 : 1.15) + .3; if (clouds) clouds.rotation.y = cr; if (cl2) cl2.rotation.y = cr; } };
+      const cr = m.rotation.y * (st === 'venus' ? 1.6 : 1.15) + .3; if (clouds) clouds.rotation.y = cr; if (cl2) cl2.rotation.y = cr; if (ax) ax(lt); }, axis: ax };
 };
+// (auto-upgrade 2027-01-02) TILTED AXIS in 3D (planet `axis`, see engine.js axisSpec): the globe and its clouds spin about a
+// tilted axis (+ = north pole leans right), a glowing rod comes out of both poles,
+// and a dashed upright line + an arc with the angle label sweep in beside the north pole: drawn in 2D by engine.js after the
+// lens pass from the projected poles (3D meshes there got smeared into ghost copies by the light-ray pass). Cheap.
+const axis3d = (g, R, meshes, A) => { const tg = new THREE.Group(); g.add(tg); for (const q of meshes) if (q) { g.remove(q); q.rotation.z = 0; tg.add(q); }
+  const c0 = new THREE.Vector3(), pN = new THREE.Vector3(), pU = new THREE.Vector3(), pE = new THREE.Vector3();
+  const f = (lt) => { f.ang = OR.axis.angle(A, lt); f.lt = lt; tg.rotation.z = -f.ang; };
+  // after the camera is placed: project the centre, the north pole and the upright direction, and queue the 2D overlay
+  f.report = (cam) => { g.updateMatrixWorld(true); const P = v => { const q = v.clone().project(cam); return [(q.x + 1) / 2 * W, (1 - q.y) / 2 * H, q.z]; };
+    g.getWorldPosition(c0); tg.localToWorld(pN.set(0, R, 0)); g.localToWorld(pU.set(0, R, 0)); const [cx, cy, cz] = P(c0), [nx, ny] = P(pN), [ux, uy] = P(pU);
+    const cr = cam.matrixWorld.elements, rgt = new THREE.Vector3(cr[0], cr[1], cr[2]).normalize(); pE.copy(c0).addScaledVector(rgt, R); const [ex, ey] = P(pE);
+    if (!(cz < 1 && cz > -1)) return; const r = Math.hypot(ex - cx, ey - cy);
+    OR.axis.Q.push({ m: new DOMMatrix(), x: cx, y: cy, r, A, t: f.lt, ang: Math.atan2(nx - cx, -(ny - cy)), ref: Math.atan2(ux - cx, -(uy - cy)) }); };
+  return f; };
+
 
 // ── asteroid: a cratered, lumpy rock (noise + real crater bowls with raised rims baked into the mesh), tumbling, lit by the
 // shot's Sun; `burn`/`burnAt` heat its leading face white-orange and stream a plasma trail behind it along `dir`
@@ -828,6 +844,7 @@ window.GL3D = {
       else if (e.id) { const [x, y] = toPx(b.obj.position), R = b.R || 1, [ex2, ey2] = toPx(b.obj.position.clone().add(new THREE.Vector3(R * b.obj.scale.x, 0, 0)));
         const q = { e, x, y, r: Math.hypot(ex2 - x, ey2 - y), rot: 0 }; POS.push(q); POS.byId[e.id] = q; } }
     for (const { b } of st.items) if (b.post && b.obj.visible) b.post();
+    for (const { b } of st.items) if (b.axis && b.obj.visible) b.axis.report(cam);   // (auto-upgrade 2027-01-02) tilted-axis overlay, drawn in 2D after the lens pass
     // bright 3D sources feed the 2D lens pass (light rays, anamorphic flares): the Sun, the sky's Sun disc, engine plumes, a burning rock
     const LG = OR.LIGHTS; if (LG) { const push = (v, k, col) => { const q = v.clone().project(cam); if (q.z < 1 && q.z > -1) LG.push({ x: (q.x + 1) / 2 * W, y: (1 - q.y) / 2 * H, k, col, rays: true }); };
       for (const { e, b } of st.items) { if (!b.obj.visible) continue; const wp = b.obj.getWorldPosition(new THREE.Vector3());
